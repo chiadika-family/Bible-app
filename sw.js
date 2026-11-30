@@ -1,7 +1,7 @@
 /* Family Bible Study service worker.
    Network-first for the shell and lesson file so a new pack is not stuck behind an old cache.
    Cache-first only for icons. Old caches are deleted when the version changes. */
-const VERSION = "2026.11.21.89";
+const VERSION = "2026.11.21.90";
 const CACHE = `family-bible-${VERSION}`;
 const PRECACHE = [
   "./",
@@ -30,7 +30,18 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then((cache) => cache.addAll(PRECACHE))
+      .then((cache) => cache.addAll(PRECACHE).then(() => cache))
+      .then((cache) =>
+        // Also keep the app's own script/style files from index.html, so a first visit works offline right away.
+        cache
+          .match("./index.html")
+          .then((r) => (r ? r.text() : ""))
+          .then((html) => {
+            const files = [...new Set((html.match(/\/_next\/static\/[^"'\\\s<>]+\.(?:js|css)/g) || []))];
+            return Promise.all(files.map((f) => cache.add(new URL("." + f, self.location.href).href).catch(() => null)));
+          })
+          .catch(() => null),
+      )
       .then(() => self.skipWaiting()),
   );
 });
