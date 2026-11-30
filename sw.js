@@ -1,7 +1,7 @@
 /* Family Bible Study service worker.
    Network-first for the shell and lesson file so a new pack is not stuck behind an old cache.
    Cache-first only for icons. Old caches are deleted when the version changes. */
-const VERSION = "2026.11.21.52";
+const VERSION = "2026.11.21.53";
 const CACHE = `family-bible-${VERSION}`;
 const PRECACHE = [
   "./",
@@ -22,6 +22,8 @@ const PRECACHE = [
   "./grownups/data/flashcards.json",
   "./grownups/data/roadmap.json",
   "./grownups/data/version.txt",
+  "./grownups/bible/index.html",
+  "./grownups/data/bible/index.json",
 ];
 
 self.addEventListener("install", (event) => {

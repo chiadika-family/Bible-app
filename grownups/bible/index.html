@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Bible</title>
+<style>
+:root{--color-paper:#fbf6ee;--color-card:#fffaf4;--color-ink:#2d211b;--color-muted:#6f5f53;--color-line:#e6d8c6;--color-clay:#8f3d22;--color-gold:#f6e4c4}
+html,body{margin:0;background:transparent!important;color:var(--color-ink);font-family:var(--font-nunito),Nunito,ui-sans-serif,system-ui,sans-serif}
+body{padding:0 0 24px}
+.br{display:grid;gap:14px}
+.kick{color:var(--color-clay);letter-spacing:.08em;text-transform:uppercase;margin:0;font-size:.75rem;font-weight:800}
+h1.t{font-family:var(--font-fraunces),Georgia,serif;font-size:1.9rem;margin:0;line-height:1.1}
+.bar{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}
+.pick{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px}
+select{font:inherit;font-weight:800;color:var(--color-ink);background:var(--color-card);border:1px solid var(--color-line);border-radius:14px;min-height:44px;padding:0 10px;width:100%}
+.seg{display:inline-grid;grid-template-columns:1fr 1fr;border:1px solid var(--color-line);border-radius:999px;overflow:hidden;background:var(--color-card)}
+.seg button{font:inherit;font-weight:800;border:0;background:transparent;color:var(--color-ink);min-height:44px;min-width:64px;padding:0 14px;cursor:pointer}
+.seg button.on{background:var(--color-clay);color:#fff}
+.nav{display:flex;gap:8px;justify-content:space-between}
+.btn{font:inherit;font-weight:800;border:1px solid var(--color-line);background:var(--color-card);color:var(--color-ink);border-radius:999px;min-height:44px;padding:0 16px;cursor:pointer}
+.btn:disabled{opacity:.45}
+.panel{border:1px solid var(--color-line);background:var(--color-card);border-radius:20px;padding:14px 16px}
+.hint{color:var(--color-muted);font-size:.9rem;margin:0}
+.banner{border-left:4px solid var(--color-clay)}
+.text{font-family:var(--font-fraunces),Georgia,serif;font-size:1.12rem;line-height:1.7}
+.v{display:block;margin:0 0 6px;padding:2px 4px;border-radius:8px;white-space:pre-line}
+.v sup{font-family:var(--font-nunito),Nunito,sans-serif;font-size:.68rem;font-weight:800;color:var(--color-muted);margin-right:4px;vertical-align:.45em}
+.v.d{cursor:pointer;text-decoration:underline dotted var(--color-clay);text-underline-offset:4px}
+.v.d .mk{font-family:var(--font-nunito),Nunito,sans-serif;font-size:.68rem;font-weight:800;color:#fff;background:var(--color-clay);border-radius:999px;padding:1px 6px;margin-left:6px;vertical-align:.2em;white-space:nowrap}
+.v.open{background:color-mix(in srgb,var(--color-gold) 60%,transparent)}
+.cmp{font-family:var(--font-nunito),Nunito,sans-serif;font-size:.95rem;line-height:1.5;margin:4px 0 12px;padding:10px 12px;border-radius:14px;background:var(--color-card);border:1px solid var(--color-line);white-space:normal}
+.cmp b{color:var(--color-clay)}
+.cmp .ot{font-family:var(--font-fraunces),Georgia,serif;font-size:1.02rem;white-space:pre-line;margin:4px 0 8px}
+h2.s{font-size:1.1rem;margin:0 0 6px}
+ul.l{margin:6px 0 0;padding-left:18px}
+ul.l li{margin:6px 0}
+a{color:var(--color-clay);font-weight:700}
+.small{font-size:.72rem;color:var(--color-muted);line-height:1.4}
+.blocked{padding:24px}
+.tog{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;color:var(--color-muted)}
+</style>
+</head>
+<body>
+<div id="app" class="br"><p class="hint">Loading…</p></div>
+<script>
+(function(){
+  var app=document.getElementById('app');
+  // ---- Grown-ups gate: only runs inside the grown-ups area of the Family Bible Study app ----
+  var parentDoc=null;
+  try{ if(window.parent!==window && window.parent.location.origin===location.origin){ parentDoc=window.parent.document; } }catch(e){}
+  if(!parentDoc || !parentDoc.querySelector('[data-testid="grownups-app"]')){
+    app.innerHTML='<div class="blocked"><h1 class="t">For adults</h1><p>Open the Bible from the Bible tab on a grown-up profile.</p></div>';
+    return;
+  }
+  // ---- borrow the app's theme and fonts ----
+  try{
+    parentDoc.querySelectorAll('link[rel="stylesheet"]').forEach(function(l){var n=document.createElement('link');n.rel='stylesheet';n.href=l.href;document.head.appendChild(n);});
+    var pe=parentDoc.documentElement; for(var i=0;i<pe.attributes.length;i++){var a=pe.attributes[i]; if(a.name!=='style') document.documentElement.setAttribute(a.name,a.value);}
+    document.body.className=parentDoc.body.className;
+    var x=document.createElement('style'); x.textContent='html,body{background:transparent!important}'; document.head.appendChild(x);
+  }catch(e){}
+  function fit(){ try{ var fe=window.frameElement; if(fe){ fe.style.height=Math.max(400,document.documentElement.scrollHeight)+'px'; } }catch(e){} }
+  if(window.ResizeObserver) new ResizeObserver(fit).observe(document.body); window.addEventListener('load',fit);
+
+  var KEY='family-bible-reader-v1';
+  var st={b:'heb',c:1,t:'NIV',marks:true};
+  try{ var s=JSON.parse(localStorage.getItem(KEY)||'{}'); for(var k in s) st[k]=s[k]; }catch(e){}
+  function save(){ try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){} }
+  var idx=null, sermons=[], chap=null, openV=null;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function book(id){ return idx.books.find(function(b){return b.id===id;}) || idx.books[0]; }
+  function other(){ return st.t==='NIV'?'LSB':'NIV'; }
+  function vkey(v){return parseInt(v,10)||0;}
+  function j(u){ return fetch(u).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); }
+  Promise.all([j('../data/bible/index.json'), j('../data/sermons.json').catch(function(){return {sermons:[]};})]).then(function(r){
+    idx=r[0]; sermons=(r[1]&&r[1].sermons)||[];
+    if(!idx.books.some(function(b){return b.id===st.b;})) st.b='heb';
+    load();
+  }).catch(function(){ app.innerHTML='<div class="panel"><p>The Bible could not load. Check your connection and try again.</p></div>'; fit(); });
+
+  function load(){
+    var b=book(st.b); if(st.c<1||st.c>b.chapters) st.c=1; save();
+    chap=null; openV=null; render(true);
+    j('../data/bible/'+b.id+'/'+st.c+'.json').then(function(d){ chap=d; render(); }).catch(function(){ chap={error:true}; render(); });
+  }
+  function sermonsFor(b,c){
+    var name=b.name.toLowerCase();
+    return sermons.filter(function(s){
+      var p=(s.passage||'').toLowerCase().replace(/\u2013|\u2014/g,'-');
+      if(p.indexOf(name+' ')!==0) return false;
+      var m=p.slice(name.length+1).match(/^(\d+)(?::(\d+))?(?:\s*-\s*(\d+)(?::(\d+))?)?/); if(!m) return false;
+      var a=+m[1], z=a; if(m[3]){ if(m[4]) z=+m[3]; else if(!m[2]) z=+m[3]; }
+      return c>=a && c<=z;
+    });
+  }
+  function render(loading){
+    var b=book(st.b), h='';
+    h+='<div><p class="kick">Read the Bible</p><h1 class="t">'+esc(b.name)+' '+st.c+'</h1></div>';
+    h+='<div class="pick"><select id="bk" aria-label="Book">';
+    ['Old','New'].forEach(function(t){ h+='<optgroup label="'+t+' Testament">'; idx.books.filter(function(x){return x.testament===t;}).forEach(function(x){ h+='<option value="'+x.id+'"'+(x.id===b.id?' selected':'')+'>'+esc(x.name)+(x.commentary.length?' •':'')+'</option>'; }); h+='</optgroup>'; });
+    h+='</select><select id="ch" aria-label="Chapter">';
+    for(var c=1;c<=b.chapters;c++) h+='<option value="'+c+'"'+(c===st.c?' selected':'')+'>Chapter '+c+(b.commentary.indexOf(c)>-1?' •':'')+'</option>';
+    h+='</select></div>';
+    h+='<div class="bar"><div class="seg" role="group" aria-label="Translation"><button id="tN" class="'+(st.t==='NIV'?'on':'')+'" aria-pressed="'+(st.t==='NIV')+'">NIV</button><button id="tL" class="'+(st.t==='LSB'?'on':'')+'" aria-pressed="'+(st.t==='LSB')+'">LSB</button></div>';
+    h+='<label class="tog"><input type="checkbox" id="mk"'+(st.marks?' checked':'')+'> Mark differences</label></div>';
+    if(loading||!chap){ h+='<div class="panel"><p class="hint">Loading chapter…</p></div>'; app.innerHTML=h; wire(); fit(); return; }
+    if(chap.error){ h+='<div class="panel"><p>This chapter isn\'t saved on this phone yet. Connect to the internet once to read it.</p></div>'+navHtml(b); app.innerHTML=h; wire(); fit(); return; }
+    var main=st.t==='NIV'?chap.niv:chap.lsb, alt=st.t==='NIV'?chap.lsb:chap.niv;
+    var nd=Object.keys(chap.diffs).length;
+    if(st.marks) h+='<p class="hint">'+(nd? nd+' verse'+(nd>1?'s':'')+' marked where the '+other()+' reads differently. Tap a marked verse to compare.':'No big wording differences marked in this chapter.')+'</p>';
+    if(st.marks && chap.yahweh) h+='<div class="panel banner"><p class="hint">'+(st.t==='NIV'?'In '+chap.yahweh+' verse'+(chap.yahweh>1?'s':'')+' here, the LSB writes God\'s personal name, <b>Yahweh</b>, where the NIV says <b>the LORD</b>. Same name (YHWH) in Hebrew—LSB spells it out, NIV follows the older custom.':'In '+chap.yahweh+' verse'+(chap.yahweh>1?'s':'')+' here, the NIV says <b>the LORD</b> where the LSB writes <b>Yahweh</b>. Both stand for God\'s personal name, YHWH.')+'</p></div>';
+    h+='<div class="panel text">';
+    var vs=Object.keys(Object.assign({},chap.niv,chap.lsb)).sort(function(a,b){return vkey(a)-vkey(b);});
+    vs.forEach(function(v){
+      var d=st.marks?chap.diffs[v]:null, t=main[v];
+      if(t==null){ if(d){ h+='<span class="v d'+(openV===v?' open':'')+'" data-v="'+v+'"><sup>'+v+'</sup><i>Not in the '+st.t+' text</i><span class="mk">'+other()+'</span></span>'; } else return; }
+      else h+='<span class="v'+(d?' d':'')+(d&&openV===v?' open':'')+'"'+(d?' data-v="'+v+'" role="button" tabindex="0" aria-expanded="'+(openV===v)+'"':'')+'><sup>'+v+'</sup>'+esc(t)+(d?'<span class="mk">'+other()+' differs</span>':'')+'</span>';
+      if(d&&openV===v){ var a=alt[v]; h+='<div class="cmp"><b>'+other()+' '+esc(b.name)+' '+st.c+':'+v+'</b><div class="ot">'+(a==null?'<i>Not in the '+other()+' text.</i>':esc(a))+'</div><b>Why it differs</b><br>'+esc(d.n)+'</div>'; }
+    });
+    h+='</div>';
+    h+=navHtml(b);
+    // commentary
+    h+='<div class="panel"><h2 class="s">Chapter notes</h2>';
+    if(chap.commentary){ h+='<p style="margin:0 0 6px">'+esc(chap.commentary.summary)+'</p>'; if(chap.commentary.takeaway) h+='<p style="margin:0"><b>For us:</b> '+esc(chap.commentary.takeaway)+'</p>'; h+='<p class="small">Short study note written for this app. Use the links below to hear your teachers on this passage.</p>'; }
+    else h+='<p class="hint">No study note for this chapter yet. Your teachers on '+esc(b.name)+' are below.</p>';
+    var sm=sermonsFor(b,st.c);
+    if(sm.length){ h+='<h2 class="s" style="margin-top:12px">Grace Life sermons</h2><ul class="l">'; sm.forEach(function(s){ h+='<li><b>'+esc(s.title)+'</b> ('+esc(s.passage)+', '+esc(s.sunday)+')'+(s.videoUrl?' — <a href="'+esc(s.videoUrl)+'" target="_blank" rel="noopener">watch</a>':'')+'. Full summary is in the Sermons tab.</li>'; }); h+='</ul>'; }
+    h+='<h2 class="s" style="margin-top:12px">From your teachers</h2><ul class="l">';
+    (chap.chapterLinks||[]).concat(b.links).forEach(function(l){ h+='<li><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+'</a></li>'; });
+    h+='</ul></div>';
+    h+='<p class="small">Scripture quotations taken from The Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide. Scripture quotations taken from the (LSB®) Legacy Standard Bible®, Copyright © 2021 by The Lockman Foundation. All rights reserved. Managed in partnership with Three Sixteen Publishing Inc. LSBible.org. Difference notes are a study aid written for this app.</p>';
+    app.innerHTML=h; wire(); fit();
+  }
+  function navHtml(b){
+    var first=b.id===idx.books[0].id&&st.c===1, last=b.id===idx.books[idx.books.length-1].id&&st.c===b.chapters;
+    return '<div class="nav"><button class="btn" id="pv"'+(first?' disabled':'')+'>‹ Previous</button><button class="btn" id="nx"'+(last?' disabled':'')+'>Next ›</button></div>';
+  }
+  function go(dir){
+    var i=idx.books.findIndex(function(x){return x.id===st.b;}), b=idx.books[i];
+    var c=st.c+dir;
+    if(c<1){ if(i>0){ b=idx.books[i-1]; c=b.chapters; } else c=1; }
+    else if(c>b.chapters){ if(i<idx.books.length-1){ b=idx.books[i+1]; c=1; } else c=b.chapters; }
+    st.b=b.id; st.c=c; load(); try{ window.frameElement&&window.frameElement.scrollIntoView({block:'start'}); }catch(e){}
+  }
+  function wire(){
+    var q=function(id){return document.getElementById(id);};
+    q('bk').onchange=function(){ st.b=this.value; st.c=1; load(); };
+    q('ch').onchange=function(){ st.c=+this.value; load(); };
+    q('tN').onclick=function(){ st.t='NIV'; openV=null; save(); render(); };
+    q('tL').onclick=function(){ st.t='LSB'; openV=null; save(); render(); };
+    q('mk').onchange=function(){ st.marks=this.checked; openV=null; save(); render(); };
+    if(q('pv')) q('pv').onclick=function(){ go(-1); };
+    if(q('nx')) q('nx').onclick=function(){ go(1); };
+    document.querySelectorAll('.v.d').forEach(function(el){
+      var f=function(){ var v=el.getAttribute('data-v'); openV=openV===v?null:v; render(); };
+      el.onclick=f; el.onkeydown=function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); f(); } };
+    });
+  }
+})();
+</script>
+</body>
+</html>
