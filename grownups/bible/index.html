@@ -149,7 +149,7 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     var id=findBook((pre?pre+' ':'')+m[2]); if(!id) return null;
     if(!m[3]&&!pre&&m[2].trim().length<3) return null;
     var r=mk(id,m[3]||1,m[4],m[5]); if(r&&!m[3]) r.bookOnly=true; return r;
-    function mk(id,c,v,v2){ var b=book(id); c=+c; if(!(c>=1&&c<=b.chapters)) return null; v=v?+v:0; v2=v2?+v2:v; if(v2<v) v2=v; return {b:id,c:c,v:v,v2:v2}; }
+    function mk(id,c,v,v2){ var b=book(id); c=+c; if(b.chapters===1&&!v&&c>1){ v=c; c=1; } if(!(c>=1&&c<=b.chapters)) return null; v=v?+v:0; v2=v2?+v2:v; if(v2<v) v2=v; return {b:id,c:c,v:v,v2:v2}; }
   }
 
   function boot(){
@@ -160,8 +160,9 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     try{ var mv=JSON.parse(localStorage.getItem('family-bible-reader-view')||'null'); localStorage.removeItem('family-bible-reader-view'); if(mv&&mv.v==='mem'&&Date.now()-(+mv.at||0)<10*60*1000){ view='mem'; mm=null; } }catch(e){}
     load();
   }
-  Promise.all([j('../data/bible/index.json'), j('../data/sermons.json').catch(function(){return {sermons:[]};})]).then(function(r){
-    idx=r[0]; sermons=(r[1]&&r[1].sermons)||[];
+  j('../data/bible/index.json').then(function(ix){ return [ix]; }).then(function(r){
+    idx=r[0];
+    j('../data/sermons.json').then(function(d){ sermons=(d&&d.sermons)||[]; if(view==='read'&&chap&&!chap.error&&editV==null&&sermonsFor(book(st.b),st.c).length) render(); }).catch(function(){});
     if(!idx.books.some(function(b){return b.id===st.b;})) st.b='heb';
     boot();
   }).catch(function(){ app.innerHTML='<div class="panel"><p>The Bible could not load. Check your connection and try again.</p></div>'; fit(); });
@@ -180,15 +181,17 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     try{ if(el) el.scrollIntoView({block:'center'}); else if(window.frameElement) window.frameElement.scrollIntoView({block:'start'}); }catch(e){}
   }
   function sermonsFor(b,c){
-    var name=b.name.toLowerCase();
     return sermons.filter(function(s){
-      var p=(s.passage||'').toLowerCase().replace(/\u2013|\u2014/g,'-');
-      if(p.indexOf(name+' ')!==0) return false;
-      var m=p.slice(name.length+1).match(/^(\d+)(?::(\d+))?(?:\s*-\s*(\d+)(?::(\d+))?)?/); if(!m) return false;
-      var a=+m[1], z=a; if(m[3]){ if(m[4]) z=+m[3]; else if(!m[2]) z=+m[3]; }
-      return c>=a && c<=z;
+      var cur=null;
+      return String(s.passage||'').replace(/[\u2013\u2014]/g,'-').split(/\s*;\s*/).some(function(p){
+        var m=p.trim().match(/^(.*?)\s*(\d{1,3})(?::(\d{1,3}))?(?:\s*-\s*(\d{1,3})(?::(\d{1,3}))?)?$/); if(!m) return false;
+        if(m[1].trim()){ cur=findBook(m[1]); } if(!cur) return false;
+        var bk=book(cur), a=+m[2], z=a; if(bk.chapters===1){ a=z=1; } else if(m[4]&&(m[5]||!m[3])) z=+m[4];
+        return cur===b.id && c>=a && c<=z;
+      });
     });
   }
+
   function count(o){ return Object.keys(o).length; }
   function head(b){
     var h='<div><p class="kick">Read the Bible</p><h1 class="t">'+(view==='read'?esc(b.name)+' '+st.c:view==='search'?'Search':view==='bm'?'Bookmarks':view==='mem'?'Memorize':'My notes')+'</h1></div>';
@@ -299,9 +302,9 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     return h;
   }
   function mark(t,res){
-    var s=esc(t);
+    var s=String(t);
     res.forEach(function(re){ s=s.replace(new RegExp(re.source,'gi'),function(m){ return '\u0001'+m+'\u0002'; }); });
-    return s.replace(/\u0001/g,'<mark>').replace(/\u0002/g,'</mark>');
+    return esc(s).replace(/\u0001/g,'<mark>').replace(/\u0002/g,'</mark>');
   }
   function reEsc(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
   function qnorm(s){ return String(s).replace(/[\u2018\u2019\u02bc]/g,"'").replace(/[\u201c\u201d]/g,'"'); }
@@ -368,6 +371,7 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     if(q('mk')) q('mk').onchange=function(){ st.marks=this.checked; openV=null; save(); render(); };
     if(q('pv')) q('pv').onclick=function(){ go(-1); };
     if(q('nx')) q('nx').onclick=function(){ go(1); };
+    if(q('sq')) q('sq').onfocus=function(){ if(!sdata[st.t]) getData(st.t).catch(function(){}); };
     if(q('sf')) q('sf').onsubmit=function(e){ e.preventDefault(); doSearch(q('sq').value); };
     if(q('smore')) q('smore').onclick=function(){ sshow+=100; render(); };
     if(q('aB')) q('aB').onclick=function(){ toggleBm(openV); };
@@ -438,7 +442,7 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     lset(MK,mems); return note; }
   function hideWords(x,lvl){ var w=String(x).split(/\s+/).filter(Boolean);
     return w.map(function(t,i){ var hide=lvl>=4||lvl===3||(lvl===2&&i%2===1)||(lvl===1&&i%3===2); if(!hide) return esc(t);
-      if(lvl>=4) return '<span class="mh">'+t.replace(/[A-Za-z\u00c0-\u024f]/g,'_')+'</span>'; var f=false; return '<span class="mh">'+esc(t.replace(/[A-Za-z\u00c0-\u024f]/g,function(c){ if(f) return '\u00b7'; f=true; return c; }))+'</span>'; }).join(' '); }
+      if(lvl>=4) return '<span class="mh">'+esc(t.replace(/[A-Za-z\u00c0-\u024f]/g,'_'))+'</span>'; var f=false; return '<span class="mh">'+esc(t.replace(/[A-Za-z\u00c0-\u024f]/g,function(c){ if(f) return '\u00b7'; f=true; return c; }))+'</span>'; }).join(' '); }
   function blanks(x,seed){ var w=String(x).split(/\s+/).filter(Boolean), cand=[]; w.forEach(function(t,i){ if(t.replace(/[^A-Za-z]/g,'').length>=3) cand.push(i); });
     var want=Math.max(1,Math.min(8,Math.ceil(cand.length/4))), step=Math.max(1,Math.floor(cand.length/want)), off=seed%step, pick={};
     for(var i=off;i<cand.length&&Object.keys(pick).length<want;i+=step) pick[cand[i]]=1; return {w:w,pick:pick}; }

@@ -1,8 +1,12 @@
 /* Family Bible Study service worker.
    Network-first for the shell and lesson file so a new pack is not stuck behind an old cache.
    Cache-first only for icons. Old caches are deleted when the version changes. */
-const VERSION = "2026.11.21.91";
+const VERSION = "2026.11.21.92";
 const CACHE = `family-bible-${VERSION}`;
+// Bible chapters and the search text live in their own cache that survives app updates.
+// Bump DATA_VERSION only if the Bible search text (grownups/data/bible-search/*.txt) changes.
+const DATA_VERSION = "1";
+const DATA_CACHE = `family-bible-data-${DATA_VERSION}`;
 const PRECACHE = [
   "./",
   "./index.html",
@@ -51,7 +55,7 @@ self.addEventListener("activate", (event) => {
     caches
       .keys()
       .then(async (keys) => {
-        const older = keys.filter((key) => key.startsWith("family-bible-") && key !== CACHE);
+        const older = keys.filter((key) => key.startsWith("family-bible-") && key !== CACHE && key !== DATA_CACHE);
         await Promise.all(older.map((key) => caches.delete(key)));
         await self.clients.claim();
         const windows = await self.clients.matchAll({ type: "window" });
@@ -82,6 +86,45 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
   if (!url.pathname.startsWith(SCOPE_PATH)) return;
+
+  if (url.pathname.includes("/grownups/data/bible-search/")) {
+    // ~1.3 MB per translation: cache-first, kept across app updates (DATA_VERSION).
+    event.respondWith(
+      caches.open(DATA_CACHE).then((cache) =>
+        cache.match(request).then(
+          (hit) =>
+            hit ||
+            fetch(request).then((response) => {
+              if (response.ok) cache.put(request, response.clone());
+              return response;
+            }),
+        ),
+      ),
+    );
+    return;
+  }
+
+  if (url.pathname.includes("/grownups/data/bible/")) {
+    // Chapters: answer from the phone at once, refresh in the background (stale-while-revalidate).
+    event.respondWith(
+      caches.open(DATA_CACHE).then((cache) =>
+        cache.match(request).then((hit) => {
+          const net = fetch(request)
+            .then((response) => {
+              if (response.ok) cache.put(request, response.clone());
+              return response;
+            })
+            .catch(() => hit || caches.match(request));
+          if (hit) {
+            event.waitUntil(net.catch(() => {}));
+            return hit;
+          }
+          return net.then((r) => r || caches.match(request)).then((r) => r || Response.error());
+        }),
+      ),
+    );
+    return;
+  }
 
   if (isShell(request, url) || url.pathname.includes("/grownups/data/")) {
     event.respondWith(
