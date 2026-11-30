@@ -34,6 +34,7 @@ select{font:inherit;font-weight:800;color:var(--color-ink);background:var(--colo
 .cmp b{color:var(--color-clay)}
 .cmp .ot{font-family:var(--font-fraunces),Georgia,serif;font-size:1.02rem;white-space:pre-line;margin:4px 0 8px}
 h2.s{font-size:1.1rem;margin:0 0 6px}
+h3.s3{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--color-clay);margin:10px 0 4px}
 ul.l{margin:6px 0 0;padding-left:18px}
 ul.l li{margin:6px 0}
 a{color:var(--color-clay);font-weight:700}
@@ -123,11 +124,16 @@ a{color:var(--color-clay);font-weight:700}
     h+=navHtml(b);
     // commentary
     h+='<div class="panel"><h2 class="s">Chapter notes</h2>';
-    if(chap.commentary){ h+='<p style="margin:0 0 6px">'+esc(chap.commentary.summary)+'</p>'; if(chap.commentary.takeaway) h+='<p style="margin:0"><b>For us:</b> '+esc(chap.commentary.takeaway)+'</p>'; h+='<p class="small">Short study note written for this app. Use the links below to hear your teachers on this passage.</p>'; }
+    if(chap.commentary){ var cm=chap.commentary;
+      h+='<p style="margin:0 0 8px">'+esc(cm.summary)+'</p>';
+      if(cm.key) h+='<h3 class="s3">Key verses and hard parts</h3><p style="margin:0 0 8px">'+esc(cm.key)+'</p>';
+      if(cm.christ) h+='<h3 class="s3">Pointing to Christ</h3><p style="margin:0 0 8px">'+esc(cm.christ)+'</p>';
+      if(cm.takeaway) h+='<p style="margin:0"><b>For us:</b> '+esc(cm.takeaway)+'</p>';
+      h+='<p class="small">Commentary written for this app in its own words, in line with the teachers below. Go deeper with their sermons and notes.</p>'; }
     else h+='<p class="hint">No study note for this chapter yet. Your teachers on '+esc(b.name)+' are below.</p>';
     var sm=sermonsFor(b,st.c);
     if(sm.length){ h+='<h2 class="s" style="margin-top:12px">Grace Life sermons</h2><ul class="l">'; sm.forEach(function(s){ h+='<li><b>'+esc(s.title)+'</b> ('+esc(s.passage)+', '+esc(s.sunday)+')'+(s.videoUrl?' — <a href="'+esc(s.videoUrl)+'" target="_blank" rel="noopener">watch</a>':'')+'. Full summary is in the Sermons tab.</li>'; }); h+='</ul>'; }
-    h+='<h2 class="s" style="margin-top:12px">From your teachers</h2><ul class="l">';
+    h+='<h2 class="s" style="margin-top:12px">Go deeper with your teachers</h2><ul class="l">';
     (chap.chapterLinks||[]).concat(b.links).forEach(function(l){ h+='<li><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+'</a></li>'; });
     h+='</ul></div>';
     h+='<p class="small">Scripture quotations taken from The Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide. Scripture quotations taken from the (LSB®) Legacy Standard Bible®, Copyright © 2021 by The Lockman Foundation. All rights reserved. Managed in partnership with Three Sixteen Publishing Inc. LSBible.org. Difference notes are a study aid written for this app.</p>';
