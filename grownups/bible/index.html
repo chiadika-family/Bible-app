@@ -47,6 +47,9 @@ a{color:var(--color-clay);font-weight:700}
 .btn.sm{min-height:36px;padding:0 12px;font-size:.88rem}
 .v{cursor:pointer}
 .v.hl{background:color-mix(in srgb,var(--color-gold) 85%,transparent);box-shadow:inset 3px 0 0 var(--color-clay)}
+.v.sel{background:color-mix(in srgb,var(--color-clay) 16%,transparent);box-shadow:inset 3px 0 0 var(--color-clay)}
+.passbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;padding:10px 12px;border-radius:16px;border:1px solid var(--color-clay);background:color-mix(in srgb,var(--color-gold) 55%,var(--color-card))}
+.passbar .pl{font-weight:800;flex:1 1 8em}
 .v .bmk,.v .ntk{font-family:var(--font-nunito),Nunito,sans-serif;font-size:.8rem;color:var(--color-clay);margin-left:6px;vertical-align:.15em}
 .acts{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px;font-family:var(--font-nunito),Nunito,sans-serif}
 .note,.ned{font-family:var(--font-nunito),Nunito,sans-serif;font-size:.95rem;line-height:1.5;margin:2px 0 12px;padding:10px 12px;border-radius:14px;background:#fff;border:1px dashed var(--color-clay);white-space:pre-wrap}
@@ -110,7 +113,7 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
   function lget(k){ try{ var o=JSON.parse(localStorage.getItem(k)||'{}'); return o&&typeof o==='object'&&!Array.isArray(o)?o:{}; }catch(e){ return {}; } }
   function lset(k,o){ try{ localStorage.setItem(k,JSON.stringify(o)); return true; }catch(e){ return false; } }
   var bms=lget(BK), notes=lget(NK), mems=lget(MK), mm=null;
-  var idx=null, sermons=[], chap=null, openV=null, editV=null, hl=null, view='read', flash='';
+  var idx=null, sermons=[], chap=null, openV=null, editV=null, hl=null, view='read', flash='', selA=null, pass=null;
   var sq='', sres=null, sshow=100, sbusy=false, smsg='', sdata={};
   var BOOKS=[["gen",50,"Genesis|Gen"],["exo",40,"Exodus|Exod|Exo|Ex"],["lev",27,"Leviticus|Lev"],["num",36,"Numbers|Num"],["deu",34,"Deuteronomy|Deut|Dt"],["jos",24,"Joshua|Josh"],["jdg",21,"Judges|Judg|Jdg"],["rut",4,"Ruth|Rth"],["1sa",31,"1 Samuel|1 Sam|1 Sa"],["2sa",24,"2 Samuel|2 Sam|2 Sa"],["1ki",22,"1 Kings|1 Kgs|1 Ki"],["2ki",25,"2 Kings|2 Kgs|2 Ki"],["1ch",29,"1 Chronicles|1 Chron|1 Chr"],["2ch",36,"2 Chronicles|2 Chron|2 Chr"],["ezr",10,"Ezra|Ezr"],["neh",13,"Nehemiah|Neh"],["est",10,"Esther|Esth|Est"],["job",42,"Job"],["psa",150,"Psalms|Psalm|Pss|Psa|Ps"],["pro",31,"Proverbs|Prov|Prv"],["ecc",12,"Ecclesiastes|Eccles|Eccl|Ecc|Qoh"],["sng",8,"Song of Songs|Song of Solomon|Song"],["isa",66,"Isaiah|Isa"],["jer",52,"Jeremiah|Jer"],["lam",5,"Lamentations|Lam"],["eze",48,"Ezekiel|Ezek|Eze"],["dan",12,"Daniel|Dan"],["hos",14,"Hosea|Hos"],["joe",3,"Joel"],["amo",9,"Amos"],["oba",1,"Obadiah|Obad|Ob"],["jon",4,"Jonah"],["mic",7,"Micah|Mic"],["nah",3,"Nahum|Nah"],["hab",3,"Habakkuk|Hab"],["zep",3,"Zephaniah|Zeph|Zep"],["hag",2,"Haggai|Hag"],["zec",14,"Zechariah|Zech|Zec"],["mal",4,"Malachi|Mal"],["mat",28,"Matthew|Matt|Mt"],["mrk",16,"Mark|Mk|Mrk"],["luk",24,"Luke|Luk|Lk"],["jhn",21,"John|Jn|Jhn"],["act",28,"Acts|Act"],["rom",16,"Romans|Rom"],["1co",16,"1 Corinthians|1 Cor"],["2co",13,"2 Corinthians|2 Cor"],["gal",6,"Galatians|Gal"],["eph",6,"Ephesians|Eph"],["php",4,"Philippians|Phil|Php"],["col",4,"Colossians|Col"],["1th",5,"1 Thessalonians|1 Thess|1 Thes|1 Th"],["2th",3,"2 Thessalonians|2 Thess|2 Thes|2 Th"],["1ti",6,"1 Timothy|1 Tim|1 Ti"],["2ti",4,"2 Timothy|2 Tim|2 Ti"],["tit",3,"Titus|Tit"],["phm",1,"Philemon|Philem|Phlm|Phm"],["heb",13,"Hebrews|Heb"],["jas",5,"James|Jas"],["1pe",5,"1 Peter|1 Pet|1 Pt"],["2pe",3,"2 Peter|2 Pet|2 Pt"],["1jn",5,"1 John|1 Jn|1 Jhn"],["2jn",1,"2 John|2 Jn"],["3jn",1,"3 John|3 Jn"],["jud",1,"Jude|Jud"],["rev",22,"Revelation|Rev"]];
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -119,6 +122,13 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
   function other(){ return st.t==='NIV'?'LSB':'NIV'; }
   function vkey(v){return parseInt(v,10)||0;}
   function vid(b,c,v){ return b+'.'+c+'.'+v; }
+  function passId(b,c,a,z){ a=+a;z=+z; if(z<a){ var t=a;a=z;z=t; } return b+'.'+c+'.'+a+(z>a?'-'+z:''); }
+  function passLab(b,c,a,z){ a=+a;z=+z; if(z<a){ var t=a;a=z;z=t; } return book(b).name+' '+c+':'+a+(z>a?'\u2013'+z:''); }
+  function coverId(v){ v=+v; var id=vid(st.b,st.c,v); if(mems[id]) return id; for(var k in mems){ var o=mems[k]; if(o&&o.b===st.b&&+o.c===+st.c){ var a=+o.v,z=+(o.v2||o.v); if(v>=a&&v<=z) return k; } } return null; }
+  function verseText(v,ch){ ch=ch||chap; if(!ch||ch.error) return ''; var m=st.t==='NIV'?ch.niv:ch.lsb, o=st.t==='NIV'?ch.lsb:ch.niv; return (m&&m[v]!=null)?String(m[v]).trim():((o&&o[v]!=null)?String(o[v]).trim():''); }
+  function rangeText(a,z,ch){ var xs=[]; for(var v=a;v<=z;v++){ var t=verseText(v,ch); if(t) xs.push(t); } return xs.join(' '); }
+  function lastV(ch){ ch=ch||chap; if(!ch||ch.error) return 0; return Math.max.apply(null, Object.keys(Object.assign({},ch.niv||{},ch.lsb||{})).map(vkey)); }
+  function setPass(b,c,a,z){ a=+a;z=+z; if(z<a){ var t=a;a=z;z=t; } pass={b:b,c:+c,from:a,to:z}; hl={b:b,c:+c,from:a,to:z}; }
   function refName(o){ return book(o.b).name+' '+o.c+':'+o.v; }
   function order(o){ return bidx(o.b)*1e6+o.c*1000+vkey(o.v); }
   function snip(t){ t=String(t||'').replace(/\s+/g,' ').trim(); return t.length>160?t.slice(0,157)+'…':t; }
@@ -168,13 +178,17 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
   }).catch(function(){ app.innerHTML='<div class="panel"><p>The Bible could not load. Check your connection and try again.</p></div>'; fit(); });
   window.addEventListener('hashchange',function(){ if(!idx) return; var r=parseRef(decodeURIComponent((location.hash||'').replace(/^#/,''))); if(r) jump(r); });
 
-  function jump(r){ st.b=r.b; st.c=r.c; view='read'; hl=r.v?{b:r.b,c:r.c,from:r.v,to:r.v2||r.v}:null; load(); }
+  function jump(r){ st.b=r.b; st.c=r.c; view='read'; selA=null;
+    if(!r.v&&!r.bookOnly){ pass={b:r.b,c:r.c,from:1,to:0,whole:true}; hl={b:r.b,c:r.c,from:1,to:999}; }
+    else if(r.v&&r.v2>r.v){ setPass(r.b,r.c,r.v,r.v2); }
+    else { pass=null; hl=r.v?{b:r.b,c:r.c,from:r.v,to:r.v2||r.v}:null; }
+    load(); }
   function load(){
     var b=book(st.b); if(st.c<1||st.c>b.chapters) st.c=1; save();
     if(hl&&(hl.b!==st.b||hl.c!==st.c)) hl=null;
     chap=null; openV=null; editV=null; render(true);
     var want=b.id+'/'+st.c;
-    j('../data/bible/'+want+'.json').then(function(d){ if(want!==st.b+'/'+st.c) return; chap=d; render(); scrollHl(); }).catch(function(){ if(want!==st.b+'/'+st.c) return; chap={error:true}; render(); });
+    j('../data/bible/'+want+'.json').then(function(d){ if(want!==st.b+'/'+st.c) return; chap=d; if(pass&&pass.whole&&pass.b===st.b&&pass.c===st.c){ var z=lastV(); if(z){ pass.from=1; pass.to=z; pass.whole=false; hl={b:st.b,c:st.c,from:1,to:z}; } } render(); scrollHl(); }).catch(function(){ if(want!==st.b+'/'+st.c) return; chap={error:true}; render(); });
   }
   function scrollHl(){
     var el=document.querySelector('.v.hl');
@@ -222,19 +236,26 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     var main=st.t==='NIV'?chap.niv:chap.lsb, alt=st.t==='NIV'?chap.lsb:chap.niv;
     var nd=Object.keys(chap.diffs).length;
     if(st.marks) h+='<p class="hint">'+(nd? nd+' verse'+(nd>1?'s':'')+' marked where the '+other()+' reads differently. Tap a marked verse to compare.':'No big wording differences marked in this chapter.')+'</p>';
-    h+='<p class="hint">Tap any verse to bookmark it, add your own note, or add it to your memorization list.</p>';
+    if(selA) h+='<p class="hint" id="rangeHint">Tap the last verse of the passage, or tap verse '+selA+' again to cancel.</p>';
+    else h+='<p class="hint">Tap any verse to bookmark it, add a note, or memorize it. To add a whole passage, tap Select passage on the first verse, then tap the last verse.</p>';
+    if(pass&&pass.b===st.b&&pass.c===st.c){ var pa=pass.from,pz=pass.to||lastV(); if(pz&&pz>=pa){ var pl=passLab(st.b,st.c,pa,pz),pid=passId(st.b,st.c,pa,pz),pon=!!mems[pid];
+      h+='<div class="passbar" data-testid="passage-bar"><span class="pl">'+esc(pl)+' <span class="small">'+esc(st.t)+'</span></span>';
+      if(pon) h+='<button class="btn sm pri" id="pAdd" data-testid="add-passage" data-on="1">\u2713 '+esc(pl)+' is on your memorization list</button><button class="btn sm" id="pRm" data-testid="remove-passage">Remove</button>';
+      else h+='<button class="btn sm pri" id="pAdd" data-testid="add-passage">Add passage ('+esc(pl)+') to memorization</button>';
+      if(selA) h+='<button class="btn sm" id="pCx" data-testid="cancel-range">Cancel select</button>';
+      h+='</div>'; } }
     if(st.marks && chap.yahweh) h+='<div class="panel banner"><p class="hint">'+(st.t==='NIV'?'In '+chap.yahweh+' verse'+(chap.yahweh>1?'s':'')+' here, the LSB writes God\'s personal name, <b>Yahweh</b>, where the NIV says <b>the LORD</b>. Same name (YHWH) in Hebrew—LSB spells it out, NIV follows the older custom.':'In '+chap.yahweh+' verse'+(chap.yahweh>1?'s':'')+' here, the NIV says <b>the LORD</b> where the LSB writes <b>Yahweh</b>. Both stand for God\'s personal name, YHWH.')+'</p></div>';
     h+='<div class="panel text">';
     var vs=Object.keys(Object.assign({},chap.niv,chap.lsb)).sort(function(a,b){return vkey(a)-vkey(b);});
     vs.forEach(function(v){
-      var d=st.marks?chap.diffs[v]:null, t=main[v], id=vid(b.id,st.c,v), bm=!!bms[id], nt=notes[id], op=openV===v, mz=!!mems[id];
-      var on=hl&&vkey(v)>=hl.from&&vkey(v)<=hl.to;
-      var cls='v'+(d?' d':'')+(op?' open':'')+(on?' hl':'')+(bm?' bm':'');
+      var d=st.marks?chap.diffs[v]:null, t=main[v], id=vid(b.id,st.c,v), bm=!!bms[id], nt=notes[id], op=openV===v, mz=!!coverId(v);
+      var on=hl&&vkey(v)>=hl.from&&vkey(v)<=hl.to, picking=selA&&((vkey(v)===+selA)||(pass&&vkey(v)>=pass.from&&vkey(v)<=pass.to));
+      var cls='v'+(d?' d':'')+(op?' open':'')+(on?' hl':'')+(picking?' sel':'')+(bm?' bm':'');
       var badges=(bm?'<span class="bmk" title="Bookmarked">★</span>':'')+(nt?'<span class="ntk" title="Has your note">✎</span>':'')+(mz?'<span class="mzk" title="On your memorization list">◆</span>':'');
       if(t==null){ if(!d) return; h+='<span class="'+cls+'" data-v="'+v+'" role="button" tabindex="0" aria-expanded="'+op+'"><sup>'+v+'</sup><i>Not in the '+st.t+' text</i><span class="mk">'+other()+'</span>'+badges+'</span>'; }
       else h+='<span class="'+cls+'" data-v="'+v+'" role="button" tabindex="0" aria-expanded="'+op+'"><sup>'+v+'</sup>'+esc(t)+(d?'<span class="mk">'+other()+' differs</span>':'')+badges+'</span>';
       if(op){
-        h+='<div class="acts" data-for="'+v+'"><button class="btn sm" id="aB">'+(bm?'★ Bookmarked':'☆ Bookmark')+'</button><button class="btn sm" id="aN">'+(nt?'✎ Edit note':'✎ Add note')+'</button>'+(t==null?'':'<button class="btn sm" id="aM">'+(mz?'✓ Memorizing':'＋ Memorize')+'</button>')+'</div>';
+        h+='<div class="acts" data-for="'+v+'"><button class="btn sm" id="aB">'+(bm?'★ Bookmarked':'☆ Bookmark')+'</button><button class="btn sm" id="aN">'+(nt?'✎ Edit note':'✎ Add note')+'</button>'+(t==null?'':'<button class="btn sm" id="aM">'+(mz?'✓ Memorizing':'＋ Memorize')+'</button><button class="btn sm" id="aR" data-testid="select-range">Select passage</button>')+'</div>';
         if(d){ var a=alt[v]; h+='<div class="cmp"><b>'+other()+' '+esc(b.name)+' '+st.c+':'+v+'</b><div class="ot">'+(a==null?'<i>Not in the '+other()+' text.</i>':esc(a))+'</div><b>Why it differs</b><br>'+esc(d.n)+'</div>'; }
       }
       if(editV===v){
@@ -271,7 +292,7 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     var c=st.c+dir;
     if(c<1){ if(i>0){ b=idx.books[i-1]; c=b.chapters; } else c=1; }
     else if(c>b.chapters){ if(i<idx.books.length-1){ b=idx.books[i+1]; c=1; } else c=b.chapters; }
-    st.b=b.id; st.c=c; hl=null; load(); try{ window.frameElement&&window.frameElement.scrollIntoView({block:'start'}); }catch(e){}
+    st.b=b.id; st.c=c; hl=null; pass=null; selA=null; load(); try{ window.frameElement&&window.frameElement.scrollIntoView({block:'start'}); }catch(e){}
   }
   // ---- lists ----
   function listHtml(which){
@@ -364,8 +385,8 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     if(q('vB')) q('vB').onclick=function(){ bms=lget(BK); if(view==='bm'){ view='read'; load(); } else { view='bm'; render(); } };
     if(q('vN')) q('vN').onclick=function(){ notes=lget(NK); if(view==='notes'){ view='read'; load(); } else { view='notes'; render(); } };
     if(q('back')) q('back').onclick=function(){ view='read'; mm=null; load(); };
-    if(q('bk')) q('bk').onchange=function(){ st.b=this.value; st.c=1; hl=null; load(); };
-    if(q('ch')) q('ch').onchange=function(){ st.c=+this.value; hl=null; load(); };
+    if(q('bk')) q('bk').onchange=function(){ st.b=this.value; st.c=1; hl=null; pass=null; selA=null; load(); };
+    if(q('ch')) q('ch').onchange=function(){ st.c=+this.value; hl=null; pass=null; selA=null; load(); };
     if(q('tN')) q('tN').onclick=function(){ st.t='NIV'; openV=null; save(); if(view==='search'&&sres){ doSearch(sq); } else render(); };
     if(q('tL')) q('tL').onclick=function(){ st.t='LSB'; openV=null; save(); if(view==='search'&&sres){ doSearch(sq); } else render(); };
     if(q('mk')) q('mk').onchange=function(){ st.marks=this.checked; openV=null; save(); render(); };
@@ -380,7 +401,9 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     if(q('nD')) q('nD').onclick=function(){ if(window.confirm('Delete this note?')) saveNote(editV,''); };
     if(q('nC')) q('nC').onclick=function(){ editV=null; render(); };
     document.querySelectorAll('.v[data-v]').forEach(function(el){
-      var f=function(){ var v=el.getAttribute('data-v'); if(openV===v){ openV=null; if(editV===v) editV=null; } else { openV=v; } render(); };
+      var f=function(){ var v=el.getAttribute('data-v');
+        if(selA){ if(String(v)===String(selA)){ selA=null; pass=null; hl=null; openV=null; render(); return; } setPass(st.b,st.c,selA,v); selA=null; openV=null; render(); scrollHl(); return; }
+        if(openV===v){ openV=null; if(editV===v) editV=null; } else { openV=v; } render(); };
       el.onclick=f; el.onkeydown=function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); f(); } };
     });
     document.querySelectorAll('[data-go]').forEach(function(el){ el.onclick=function(){ openId(el.getAttribute('data-go')); }; });
@@ -444,15 +467,15 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     return w.map(function(t,i){ var hide=lvl>=4||lvl===3||(lvl===2&&i%2===1)||(lvl===1&&i%3===2); if(!hide) return esc(t);
       if(lvl>=4) return '<span class="mh">'+esc(t.replace(/[A-Za-z\u00c0-\u024f]/g,'_'))+'</span>'; var f=false; return '<span class="mh">'+esc(t.replace(/[A-Za-z\u00c0-\u024f]/g,function(c){ if(f) return '\u00b7'; f=true; return c; }))+'</span>'; }).join(' '); }
   function blanks(x,seed){ var w=String(x).split(/\s+/).filter(Boolean), cand=[]; w.forEach(function(t,i){ if(t.replace(/[^A-Za-z]/g,'').length>=3) cand.push(i); });
-    var want=Math.max(1,Math.min(8,Math.ceil(cand.length/4))), step=Math.max(1,Math.floor(cand.length/want)), off=seed%step, pick={};
+    var want=Math.max(1,Math.min(16,Math.ceil(cand.length/4))), step=Math.max(1,Math.floor(cand.length/want)), off=seed%step, pick={};
     for(var i=off;i<cand.length&&Object.keys(pick).length<want;i+=step) pick[cand[i]]=1; return {w:w,pick:pick}; }
   function memHtml(){
     if(mm&&mm.k==='q') return quizHtml();
     if(mm&&mm.k==='p') return practiceHtml();
     var list=mine(), kids=kidVerses(), learned=list.filter(function(o){return o.learned;}).length;
-    var h='<p class="hint">Verses you are learning, kept on this phone'+(PID==='shared'?'':' for this profile')+'. Add one by tapping a verse while reading, or with “+ Memorize” on a lesson or sermon passage.</p>';
+    var h='<p class="hint">Verses and passages you are learning, kept on this phone'+(PID==='shared'?'':' for this profile')+'. Add one by tapping a verse while reading, or with “+ Memorize” on a lesson or sermon passage.</p>';
     h+='<div class="panel" data-testid="mem-mine"><h2 class="s">My verses</h2>';
-    if(!list.length) h+='<p class="hint" id="mEmpty">No verses yet. Tap a verse while reading, then tap ＋ Memorize. You can also add the kids’ verses below.</p>';
+    if(!list.length) h+='<p class="hint" id="mEmpty">No verses yet. Tap a verse while reading, or add a whole passage at once. You can also add the kids’ verses below.</p>';
     else{
       h+='<p id="mProg"><b>'+learned+' of '+list.length+' learned</b></p><div class="mbar" aria-hidden="true"><span style="width:'+Math.round(100*learned/list.length)+'%"></span></div>';
       h+='<div class="acts"><button class="btn pri" id="mQ">Quiz me on my verses</button></div><div class="list">';
@@ -508,6 +531,16 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     else h+='<p class="mmsg'+(q.ans.ok?' ok':' no')+'" id="qMsg" role="status">'+esc(q.ans.msg)+'</p><p class="mtext mpeek">'+esc(o.x)+'</p><div class="acts"><button class="btn sm pri" id="qN">'+(q.i+1<q.ids.length?'Next verse':'See my score')+'</button></div>';
     return h+'</div>';
   }
+  function addPass(b,c,a,z,src){
+    a=+a;z=+z; if(z<a){ var t=a;a=z;z=t; }
+    if(!chap||chap.error){ flash='The chapter is still loading.'; render(); return; }
+    var id=passId(b,c,a,z), lab=passLab(b,c,a,z); mems=lget(MK);
+    if(mems[id]){ flash=lab+' is already on your memorization list.'; render(); return; }
+    var x=rangeText(a,z); if(!x){ flash='Those verses are not in the '+st.t+' text.'; render(); return; }
+    mems[id]={b:b,c:+c,v:a,v2:z,r:lab,t:st.t,x:x,src:src||'',at:new Date().toISOString(),n:0,ok:0,learned:false};
+    flash=lset(MK,mems)?'Added '+lab+' ('+st.t+') to your memorization list.':'Could not save on this phone (storage is full or blocked).';
+    selA=null; render();
+  }
   function toggleMem(v){
     var id=vid(st.b,st.c,v), m=st.t==='NIV'?chap.niv:chap.lsb, t=m[v]; mems=lget(MK);
     if(mems[id]){ delete mems[id]; flash='Removed '+book(st.b).name+' '+st.c+':'+v+' from your memorization list.'; }
@@ -519,6 +552,10 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
   function memWire(q){
     if(q('vM')) q('vM').onclick=function(){ mems=lget(MK); mm=null; if(view==='mem'){ view='read'; load(); } else { view='mem'; render(); } };
     if(q('aM')) q('aM').onclick=function(){ toggleMem(openV); };
+    if(q('aR')) q('aR').onclick=function(){ selA=+openV; pass={b:st.b,c:st.c,from:selA,to:selA}; hl={b:st.b,c:st.c,from:selA,to:selA}; openV=null; flash='Tap the last verse of the passage.'; render(); };
+    if(q('pAdd')) q('pAdd').onclick=function(){ if(this.getAttribute('data-on')){ view='mem'; mm=null; render(); return; } if(pass) addPass(pass.b,pass.c,pass.from,pass.to||lastV(),''); };
+    if(q('pRm')) q('pRm').onclick=function(){ if(!pass) return; var id=passId(pass.b,pass.c,pass.from,pass.to||lastV()); mems=lget(MK); var o=mems[id]; if(!o) return; delete mems[id]; lset(MK,mems); flash='Removed '+passLab(pass.b,pass.c,pass.from,pass.to||lastV())+' from your memorization list.'; render(); };
+    if(q('pCx')) q('pCx').onclick=function(){ selA=null; pass=null; hl=null; flash=''; render(); };
     if(view!=='mem') return;
     var top=function(){ try{ window.frameElement&&window.frameElement.scrollIntoView({block:'start'}); }catch(e){} };
     if(q('mBk')) q('mBk').onclick=function(){ mm=null; render(); };
@@ -556,7 +593,7 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
       if(q('qA')) q('qA').onclick=function(){ var ids=mm.ids.slice(); for(var i=ids.length-1;i>0;i--){ var k=Math.floor(Math.random()*(i+1)), t=ids[i]; ids[i]=ids[k]; ids[k]=t; } mm={k:'q',ids:ids,i:0,right:0,ans:null,typed:''}; render(); };
     }
   }
-  window.__fbsReader={parseRef:function(q){return parseRef(q);},pid:PID,mcheck:mcheck,kidVerses:function(){return kidVerses();}};
+  window.__fbsReader={parseRef:function(q){return parseRef(q);},pid:PID,mcheck:mcheck,kidVerses:function(){return kidVerses();},passId:passId,coverId:coverId};
 })();
 </script>
 </body>
