@@ -1,7 +1,7 @@
 /* Family Bible Study service worker.
    Network-first for the shell and lesson file so a new pack is not stuck behind an old cache.
    Cache-first only for icons. Old caches are deleted when the version changes. */
-const VERSION = "2026.11.21.93";
+const VERSION = "2026.11.21.94";
 const CACHE = `family-bible-${VERSION}`;
 // Bible chapters and the search text live in their own cache that survives app updates.
 // Bump DATA_VERSION only if the Bible search text (grownups/data/bible-search/*.txt) changes.
