@@ -109,9 +109,10 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
   var BK='family-bible-bookmarks-v1:'+PID, NK='family-bible-notes-v1:'+PID, MK='family-bible-memorize-v1:'+PID, KPLAN='family-bible-memory-plan-v1', KPROG='family-bible-progress-v1';
   var st={b:'heb',c:1,t:'NIV',marks:true};
   try{ var s=JSON.parse(localStorage.getItem(KEY)||'{}'); for(var k in s) st[k]=s[k]; }catch(e){}
-  function save(){ try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){} }
+  function notifyCloud(){ try{ if(window.parent&&window.parent!==window) window.parent.dispatchEvent(new Event('bible-local-change')); }catch(e){} }
+  function save(){ try{ st.updatedAt=new Date().toISOString(); localStorage.setItem(KEY,JSON.stringify(st)); notifyCloud(); }catch(e){} }
   function lget(k){ try{ var o=JSON.parse(localStorage.getItem(k)||'{}'); return o&&typeof o==='object'&&!Array.isArray(o)?o:{}; }catch(e){ return {}; } }
-  function lset(k,o){ try{ localStorage.setItem(k,JSON.stringify(o)); return true; }catch(e){ return false; } }
+  function lset(k,o){ try{ localStorage.setItem(k,JSON.stringify(o)); notifyCloud(); return true; }catch(e){ return false; } }
   var bms=lget(BK), notes=lget(NK), mems=lget(MK), mm=null;
   var idx=null, sermons=[], chap=null, openV=null, editV=null, hl=null, view='read', flash='', selA=null, pass=null;
   var sq='', sres=null, sshow=100, sbusy=false, smsg='', sdata={};
@@ -523,13 +524,46 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
   }
   function quizHtml(){
     var q=mm, h='<div><button class="btn" id="mBk">‹ Back to Memorize</button></div><div class="panel" data-testid="mem-quiz">';
-    if(q.i>=q.ids.length){ return h+'<p class="kick">Quiz done</p><p id="qScore" class="mtext">You said '+q.right+' of '+q.ids.length+' from memory.</p><div class="acts"><button class="btn pri" id="qA">Quiz again</button></div></div>'; }
-    var o=lget(MK)[q.ids[q.i]]; if(!o){ q.i++; return quizHtml(); }
+    if(q.done){
+      h+='<p class="kick">Quiz done</p><p id="qScore" class="mtext">You said '+q.right+' of '+q.ids.length+' from memory.</p>';
+      h+='<div class="list" data-testid="mem-quiz-results">';
+      (q.results||[]).forEach(function(item){
+        h+='<div class="item mi" data-testid="mem-quiz-result"><b class="mr">'+esc(item.ref)+'</b> <span class="small">'+esc(item.t||'')+'</span>';
+        h+='<p class="mmsg'+(item.ok?' ok':' no')+'" role="status">'+esc(item.msg)+'</p>';
+        h+='<p class="mtext mpeek">'+esc(item.x)+'</p></div>';
+      });
+      h+='</div><div class="acts"><button class="btn pri" id="qA">Quiz again</button></div></div>';
+      return h;
+    }
+    var o=lget(MK)[q.ids[q.i]];
+    if(!o){
+      q.i++;
+      if(q.i>=q.ids.length){ finishQuiz(); return quizHtml(); }
+      return quizHtml();
+    }
+    var isLast=q.i+1>=q.ids.length;
     h+='<p class="kick">Quiz · verse '+(q.i+1)+' of '+q.ids.length+'</p><h2 class="s" id="qRef" data-id="'+esc(q.ids[q.i])+'">'+esc(mref(o,q.ids[q.i]))+' <span class="small">'+esc(o.t||'')+'</span></h2>';
-    h+='<label class="s3" for="qTx">Type it from memory</label><textarea id="qTx" rows="4" spellcheck="false"'+(q.ans?' readonly':'')+'>'+esc(q.typed||'')+'</textarea>';
-    if(!q.ans) h+='<div class="acts"><button class="btn sm pri" id="qC">Check</button><button class="btn sm" id="qS">I don’t know it yet</button></div>';
-    else h+='<p class="mmsg'+(q.ans.ok?' ok':' no')+'" id="qMsg" role="status">'+esc(q.ans.msg)+'</p><p class="mtext mpeek">'+esc(o.x)+'</p><div class="acts"><button class="btn sm pri" id="qN">'+(q.i+1<q.ids.length?'Next verse':'See my score')+'</button></div>';
+    h+='<label class="s3" for="qTx">Type it from memory</label><textarea id="qTx" rows="4" spellcheck="false">'+esc(q.typed||'')+'</textarea>';
+    h+='<div class="acts"><button class="btn sm pri" id="qC">'+(isLast?'Finish & grade':'Next verse')+'</button><button class="btn sm" id="qS">I don’t know it yet</button></div>';
     return h+'</div>';
+  }
+  function finishQuiz(){
+    var q=mm; if(!q||q.done) return;
+    var map=lget(MK), results=[], right=0;
+    (q.entries||[]).forEach(function(entry){
+      var o=map[entry.id]; if(!o) return;
+      var ref=mref(o,entry.id);
+      if(entry.skipped){
+        bump(entry.id,false);
+        results.push({id:entry.id,ref:ref,t:o.t||'',x:o.x,ok:false,msg:'That’s OK. Read it once more, and it will come back around.'});
+      } else {
+        var r=mcheck(entry.typed,o.x);
+        if(r.ok) right++;
+        r.msg+=bump(entry.id,r.ok);
+        results.push({id:entry.id,ref:ref,t:o.t||'',x:o.x,ok:r.ok,msg:r.msg});
+      }
+    });
+    q.right=right; q.results=results; q.done=true;
   }
   function addPass(b,c,a,z,src){
     a=+a;z=+z; if(z<a){ var t=a;a=z;z=t; }
@@ -559,11 +593,11 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     if(view!=='mem') return;
     var top=function(){ try{ window.frameElement&&window.frameElement.scrollIntoView({block:'start'}); }catch(e){} };
     if(q('mBk')) q('mBk').onclick=function(){ mm=null; render(); };
-    if(q('mQ')) q('mQ').onclick=function(){ var ids=mine().map(function(o){return o.id;}); for(var i=ids.length-1;i>0;i--){ var k=Math.floor(Math.random()*(i+1)), t=ids[i]; ids[i]=ids[k]; ids[k]=t; } mm={k:'q',ids:ids,i:0,right:0,ans:null,typed:''}; render(); top(); };
+    if(q('mQ')) q('mQ').onclick=function(){ var ids=mine().map(function(o){return o.id;}); for(var i=ids.length-1;i>0;i--){ var k=Math.floor(Math.random()*(i+1)), t=ids[i]; ids[i]=ids[k]; ids[k]=t; } mm={k:'q',ids:ids,i:0,right:0,entries:[],results:null,done:false,typed:''}; render(); top(); };
     if(q('mKA')) q('mKA').onclick=function(){ mems=lget(MK); var n=0, s=new Date().toISOString(); kidVerses().forEach(function(e){ if(addKid(e,s)) n++; }); flash=lset(MK,mems)?(n?'Added '+n+' of the kids’ verse'+(n>1?'s':'')+' to your list.':'All the kids’ verses are already on your list.'):'Could not save on this phone (storage is full or blocked).'; render(); };
     document.querySelectorAll('[data-ka]').forEach(function(el){ el.onclick=function(){ mems=lget(MK); var e=kidVerses().find(function(x){return x.id===el.getAttribute('data-ka');}); if(e&&addKid(e,new Date().toISOString())){ lset(MK,mems); flash='Added '+e.ref+' to your list.'; } render(); }; });
     document.querySelectorAll('[data-mr]').forEach(function(el){ el.onclick=function(){ mems=lget(MK); var id=el.getAttribute('data-mr'), o=mems[id]; if(!o) return; delete mems[id]; lset(MK,mems); flash='Removed '+mref(o,id)+' from your list.'; render(); }; });
-    document.querySelectorAll('[data-ml]').forEach(function(el){ el.onclick=function(){ mems=lget(MK); var o=mems[el.getAttribute('data-ml')]; if(!o) return; o.learned=!o.learned; lset(MK,mems); render(); }; });
+    document.querySelectorAll('[data-ml]').forEach(function(el){ el.onclick=function(){ mems=lget(MK); var o=mems[el.getAttribute('data-ml')]; if(!o) return; o.learned=!o.learned; o.last=new Date().toISOString(); lset(MK,mems); render(); }; });
     var startP=function(it){ mm={k:'p',it:it,step:'read',lvl:0,seed:0,msg:'',typed:''}; render(); top(); };
     document.querySelectorAll('[data-mp]').forEach(function(el){ el.onclick=function(){ var id=el.getAttribute('data-mp'), o=lget(MK)[id]; if(o) startP({id:id,r:mref(o,id),t:o.t||'',x:o.x,mine:true,label:o.src||''}); }; });
     document.querySelectorAll('[data-kp]').forEach(function(el){ el.onclick=function(){ var e=kidVerses().find(function(x){return x.id===el.getAttribute('data-kp');}); if(!e) return; var mn=!!lget(MK)[e.id]; startP({id:e.id,r:e.ref,t:e.t,x:mn?lget(MK)[e.id].x:e.x,mine:mn,label:e.label}); }; });
@@ -587,12 +621,24 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
         render(); };
     }
     if(mm&&mm.k==='q'){
-      if(q('qC')) q('qC').onclick=function(){ mm.typed=q('qTx').value; var o=lget(MK)[mm.ids[mm.i]]; var r=mcheck(mm.typed,o?o.x:''); if(!mwords(mm.typed).length){ mm.ans=null; flash=r.msg; render(); return; } if(r.ok) mm.right++; r.msg+=bump(mm.ids[mm.i],r.ok); mm.ans=r; render(); };
-      if(q('qS')) q('qS').onclick=function(){ mm.typed=q('qTx').value; bump(mm.ids[mm.i],false); mm.ans={ok:false,msg:'That’s OK. Read it once more, and it will come back around.'}; render(); };
-      if(q('qN')) q('qN').onclick=function(){ mm.i++; mm.ans=null; mm.typed=''; render(); };
-      if(q('qA')) q('qA').onclick=function(){ var ids=mm.ids.slice(); for(var i=ids.length-1;i>0;i--){ var k=Math.floor(Math.random()*(i+1)), t=ids[i]; ids[i]=ids[k]; ids[k]=t; } mm={k:'q',ids:ids,i:0,right:0,ans:null,typed:''}; render(); };
+      var advanceQuiz=function(entry){
+        mm.entries=mm.entries||[];
+        mm.entries.push(entry);
+        mm.i++;
+        mm.typed='';
+        if(mm.i>=mm.ids.length) finishQuiz();
+        render();
+      };
+      if(q('qC')) q('qC').onclick=function(){ var typed=q('qTx').value; if(!mwords(typed).length){ flash='Type the verse first, then continue.'; render(); return; } advanceQuiz({id:mm.ids[mm.i],typed:typed,skipped:false}); };
+      if(q('qS')) q('qS').onclick=function(){ advanceQuiz({id:mm.ids[mm.i],typed:'',skipped:true}); };
+      if(q('qA')) q('qA').onclick=function(){ var ids=mm.ids.slice(); for(var i=ids.length-1;i>0;i--){ var k=Math.floor(Math.random()*(i+1)), t=ids[i]; ids[i]=ids[k]; ids[k]=t; } mm={k:'q',ids:ids,i:0,right:0,entries:[],results:null,done:false,typed:''}; render(); };
     }
   }
+  window.addEventListener('bible-cloud-updated',function(){
+    bms=lget(BK); notes=lget(NK); mems=lget(MK);
+    try{ var s=JSON.parse(localStorage.getItem(KEY)||'{}'); if(s&&s.b) st.b=s.b; if(s&&s.c) st.c=s.c; if(s&&s.t) st.t=s.t; }catch(e){}
+    if(idx) render();
+  });
   window.__fbsReader={parseRef:function(q){return parseRef(q);},pid:PID,mcheck:mcheck,kidVerses:function(){return kidVerses();},passId:passId,coverId:coverId};
 })();
 </script>
