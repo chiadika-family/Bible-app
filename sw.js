@@ -19,15 +19,6 @@ const PRECACHE = [
   "./icon-maskable-512.png",
   "./apple-touch-icon.png",
   "./setup-qr.html",
-  "./grownups/data/lessons.json",
-  "./grownups/data/sermons.json",
-  "./grownups/data/tracks.json",
-  "./grownups/data/books.json",
-  "./grownups/data/flashcards.json",
-  "./grownups/data/roadmap.json",
-  "./grownups/data/version.txt",
-  "./grownups/bible/index.html",
-  "./grownups/data/bible/index.json",
 ];
 
 self.addEventListener("install", (event) => {
@@ -80,11 +71,14 @@ function isShell(request, url) {
   return (
     path.endsWith("/") ||
     path.endsWith("/index.html") ||
-    path.endsWith("/curriculum.json") ||
     path.endsWith("/version.txt") ||
-    path.endsWith("/sw.js") ||
-    path.includes("/_next/")
+    path.endsWith("/sw.js")
   );
+}
+
+function isDataFile(url) {
+  const path = url.pathname;
+  return path.endsWith("/curriculum.json") || path.includes("/grownups/data/");
 }
 
 const SCOPE_PATH = new URL("./", self.location.href).pathname;
@@ -140,7 +134,45 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (isShell(request, url) || url.pathname.includes("/grownups/data/")) {
+  if (url.pathname.includes("/_next/static/")) {
+    // Content-hashed Next.js JS/CSS/font assets: cache-first.
+    event.respondWith(
+      caches.open(CACHE).then((cache) =>
+        cache.match(request).then(
+          (hit) =>
+            hit ||
+            fetch(request).then((response) => {
+              if (response.ok) cache.put(request, response.clone());
+              return response;
+            }),
+        ),
+      ),
+    );
+    return;
+  }
+
+  if (isDataFile(url)) {
+    // Curriculum and grownups data: stale-while-revalidate so Saturday updates still arrive.
+    event.respondWith(
+      caches.open(CACHE).then(async (cache) => {
+        const hit = await cache.match(request);
+        const net = fetch(request)
+          .then((response) => {
+            if (response.ok) cache.put(request, response.clone());
+            return response;
+          })
+          .catch(() => hit || caches.match(request));
+        if (hit) {
+          event.waitUntil(net.catch(() => {}));
+          return hit;
+        }
+        return net.then((r) => r || Response.error());
+      }),
+    );
+    return;
+  }
+
+  if (isShell(request, url)) {
     event.respondWith(
       fetch(request)
         .then((response) => {
