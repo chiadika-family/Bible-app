@@ -85,12 +85,15 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
 <script>
 (function(){
   var app=document.getElementById('app');
-  // ---- Grown-ups gate: only runs inside the grown-ups area of the Family Bible Study app ----
+  // ---- Host gate: runs inside the grown-ups app or the kids Bible view of Family Bible Study ----
   var parentDoc=null;
   try{ if(window.parent!==window && window.parent.location.origin===location.origin){ parentDoc=window.parent.document; } }catch(e){}
   var gApp=parentDoc&&parentDoc.querySelector('[data-testid="grownups-app"]');
-  if(!gApp){
-    app.innerHTML='<div class="blocked"><h1 class="t">For adults</h1><p>Open the Bible from the Bible tab on a grown-up profile.</p></div>';
+  var kApp=parentDoc&&parentDoc.querySelector('[data-testid="kids-bible-view"]');
+  var host=gApp||kApp;
+  var isKidMode=Boolean(!gApp&&kApp);
+  if(!host){
+    app.innerHTML='<div class="blocked"><h1 class="t">For adults</h1><p>Open the Bible from the Bible tab in Family Bible Study.</p></div>';
     return;
   }
   // ---- borrow the app's theme and fonts ----
@@ -104,8 +107,8 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
   if(window.ResizeObserver) new ResizeObserver(fit).observe(document.body); window.addEventListener('load',fit);
 
   var KEY='family-bible-reader-v1', GOTO='family-bible-reader-goto';
-  // Personal data is kept per grown-up profile (data-profile on the grown-ups app), else shared on this phone.
-  var PID=(function(){ var p=gApp.getAttribute('data-profile'); return p&&/^[a-z0-9-]{2,40}$/.test(p)?p:'shared'; })();
+  // Personal data is kept per profile (data-profile on the host), else shared on this phone.
+  var PID=(function(){ var p=host.getAttribute('data-profile'); return p&&/^[a-z0-9-]{2,40}$/.test(p)?p:'shared'; })();
   var BK='family-bible-bookmarks-v1:'+PID, NK='family-bible-notes-v1:'+PID, MK='family-bible-memorize-v1:'+PID, KPLAN='family-bible-memory-plan-v1', KPROG='family-bible-progress-v1';
   var st={b:'heb',c:1,t:'NIV',marks:true};
   try{ var s=JSON.parse(localStorage.getItem(KEY)||'{}'); for(var k in s) st[k]=s[k]; }catch(e){}
@@ -168,12 +171,16 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     try{ var o=JSON.parse(localStorage.getItem(GOTO)||'null'); localStorage.removeItem(GOTO); if(o&&o.r&&Date.now()-(+o.at||0)<10*60*1000) g=o.r; }catch(e){}
     var r=(g&&parseRef(g))||(h&&parseRef(decodeURIComponent(h)));
     if(r){ jump(r); return; }
-    try{ var mv=JSON.parse(localStorage.getItem('family-bible-reader-view')||'null'); localStorage.removeItem('family-bible-reader-view'); if(mv&&mv.v==='mem'&&Date.now()-(+mv.at||0)<10*60*1000){ view='mem'; mm=null; } }catch(e){}
+    if(!isKidMode){
+      try{ var mv=JSON.parse(localStorage.getItem('family-bible-reader-view')||'null'); localStorage.removeItem('family-bible-reader-view'); if(mv&&mv.v==='mem'&&Date.now()-(+mv.at||0)<10*60*1000){ view='mem'; mm=null; } }catch(e){}
+    }
     load();
   }
   j('../data/bible/index.json').then(function(ix){ return [ix]; }).then(function(r){
     idx=r[0];
-    j('../data/sermons.json').then(function(d){ sermons=(d&&d.sermons)||[]; if(view==='read'&&chap&&!chap.error&&editV==null&&sermonsFor(book(st.b),st.c).length) render(); }).catch(function(){});
+    if(!isKidMode){
+      j('../data/sermons.json').then(function(d){ sermons=(d&&d.sermons)||[]; if(view==='read'&&chap&&!chap.error&&editV==null&&sermonsFor(book(st.b),st.c).length) render(); }).catch(function(){});
+    }
     if(!idx.books.some(function(b){return b.id===st.b;})) st.b='heb';
     boot();
   }).catch(function(){ app.innerHTML='<div class="panel"><p>The Bible could not load. Check your connection and try again.</p></div>'; fit(); });
@@ -210,7 +217,7 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
   function count(o){ return Object.keys(o).length; }
   function head(b){
     var h='<div><p class="kick">Read the Bible</p><h1 class="t">'+(view==='read'?esc(b.name)+' '+st.c:view==='search'?'Search':view==='bm'?'Bookmarks':view==='mem'?'Memorize':'My notes')+'</h1></div>';
-    h+='<div class="tools" role="group" aria-label="Bible tools"><button class="btn'+(view==='search'?' on':'')+'" id="vS">Search</button><button class="btn'+(view==='bm'?' on':'')+'" id="vB">Bookmarks ('+count(bms)+')</button><button class="btn'+(view==='notes'?' on':'')+'" id="vN">My notes ('+count(notes)+')</button><button class="btn'+(view==='mem'?' on':'')+'" id="vM">Memorize ('+count(mems)+')</button></div>';
+    h+='<div class="tools" role="group" aria-label="Bible tools"><button class="btn'+(view==='search'?' on':'')+'" id="vS">Search</button><button class="btn'+(view==='bm'?' on':'')+'" id="vB">Bookmarks ('+count(bms)+')</button><button class="btn'+(view==='notes'?' on':'')+'" id="vN">My notes ('+count(notes)+')</button>'+(isKidMode?'':'<button class="btn'+(view==='mem'?' on':'')+'" id="vM">Memorize ('+count(mems)+')</button>')+'</div>';
     if(view!=='read'&&!(view==='mem'&&mm)) h+='<div><button class="btn" id="back">‹ Back to '+esc(b.name)+' '+st.c+'</button></div>';
     return h;
   }
@@ -224,7 +231,8 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     var b=book(st.b), h=head(b);
     if(flash&&!loading){ h+='<p class="hint" role="status" id="flash">'+esc(flash)+'</p>'; flash=''; }
     if(view==='search'){ h+=transBar()+searchHtml(); app.innerHTML=h+COPY; wire(); fit(); return; }
-    if(view==='mem'){ h+=memHtml(); app.innerHTML=h+COPY; wire(); fit(); return; }
+    if(view==='mem'&&!isKidMode){ h+=memHtml(); app.innerHTML=h+COPY; wire(); fit(); return; }
+    if(view==='mem'&&isKidMode){ view='read'; }
     if(view==='bm'||view==='notes'){ h+=listHtml(view); app.innerHTML=h; wire(); fit(); return; }
     h+='<div class="pick"><select id="bk" aria-label="Book">';
     ['Old','New'].forEach(function(t){ h+='<optgroup label="'+t+' Testament">'; idx.books.filter(function(x){return x.testament===t;}).forEach(function(x){ h+='<option value="'+x.id+'"'+(x.id===b.id?' selected':'')+'>'+esc(x.name)+(x.commentary.length?' •':'')+'</option>'; }); h+='</optgroup>'; });
@@ -237,9 +245,10 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     var main=st.t==='NIV'?chap.niv:chap.lsb, alt=st.t==='NIV'?chap.lsb:chap.niv;
     var nd=Object.keys(chap.diffs).length;
     if(st.marks) h+='<p class="hint">'+(nd? nd+' verse'+(nd>1?'s':'')+' marked where the '+other()+' reads differently. Tap a marked verse to compare.':'No big wording differences marked in this chapter.')+'</p>';
-    if(selA) h+='<p class="hint" id="rangeHint">Tap the last verse of the passage, or tap verse '+selA+' again to cancel.</p>';
+    if(isKidMode) h+='<p class="hint">Tap any verse to bookmark it or add a note.</p>';
+    else if(selA) h+='<p class="hint" id="rangeHint">Tap the last verse of the passage, or tap verse '+selA+' again to cancel.</p>';
     else h+='<p class="hint">Tap any verse to bookmark it, add a note, or memorize it. To add a whole passage, tap Select passage on the first verse, then tap the last verse.</p>';
-    if(pass&&pass.b===st.b&&pass.c===st.c){ var pa=pass.from,pz=pass.to||lastV(); if(pz&&pz>=pa){ var pl=passLab(st.b,st.c,pa,pz),pid=passId(st.b,st.c,pa,pz),pon=!!mems[pid];
+    if(!isKidMode&&pass&&pass.b===st.b&&pass.c===st.c){ var pa=pass.from,pz=pass.to||lastV(); if(pz&&pz>=pa){ var pl=passLab(st.b,st.c,pa,pz),pid=passId(st.b,st.c,pa,pz),pon=!!mems[pid];
       h+='<div class="passbar" data-testid="passage-bar"><span class="pl">'+esc(pl)+' <span class="small">'+esc(st.t)+'</span></span>';
       if(pon) h+='<button class="btn sm pri" id="pAdd" data-testid="add-passage" data-on="1">\u2713 '+esc(pl)+' is on your memorization list</button><button class="btn sm" id="pRm" data-testid="remove-passage">Remove</button>';
       else h+='<button class="btn sm pri" id="pAdd" data-testid="add-passage">Add passage ('+esc(pl)+') to memorization</button>';
@@ -249,14 +258,14 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     h+='<div class="panel text">';
     var vs=Object.keys(Object.assign({},chap.niv,chap.lsb)).sort(function(a,b){return vkey(a)-vkey(b);});
     vs.forEach(function(v){
-      var d=st.marks?chap.diffs[v]:null, t=main[v], id=vid(b.id,st.c,v), bm=!!bms[id], nt=notes[id], op=openV===v, mz=!!coverId(v);
-      var on=hl&&vkey(v)>=hl.from&&vkey(v)<=hl.to, picking=selA&&((vkey(v)===+selA)||(pass&&vkey(v)>=pass.from&&vkey(v)<=pass.to));
+      var d=st.marks?chap.diffs[v]:null, t=main[v], id=vid(b.id,st.c,v), bm=!!bms[id], nt=notes[id], op=openV===v, mz=!isKidMode&&!!coverId(v);
+      var on=hl&&vkey(v)>=hl.from&&vkey(v)<=hl.to, picking=!isKidMode&&selA&&((vkey(v)===+selA)||(pass&&vkey(v)>=pass.from&&vkey(v)<=pass.to));
       var cls='v'+(d?' d':'')+(op?' open':'')+(on?' hl':'')+(picking?' sel':'')+(bm?' bm':'');
       var badges=(bm?'<span class="bmk" title="Bookmarked">★</span>':'')+(nt?'<span class="ntk" title="Has your note">✎</span>':'')+(mz?'<span class="mzk" title="On your memorization list">◆</span>':'');
       if(t==null){ if(!d) return; h+='<span class="'+cls+'" data-v="'+v+'" role="button" tabindex="0" aria-expanded="'+op+'"><sup>'+v+'</sup><i>Not in the '+st.t+' text</i><span class="mk">'+other()+'</span>'+badges+'</span>'; }
       else h+='<span class="'+cls+'" data-v="'+v+'" role="button" tabindex="0" aria-expanded="'+op+'"><sup>'+v+'</sup>'+esc(t)+(d?'<span class="mk">'+other()+' differs</span>':'')+badges+'</span>';
       if(op){
-        h+='<div class="acts" data-for="'+v+'"><button class="btn sm" id="aB">'+(bm?'★ Bookmarked':'☆ Bookmark')+'</button><button class="btn sm" id="aN">'+(nt?'✎ Edit note':'✎ Add note')+'</button>'+(t==null?'':'<button class="btn sm" id="aM">'+(mz?'✓ Memorizing':'＋ Memorize')+'</button><button class="btn sm" id="aR" data-testid="select-range">Select passage</button>')+'</div>';
+        h+='<div class="acts" data-for="'+v+'"><button class="btn sm" id="aB">'+(bm?'★ Bookmarked':'☆ Bookmark')+'</button><button class="btn sm" id="aN">'+(nt?'✎ Edit note':'✎ Add note')+'</button>'+(isKidMode||t==null?'':'<button class="btn sm" id="aM">'+(mz?'✓ Memorizing':'＋ Memorize')+'</button><button class="btn sm" id="aR" data-testid="select-range">Select passage</button>')+'</div>';
         if(d){ var a=alt[v]; h+='<div class="cmp"><b>'+other()+' '+esc(b.name)+' '+st.c+':'+v+'</b><div class="ot">'+(a==null?'<i>Not in the '+other()+' text.</i>':esc(a))+'</div><b>Why it differs</b><br>'+esc(d.n)+'</div>'; }
       }
       if(editV===v){
@@ -267,19 +276,24 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     });
     h+='</div>';
     h+=navHtml(b);
-    h+='<div class="panel"><h2 class="s">Chapter notes</h2>';
-    if(chap.commentary){ var cm=chap.commentary;
-      h+='<p style="margin:0 0 8px">'+esc(cm.summary)+'</p>';
-      if(cm.key) h+='<h3 class="s3">Key verses and hard parts</h3><p style="margin:0 0 8px">'+esc(cm.key)+'</p>';
-      if(cm.christ) h+='<h3 class="s3">Pointing to Christ</h3><p style="margin:0 0 8px">'+esc(cm.christ)+'</p>';
-      if(cm.takeaway) h+='<p style="margin:0"><b>For us:</b> '+esc(cm.takeaway)+'</p>';
-      h+='<p class="small">Commentary written for this app in its own words, in line with the teachers below. Go deeper with their sermons and notes.</p>'; }
-    else h+='<p class="hint">No study note for this chapter yet. Your teachers on '+esc(b.name)+' are below.</p>';
-    var sm=sermonsFor(b,st.c);
-    if(sm.length){ h+='<h2 class="s" style="margin-top:12px">Grace Life sermons</h2><ul class="l">'; sm.forEach(function(s){ h+='<li><b>'+esc(s.title)+'</b> ('+esc(s.passage)+', '+esc(s.sunday)+')'+(s.videoUrl?' — <a href="'+esc(s.videoUrl)+'" target="_blank" rel="noopener">watch</a>':'')+'. Full summary is in the Sermons tab.</li>'; }); h+='</ul>'; }
-    h+='<h2 class="s" style="margin-top:12px">Go deeper with your teachers</h2><ul class="l">';
-    (chap.chapterLinks||[]).concat(b.links).forEach(function(l){ h+='<li><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+'</a></li>'; });
-    h+='</ul></div>';
+    if(!isKidMode||chap.commentary){
+      h+='<div class="panel"><h2 class="s">Chapter notes</h2>';
+      if(chap.commentary){ var cm=chap.commentary;
+        h+='<p style="margin:0 0 8px">'+esc(cm.summary)+'</p>';
+        if(cm.key) h+='<h3 class="s3">Key verses and hard parts</h3><p style="margin:0 0 8px">'+esc(cm.key)+'</p>';
+        if(cm.christ) h+='<h3 class="s3">Pointing to Christ</h3><p style="margin:0 0 8px">'+esc(cm.christ)+'</p>';
+        if(cm.takeaway) h+='<p style="margin:0"><b>For us:</b> '+esc(cm.takeaway)+'</p>';
+        h+='<p class="small">Commentary written for this app in its own words'+(isKidMode?'.':', in line with the teachers below. Go deeper with their sermons and notes.')+'</p>'; }
+      else h+='<p class="hint">No study note for this chapter yet. Your teachers on '+esc(b.name)+' are below.</p>';
+      if(!isKidMode){
+        var sm=sermonsFor(b,st.c);
+        if(sm.length){ h+='<h2 class="s" style="margin-top:12px">Grace Life sermons</h2><ul class="l">'; sm.forEach(function(s){ h+='<li><b>'+esc(s.title)+'</b> ('+esc(s.passage)+', '+esc(s.sunday)+')'+(s.videoUrl?' — <a href="'+esc(s.videoUrl)+'" target="_blank" rel="noopener">watch</a>':'')+'. Full summary is in the Sermons tab.</li>'; }); h+='</ul>'; }
+        h+='<h2 class="s" style="margin-top:12px">Go deeper with your teachers</h2><ul class="l">';
+        (chap.chapterLinks||[]).concat(b.links).forEach(function(l){ h+='<li><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+'</a></li>'; });
+        h+='</ul>';
+      }
+      h+='</div>';
+    }
     h+=COPY;
     app.innerHTML=h; wire(); fit();
   }
@@ -584,6 +598,7 @@ input.fb{font:inherit;font-size:1rem;color:var(--color-ink);background:var(--col
     render();
   }
   function memWire(q){
+    if(isKidMode) return;
     if(q('vM')) q('vM').onclick=function(){ mems=lget(MK); mm=null; if(view==='mem'){ view='read'; load(); } else { view='mem'; render(); } };
     if(q('aM')) q('aM').onclick=function(){ toggleMem(openV); };
     if(q('aR')) q('aR').onclick=function(){ selA=+openV; pass={b:st.b,c:st.c,from:selA,to:selA}; hl={b:st.b,c:st.c,from:selA,to:selA}; openV=null; flash='Tap the last verse of the passage.'; render(); };
