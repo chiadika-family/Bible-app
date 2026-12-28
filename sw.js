@@ -1,7 +1,7 @@
 /* Family Bible Study service worker.
    Network-first for the shell and lesson file so a new pack is not stuck behind an old cache.
    Cache-first only for icons. Old caches are deleted when the version changes. */
-const VERSION = "2026.11.21.96";
+const VERSION = "2026.11.21.97";
 const CACHE = `family-bible-${VERSION}`;
 // Bible chapters and the search text live in their own cache that survives app updates.
 // Bump DATA_VERSION only if the Bible search text (grownups/data/bible-search/*.txt) changes.
@@ -39,6 +39,21 @@ self.addEventListener("install", (event) => {
       )
       .then(() => self.skipWaiting()),
   );
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data?.type === "PRECACHE_SERMONS") {
+    event.waitUntil(
+      caches
+        .open(CACHE)
+        .then((cache) =>
+          cache
+            .add(new Request(new URL("./grownups/data/sermons.json", self.location.href).href, { cache: "reload" }))
+            .catch(() => null),
+        )
+        .catch(() => null),
+    );
+  }
 });
 
 self.addEventListener("activate", (event) => {
@@ -147,6 +162,22 @@ self.addEventListener("fetch", (event) => {
             }),
         ),
       ),
+    );
+    return;
+  }
+
+  if (url.pathname.endsWith("/grownups/data/sermons.json")) {
+    // Sermons update on Sundays: always network-first so a new sermon is never behind stale-while-revalidate.
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request).then((hit) => hit || Response.error())),
     );
     return;
   }
