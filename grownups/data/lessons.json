@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.11.21.329",
+  "contentVersion": "2026.11.21.330",
   "copyright": "Scripture quotations taken from The Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc. Used with permission of Zondervan. All rights reserved worldwide. www.zondervan.com",
   "tracks": [
     {
@@ -21,8 +21,6 @@
         "11",
         "12",
         "13",
-        "13a",
-        "13b",
         "14",
         "15",
         "16",
@@ -396,8 +394,6 @@
         "w11",
         "w12",
         "w13",
-        "w13a",
-        "w13b",
         "w14",
         "w15",
         "w16",
@@ -803,8 +799,6 @@
       "lessonIds": [
         "9",
         "13",
-        "13a",
-        "13b",
         "14"
       ]
     },
@@ -859,8 +853,6 @@
       "lessonIds": [
         "w9",
         "w13",
-        "w13a",
-        "w13b",
         "w14"
       ]
     },
@@ -1869,7 +1861,8 @@
           "label": "Grace Life Doctrines",
           "url": "https://yourgracelife.com/doctrines"
         }
-      ]
+      ],
+      "placement": "extra"
     },
     {
       "id": "13b",
@@ -1906,7 +1899,8 @@
           "label": "BibleProject, 1 Corinthians",
           "url": "https://bibleproject.com/videos/1-corinthians/"
         }
-      ]
+      ],
+      "placement": "extra"
     },
     {
       "id": "w1",
@@ -2312,7 +2306,8 @@
           "label": "Grace Life Doctrines",
           "url": "https://yourgracelife.com/doctrines"
         }
-      ]
+      ],
+      "placement": "extra"
     },
     {
       "id": "w13b",
@@ -2357,12 +2352,13 @@
           "label": "BibleProject, 1 Corinthians",
           "url": "https://bibleproject.com/videos/1-corinthians/"
         }
-      ]
+      ],
+      "placement": "extra"
     },
     {
       "id": "14",
       "number": 14,
-      "date": "2026-11-15",
+      "date": "2026-11-13",
       "title": "The Lord's Supper, remembering the Lord's death until he comes",
       "track": "church-practices",
       "audience": "man",
@@ -2407,7 +2403,7 @@
     {
       "id": "w14",
       "number": 14,
-      "date": "2026-11-15",
+      "date": "2026-11-13",
       "title": "The Lord's Supper, remembering the Lord's death until he comes",
       "track": "church-practices-women",
       "audience": "woman",
@@ -2460,7 +2456,7 @@
     {
       "id": "15",
       "number": 15,
-      "date": "2026-11-16",
+      "date": "2026-11-14",
       "title": "Worship, offering your whole life to God",
       "track": "foundations",
       "audience": "man",
@@ -2514,7 +2510,7 @@
     {
       "id": "w15",
       "number": 15,
-      "date": "2026-11-16",
+      "date": "2026-11-14",
       "title": "Worship, offering your whole life to God",
       "track": "foundations-women",
       "audience": "woman",
@@ -2576,7 +2572,7 @@
     {
       "id": "16",
       "number": 16,
-      "date": "2026-11-17",
+      "date": "2026-11-15",
       "title": "Gathering as God's people, and rest for your souls",
       "track": "foundations",
       "audience": "man",
@@ -2630,7 +2626,7 @@
     {
       "id": "w16",
       "number": 16,
-      "date": "2026-11-17",
+      "date": "2026-11-15",
       "title": "Gathering as God's people, and rest for your souls",
       "track": "foundations-women",
       "audience": "woman",
@@ -3193,7 +3189,7 @@
     {
       "id": "17",
       "number": 17,
-      "date": "2026-11-18",
+      "date": "2026-11-16",
       "title": "Giving and generosity, sowing generously and giving cheerfully",
       "passages": [
         "2 Corinthians 9:6–15",
@@ -3255,7 +3251,7 @@
     {
       "id": "w17",
       "number": 17,
-      "date": "2026-11-18",
+      "date": "2026-11-16",
       "title": "Giving and generosity, sowing generously and giving cheerfully",
       "passages": [
         "2 Corinthians 9:6–15",
@@ -3321,7 +3317,7 @@
     {
       "id": "18",
       "number": 18,
-      "date": "2026-11-19",
+      "date": "2026-11-17",
       "title": "Sharing your faith: sent with good news",
       "passages": [
         "Matthew 28:16–20",
@@ -3375,7 +3371,7 @@
     {
       "id": "w18",
       "number": 18,
-      "date": "2026-11-19",
+      "date": "2026-11-17",
       "title": "Sharing your faith: sent with good news",
       "passages": [
         "Matthew 28:16–20",
@@ -3433,7 +3429,7 @@
     {
       "id": "19",
       "number": 19,
-      "date": "2026-11-20",
+      "date": "2026-11-18",
       "title": "A ready witness in ordinary life",
       "passages": [
         "1 Peter 3:13–17",
@@ -3491,7 +3487,7 @@
     {
       "id": "w19",
       "number": 19,
-      "date": "2026-11-20",
+      "date": "2026-11-18",
       "title": "A ready witness in ordinary life",
       "passages": [
         "1 Peter 3:13–17",
@@ -3553,7 +3549,7 @@
     {
       "id": "20",
       "number": 20,
-      "date": "2026-11-21",
+      "date": "2026-11-19",
       "title": "Spiritual warfare: the full armor of God",
       "passages": [
         "Ephesians 6:10–18"
@@ -3590,7 +3586,7 @@
     {
       "id": "w20",
       "number": 20,
-      "date": "2026-11-21",
+      "date": "2026-11-19",
       "title": "Spiritual warfare: the full armor of God",
       "passages": [
         "Ephesians 6:10–18"
@@ -3635,7 +3631,7 @@
     {
       "id": "21",
       "number": 21,
-      "date": "2026-11-22",
+      "date": "2026-11-20",
       "title": "The enemy is real, but greater is He who is in you",
       "passages": [
         "1 John 4:4",
@@ -3689,7 +3685,7 @@
     {
       "id": "w21",
       "number": 21,
-      "date": "2026-11-22",
+      "date": "2026-11-20",
       "title": "The enemy is real, but greater is He who is in you",
       "passages": [
         "1 John 4:4",
@@ -3747,7 +3743,7 @@
     {
       "id": "22",
       "number": 22,
-      "date": "2026-11-23",
+      "date": "2026-11-21",
       "title": "Identity in Christ: a new creation",
       "passages": [
         "2 Corinthians 5:14–21",
@@ -3797,7 +3793,7 @@
     {
       "id": "w22",
       "number": 22,
-      "date": "2026-11-23",
+      "date": "2026-11-21",
       "title": "Identity in Christ: a new creation",
       "passages": [
         "2 Corinthians 5:14–21",
@@ -3851,7 +3847,7 @@
     {
       "id": "23",
       "number": 23,
-      "date": "2026-11-24",
+      "date": "2026-11-22",
       "title": "Who you are in Christ, blessed with every spiritual blessing",
       "passages": [
         "Ephesians 1:3–14"
@@ -3892,7 +3888,7 @@
     {
       "id": "w23",
       "number": 23,
-      "date": "2026-11-24",
+      "date": "2026-11-22",
       "title": "Who you are in Christ, blessed with every spiritual blessing",
       "passages": [
         "Ephesians 1:3–14"
@@ -3937,7 +3933,7 @@
     {
       "id": "24",
       "number": 24,
-      "date": "2026-11-25",
+      "date": "2026-11-23",
       "title": "Sanctification: growing in holiness",
       "passages": [
         "1 Thessalonians 4:1–8",
@@ -3991,7 +3987,7 @@
     {
       "id": "w24",
       "number": 24,
-      "date": "2026-11-25",
+      "date": "2026-11-23",
       "title": "Sanctification: growing in holiness",
       "passages": [
         "1 Thessalonians 4:1–8",
@@ -4049,7 +4045,7 @@
     {
       "id": "25",
       "number": 25,
-      "date": "2026-11-26",
+      "date": "2026-11-24",
       "title": "The greatest commandment: love God and love your neighbor",
       "passages": [
         "Matthew 22:34–40",
@@ -4099,7 +4095,7 @@
     {
       "id": "w25",
       "number": 25,
-      "date": "2026-11-26",
+      "date": "2026-11-24",
       "title": "The greatest commandment: love God and love your neighbor",
       "passages": [
         "Matthew 22:34–40",
@@ -4153,7 +4149,7 @@
     {
       "id": "26",
       "number": 26,
-      "date": "2026-11-27",
+      "date": "2026-11-25",
       "title": "Forgiving others as you have been forgiven",
       "passages": [
         "Matthew 18:21–35",
@@ -4207,7 +4203,7 @@
     {
       "id": "w26",
       "number": 26,
-      "date": "2026-11-27",
+      "date": "2026-11-25",
       "title": "Forgiving others as you have been forgiven",
       "passages": [
         "Matthew 18:21–35",
@@ -4265,7 +4261,7 @@
     {
       "id": "27",
       "number": 27,
-      "date": "2026-11-28",
+      "date": "2026-11-26",
       "title": "Spiritual gifts and one body in Christ",
       "passages": [
         "1 Corinthians 12:4–27",
@@ -4319,7 +4315,7 @@
     {
       "id": "w27",
       "number": 27,
-      "date": "2026-11-28",
+      "date": "2026-11-26",
       "title": "Spiritual gifts and one body in Christ",
       "passages": [
         "1 Corinthians 12:4–27",
@@ -4381,7 +4377,7 @@
     {
       "id": "28",
       "number": 28,
-      "date": "2026-11-29",
+      "date": "2026-11-27",
       "title": "Suffering, hope, and the God who is near",
       "passages": [
         "Romans 8:18–28",
@@ -4435,7 +4431,7 @@
     {
       "id": "w28",
       "number": 28,
-      "date": "2026-11-29",
+      "date": "2026-11-27",
       "title": "Suffering, hope, and the God who is near",
       "passages": [
         "Romans 8:18–28",
@@ -4493,7 +4489,7 @@
     {
       "id": "29",
       "number": 29,
-      "date": "2026-11-30",
+      "date": "2026-11-28",
       "title": "The blessed hope: the resurrection and the Lord’s return",
       "passages": [
         "1 Thessalonians 4:13–18",
@@ -4547,7 +4543,7 @@
     {
       "id": "w29",
       "number": 29,
-      "date": "2026-11-30",
+      "date": "2026-11-28",
       "title": "The blessed hope: the resurrection and the Lord’s return",
       "passages": [
         "1 Thessalonians 4:13–18",
@@ -4605,7 +4601,7 @@
     {
       "id": "30",
       "number": 30,
-      "date": "2026-12-01",
+      "date": "2026-11-29",
       "title": "The fear of the Lord, and a life of thanksgiving",
       "passages": [
         "Proverbs 9:10",
@@ -4655,7 +4651,7 @@
     {
       "id": "w30",
       "number": 30,
-      "date": "2026-12-01",
+      "date": "2026-11-29",
       "title": "The fear of the Lord, and a life of thanksgiving",
       "passages": [
         "Proverbs 9:10",
@@ -4709,7 +4705,7 @@
     {
       "id": "31",
       "number": 31,
-      "date": "2026-12-02",
+      "date": "2026-11-30",
       "title": "Genesis: in the beginning, God creates",
       "passages": [
         "Genesis 1:1–2:3"
@@ -4750,7 +4746,7 @@
     {
       "id": "w31",
       "number": 31,
-      "date": "2026-12-02",
+      "date": "2026-11-30",
       "title": "Genesis: in the beginning, God creates",
       "passages": [
         "Genesis 1:1–2:3"
@@ -4799,7 +4795,7 @@
     {
       "id": "32",
       "number": 32,
-      "date": "2026-12-03",
+      "date": "2026-12-01",
       "title": "Genesis: the fall, and the first promise of a Savior",
       "passages": [
         "Genesis 3:1–24"
@@ -4840,7 +4836,7 @@
     {
       "id": "w32",
       "number": 32,
-      "date": "2026-12-03",
+      "date": "2026-12-01",
       "title": "Genesis: the fall, and the first promise of a Savior",
       "passages": [
         "Genesis 3:1–24"
@@ -4885,7 +4881,7 @@
     {
       "id": "33",
       "number": 33,
-      "date": "2026-12-04",
+      "date": "2026-12-02",
       "title": "Genesis: Noah, the flood, and God’s covenant",
       "passages": [
         "Genesis 6:9–22",
@@ -4935,7 +4931,7 @@
     {
       "id": "w33",
       "number": 33,
-      "date": "2026-12-04",
+      "date": "2026-12-02",
       "title": "Genesis: Noah, the flood, and God’s covenant",
       "passages": [
         "Genesis 6:9–22",
@@ -4989,7 +4985,7 @@
     {
       "id": "34",
       "number": 34,
-      "date": "2026-12-05",
+      "date": "2026-12-03",
       "title": "Genesis: Abraham, called and counted righteous",
       "passages": [
         "Genesis 12:1–9",
@@ -5035,7 +5031,7 @@
     {
       "id": "w34",
       "number": 34,
-      "date": "2026-12-05",
+      "date": "2026-12-03",
       "title": "Genesis: Abraham, called and counted righteous",
       "passages": [
         "Genesis 12:1–9",
@@ -5085,7 +5081,7 @@
     {
       "id": "35",
       "number": 35,
-      "date": "2026-12-06",
+      "date": "2026-12-04",
       "title": "Genesis: Abraham tested, and the Lord will provide",
       "passages": [
         "Genesis 22:1–18"
@@ -5126,7 +5122,7 @@
     {
       "id": "w35",
       "number": 35,
-      "date": "2026-12-06",
+      "date": "2026-12-04",
       "title": "Genesis: Abraham tested, and the Lord will provide",
       "passages": [
         "Genesis 22:1–18"
@@ -5167,7 +5163,7 @@
     {
       "id": "36",
       "number": 36,
-      "date": "2026-12-07",
+      "date": "2026-12-05",
       "title": "Genesis: Jacob wrestles, and Joseph the dreamer",
       "passages": [
         "Genesis 32:22–32",
@@ -5217,7 +5213,7 @@
     {
       "id": "w36",
       "number": 36,
-      "date": "2026-12-07",
+      "date": "2026-12-05",
       "title": "Genesis: Jacob wrestles, and Joseph the dreamer",
       "passages": [
         "Genesis 32:22–32",
@@ -5267,7 +5263,7 @@
     {
       "id": "37",
       "number": 37,
-      "date": "2026-12-08",
+      "date": "2026-12-06",
       "title": "Genesis: Joseph forgives — God meant it for good",
       "passages": [
         "Genesis 45:1–15",
@@ -5317,7 +5313,7 @@
     {
       "id": "w37",
       "number": 37,
-      "date": "2026-12-08",
+      "date": "2026-12-06",
       "title": "Genesis: Joseph forgives — God meant it for good",
       "passages": [
         "Genesis 45:1–15",
@@ -5371,7 +5367,7 @@
     {
       "id": "38",
       "number": 38,
-      "date": "2026-12-09",
+      "date": "2026-12-07",
       "title": "Exodus: a people oppressed, and a deliverer born",
       "passages": [
         "Exodus 1:8–22",
@@ -5421,7 +5417,7 @@
     {
       "id": "w38",
       "number": 38,
-      "date": "2026-12-09",
+      "date": "2026-12-07",
       "title": "Exodus: a people oppressed, and a deliverer born",
       "passages": [
         "Exodus 1:8–22",
@@ -5471,7 +5467,7 @@
     {
       "id": "39",
       "number": 39,
-      "date": "2026-12-10",
+      "date": "2026-12-08",
       "title": "Exodus: the burning bush — I AM sends Moses",
       "passages": [
         "Exodus 3:1–15"
@@ -5508,7 +5504,7 @@
     {
       "id": "w39",
       "number": 39,
-      "date": "2026-12-10",
+      "date": "2026-12-08",
       "title": "Exodus: the burning bush — I AM sends Moses",
       "passages": [
         "Exodus 3:1–15"
@@ -5545,7 +5541,7 @@
     {
       "id": "40",
       "number": 40,
-      "date": "2026-12-11",
+      "date": "2026-12-09",
       "title": "Exodus: Passover — saved by the blood",
       "passages": [
         "Exodus 12:1–13",
@@ -5591,7 +5587,7 @@
     {
       "id": "w40",
       "number": 40,
-      "date": "2026-12-11",
+      "date": "2026-12-09",
       "title": "Exodus: Passover — saved by the blood",
       "passages": [
         "Exodus 12:1–13",
@@ -5637,7 +5633,7 @@
     {
       "id": "41",
       "number": 41,
-      "date": "2026-12-12",
+      "date": "2026-12-10",
       "title": "Exodus: through the sea — the Lord fights for you",
       "passages": [
         "Exodus 14:10–31"
@@ -5674,7 +5670,7 @@
     {
       "id": "w41",
       "number": 41,
-      "date": "2026-12-12",
+      "date": "2026-12-10",
       "title": "Exodus: through the sea — the Lord fights for you",
       "passages": [
         "Exodus 14:10–31"
@@ -5715,7 +5711,7 @@
     {
       "id": "42",
       "number": 42,
-      "date": "2026-12-13",
+      "date": "2026-12-11",
       "title": "Exodus: Sinai and the Ten Commandments",
       "passages": [
         "Exodus 19:1–8",
@@ -5761,7 +5757,7 @@
     {
       "id": "w42",
       "number": 42,
-      "date": "2026-12-13",
+      "date": "2026-12-11",
       "title": "Exodus: Sinai and the Ten Commandments",
       "passages": [
         "Exodus 19:1–8",
@@ -5807,7 +5803,7 @@
     {
       "id": "43",
       "number": 43,
-      "date": "2026-12-14",
+      "date": "2026-12-12",
       "title": "Exodus: the golden calf, and Moses sees God's glory",
       "passages": [
         "Exodus 32:1–14",
@@ -5853,7 +5849,7 @@
     {
       "id": "w43",
       "number": 43,
-      "date": "2026-12-14",
+      "date": "2026-12-12",
       "title": "Exodus: the golden calf, and Moses sees God's glory",
       "passages": [
         "Exodus 32:1–14",
@@ -5899,7 +5895,7 @@
     {
       "id": "44",
       "number": 44,
-      "date": "2026-12-15",
+      "date": "2026-12-13",
       "title": "Exodus: the tabernacle — God dwells with his people",
       "passages": [
         "Exodus 40:1–17",
@@ -5945,7 +5941,7 @@
     {
       "id": "w44",
       "number": 44,
-      "date": "2026-12-15",
+      "date": "2026-12-13",
       "title": "Exodus: the tabernacle — God dwells with his people",
       "passages": [
         "Exodus 40:1–17",
@@ -5991,7 +5987,7 @@
     {
       "id": "45",
       "number": 45,
-      "date": "2026-12-16",
+      "date": "2026-12-14",
       "title": "Leviticus: sacrifice and the Day of Atonement",
       "passages": [
         "Leviticus 1:1–9",
@@ -6037,7 +6033,7 @@
     {
       "id": "w45",
       "number": 45,
-      "date": "2026-12-16",
+      "date": "2026-12-14",
       "title": "Leviticus: sacrifice and the Day of Atonement",
       "passages": [
         "Leviticus 1:1–9",
@@ -6083,7 +6079,7 @@
     {
       "id": "46",
       "number": 46,
-      "date": "2026-12-17",
+      "date": "2026-12-15",
       "title": "Leviticus: be holy, for I am holy",
       "passages": [
         "Leviticus 11:44–45",
@@ -6129,7 +6125,7 @@
     {
       "id": "w46",
       "number": 46,
-      "date": "2026-12-17",
+      "date": "2026-12-15",
       "title": "Leviticus: be holy, for I am holy",
       "passages": [
         "Leviticus 11:44–45",
@@ -6175,7 +6171,7 @@
     {
       "id": "47",
       "number": 47,
-      "date": "2026-12-18",
+      "date": "2026-12-16",
       "title": "Leviticus: the appointed feasts of the Lord",
       "passages": [
         "Leviticus 23:1–22"
@@ -6212,7 +6208,7 @@
     {
       "id": "w47",
       "number": 47,
-      "date": "2026-12-18",
+      "date": "2026-12-16",
       "title": "Leviticus: the appointed feasts of the Lord",
       "passages": [
         "Leviticus 23:1–22"
@@ -6249,7 +6245,7 @@
     {
       "id": "48",
       "number": 48,
-      "date": "2026-12-19",
+      "date": "2026-12-17",
       "title": "Leviticus: Jubilee, rest, and covenant blessing",
       "passages": [
         "Leviticus 25:8–24",
@@ -6295,7 +6291,7 @@
     {
       "id": "w48",
       "number": 48,
-      "date": "2026-12-19",
+      "date": "2026-12-17",
       "title": "Leviticus: Jubilee, rest, and covenant blessing",
       "passages": [
         "Leviticus 25:8–24",
@@ -6341,7 +6337,7 @@
     {
       "id": "49",
       "number": 49,
-      "date": "2026-12-20",
+      "date": "2026-12-18",
       "title": "Numbers: the priestly blessing, and the cloud",
       "passages": [
         "Numbers 6:22–27",
@@ -6383,7 +6379,7 @@
     {
       "id": "w49",
       "number": 49,
-      "date": "2026-12-20",
+      "date": "2026-12-18",
       "title": "Numbers: the priestly blessing, and the cloud",
       "passages": [
         "Numbers 6:22–27",
@@ -6429,7 +6425,7 @@
     {
       "id": "50",
       "number": 50,
-      "date": "2026-12-21",
+      "date": "2026-12-19",
       "title": "Numbers: spies, unbelief, and a forty-year delay",
       "passages": [
         "Numbers 13:26–14:12",
@@ -6475,7 +6471,7 @@
     {
       "id": "w50",
       "number": 50,
-      "date": "2026-12-21",
+      "date": "2026-12-19",
       "title": "Numbers: spies, unbelief, and a forty-year delay",
       "passages": [
         "Numbers 13:26–14:12",
@@ -6521,7 +6517,7 @@
     {
       "id": "51",
       "number": 51,
-      "date": "2026-12-22",
+      "date": "2026-12-20",
       "title": "Numbers: water from the rock, and the bronze serpent",
       "passages": [
         "Numbers 20:1–13",
@@ -6563,7 +6559,7 @@
     {
       "id": "w51",
       "number": 51,
-      "date": "2026-12-22",
+      "date": "2026-12-20",
       "title": "Numbers: water from the rock, and the bronze serpent",
       "passages": [
         "Numbers 20:1–13",
@@ -6609,7 +6605,7 @@
     {
       "id": "52",
       "number": 52,
-      "date": "2026-12-23",
+      "date": "2026-12-21",
       "title": "Numbers: Balaam, a talking donkey, and a coming King",
       "passages": [
         "Numbers 22:21–35",
@@ -6655,7 +6651,7 @@
     {
       "id": "w52",
       "number": 52,
-      "date": "2026-12-23",
+      "date": "2026-12-21",
       "title": "Numbers: Balaam, a talking donkey, and a coming King",
       "passages": [
         "Numbers 22:21–35",
@@ -6701,7 +6697,7 @@
     {
       "id": "53",
       "number": 53,
-      "date": "2026-12-24",
+      "date": "2026-12-22",
       "title": "Deuteronomy: hear, O Israel — remember and obey",
       "passages": [
         "Deuteronomy 4:1–14",
@@ -6743,7 +6739,7 @@
     {
       "id": "w53",
       "number": 53,
-      "date": "2026-12-24",
+      "date": "2026-12-22",
       "title": "Deuteronomy: hear, O Israel — remember and obey",
       "passages": [
         "Deuteronomy 4:1–14",
@@ -6789,7 +6785,7 @@
     {
       "id": "54",
       "number": 54,
-      "date": "2026-12-25",
+      "date": "2026-12-23",
       "title": "Deuteronomy: love the Lord with all your heart",
       "passages": [
         "Deuteronomy 6:1–15"
@@ -6822,7 +6818,7 @@
     {
       "id": "w54",
       "number": 54,
-      "date": "2026-12-25",
+      "date": "2026-12-23",
       "title": "Deuteronomy: love the Lord with all your heart",
       "passages": [
         "Deuteronomy 6:1–15"
@@ -6859,7 +6855,7 @@
     {
       "id": "55",
       "number": 55,
-      "date": "2026-12-26",
+      "date": "2026-12-24",
       "title": "Deuteronomy: do not forget the Lord in the land",
       "passages": [
         "Deuteronomy 8:1–18"
@@ -6888,7 +6884,7 @@
     {
       "id": "w55",
       "number": 55,
-      "date": "2026-12-26",
+      "date": "2026-12-24",
       "title": "Deuteronomy: do not forget the Lord in the land",
       "passages": [
         "Deuteronomy 8:1–18"
@@ -6921,7 +6917,7 @@
     {
       "id": "56",
       "number": 56,
-      "date": "2026-12-27",
+      "date": "2026-12-25",
       "title": "Deuteronomy: a prophet like Moses, and choose life",
       "passages": [
         "Deuteronomy 18:15–22",
@@ -6963,7 +6959,7 @@
     {
       "id": "w56",
       "number": 56,
-      "date": "2026-12-27",
+      "date": "2026-12-25",
       "title": "Deuteronomy: a prophet like Moses, and choose life",
       "passages": [
         "Deuteronomy 18:15–22",
@@ -7009,7 +7005,7 @@
     {
       "id": "57",
       "number": 57,
-      "date": "2026-12-28",
+      "date": "2026-12-26",
       "title": "Deuteronomy: be strong and courageous — Moses dies, Joshua rises",
       "passages": [
         "Deuteronomy 31:1–8",
@@ -7055,7 +7051,7 @@
     {
       "id": "w57",
       "number": 57,
-      "date": "2026-12-28",
+      "date": "2026-12-26",
       "title": "Deuteronomy: be strong and courageous — Moses dies, Joshua rises",
       "passages": [
         "Deuteronomy 31:1–8",
@@ -7101,7 +7097,7 @@
     {
       "id": "58",
       "number": 58,
-      "date": "2026-12-29",
+      "date": "2026-12-27",
       "title": "Joshua: be strong — Rahab hides the spies",
       "passages": [
         "Joshua 1:1–9",
@@ -7147,7 +7143,7 @@
     {
       "id": "w58",
       "number": 58,
-      "date": "2026-12-29",
+      "date": "2026-12-27",
       "title": "Joshua: be strong — Rahab hides the spies",
       "passages": [
         "Joshua 1:1–9",
@@ -7197,7 +7193,7 @@
     {
       "id": "59",
       "number": 59,
-      "date": "2026-12-30",
+      "date": "2026-12-28",
       "title": "Joshua: through the Jordan, and the walls of Jericho",
       "passages": [
         "Joshua 3:14–17",
@@ -7243,7 +7239,7 @@
     {
       "id": "w59",
       "number": 59,
-      "date": "2026-12-30",
+      "date": "2026-12-28",
       "title": "Joshua: through the Jordan, and the walls of Jericho",
       "passages": [
         "Joshua 3:14–17",
@@ -7293,7 +7289,7 @@
     {
       "id": "60",
       "number": 60,
-      "date": "2026-12-31",
+      "date": "2026-12-29",
       "title": "Joshua: choose this day whom you will serve",
       "passages": [
         "Joshua 23:1–16",
@@ -7335,7 +7331,7 @@
     {
       "id": "w60",
       "number": 60,
-      "date": "2026-12-31",
+      "date": "2026-12-29",
       "title": "Joshua: choose this day whom you will serve",
       "passages": [
         "Joshua 23:1–16",
@@ -7381,7 +7377,7 @@
     {
       "id": "61",
       "number": 61,
-      "date": "2027-01-01",
+      "date": "2026-12-30",
       "title": "Judges: a cycle of sin, slavery, and deliverance",
       "passages": [
         "Judges 2:6–19"
@@ -7414,7 +7410,7 @@
     {
       "id": "w61",
       "number": 61,
-      "date": "2027-01-01",
+      "date": "2026-12-30",
       "title": "Judges: a cycle of sin, slavery, and deliverance",
       "passages": [
         "Judges 2:6–19"
@@ -7451,7 +7447,7 @@
     {
       "id": "62",
       "number": 62,
-      "date": "2027-01-02",
+      "date": "2026-12-31",
       "title": "Judges: Gideon — the Lord is with the weak",
       "passages": [
         "Judges 6:11–24",
@@ -7502,7 +7498,7 @@
     {
       "id": "w62",
       "number": 62,
-      "date": "2027-01-02",
+      "date": "2026-12-31",
       "title": "Judges: Gideon — the Lord is with the weak",
       "passages": [
         "Judges 6:11–24",
@@ -7557,7 +7553,7 @@
     {
       "id": "63",
       "number": 63,
-      "date": "2027-01-03",
+      "date": "2027-01-01",
       "title": "Judges: Samson, and everyone doing what is right in their own eyes",
       "passages": [
         "Judges 16:4–30",
@@ -7595,7 +7591,7 @@
     {
       "id": "w63",
       "number": 63,
-      "date": "2027-01-03",
+      "date": "2027-01-01",
       "title": "Judges: Samson, and everyone doing what is right in their own eyes",
       "passages": [
         "Judges 16:4–30",
@@ -7637,7 +7633,7 @@
     {
       "id": "64",
       "number": 64,
-      "date": "2027-01-04",
+      "date": "2027-01-02",
       "title": "Ruth: where you go I will go",
       "passages": [
         "Ruth 1:1–18"
@@ -7670,7 +7666,7 @@
     {
       "id": "w64",
       "number": 64,
-      "date": "2027-01-04",
+      "date": "2027-01-02",
       "title": "Ruth: where you go I will go",
       "passages": [
         "Ruth 1:1–18"
@@ -7707,7 +7703,7 @@
     {
       "id": "65",
       "number": 65,
-      "date": "2027-01-05",
+      "date": "2027-01-03",
       "title": "Ruth: the kinsman-redeemer — from bitterness to blessing",
       "passages": [
         "Ruth 2:1–12",
@@ -7749,7 +7745,7 @@
     {
       "id": "w65",
       "number": 65,
-      "date": "2027-01-05",
+      "date": "2027-01-03",
       "title": "Ruth: the kinsman-redeemer — from bitterness to blessing",
       "passages": [
         "Ruth 2:1–12",
@@ -7791,7 +7787,7 @@
     {
       "id": "66",
       "number": 66,
-      "date": "2027-01-06",
+      "date": "2027-01-04",
       "title": "1 Samuel: Hannah’s prayer, and Samuel hears the Lord",
       "passages": [
         "1 Samuel 1:9–28",
@@ -7833,7 +7829,7 @@
     {
       "id": "w66",
       "number": 66,
-      "date": "2027-01-06",
+      "date": "2027-01-04",
       "title": "1 Samuel: Hannah’s prayer, and Samuel hears the Lord",
       "passages": [
         "1 Samuel 1:9–28",
@@ -7879,7 +7875,7 @@
     {
       "id": "67",
       "number": 67,
-      "date": "2027-01-07",
+      "date": "2027-01-05",
       "title": "1 Samuel: give us a king — Israel wants to be like the nations",
       "passages": [
         "1 Samuel 8:1–22"
@@ -7912,7 +7908,7 @@
     {
       "id": "w67",
       "number": 67,
-      "date": "2027-01-07",
+      "date": "2027-01-05",
       "title": "1 Samuel: give us a king — Israel wants to be like the nations",
       "passages": [
         "1 Samuel 8:1–22"
@@ -7945,7 +7941,7 @@
     {
       "id": "68",
       "number": 68,
-      "date": "2027-01-08",
+      "date": "2027-01-06",
       "title": "1 Samuel: David anointed, and Goliath falls",
       "passages": [
         "1 Samuel 16:1–13",
@@ -7983,7 +7979,7 @@
     {
       "id": "w68",
       "number": 68,
-      "date": "2027-01-08",
+      "date": "2027-01-06",
       "title": "1 Samuel: David anointed, and Goliath falls",
       "passages": [
         "1 Samuel 16:1–13",
@@ -8021,7 +8017,7 @@
     {
       "id": "69",
       "number": 69,
-      "date": "2027-01-09",
+      "date": "2027-01-07",
       "title": "1 Samuel: Jonathan’s friendship, and David spares Saul",
       "passages": [
         "1 Samuel 18:1–16",
@@ -8063,7 +8059,7 @@
     {
       "id": "w69",
       "number": 69,
-      "date": "2027-01-09",
+      "date": "2027-01-07",
       "title": "1 Samuel: Jonathan’s friendship, and David spares Saul",
       "passages": [
         "1 Samuel 18:1–16",
@@ -8105,7 +8101,7 @@
     {
       "id": "70",
       "number": 70,
-      "date": "2027-01-10",
+      "date": "2027-01-08",
       "title": "1 Samuel: Saul’s fall — seeking the Lord too late",
       "passages": [
         "1 Samuel 28:3–20",
@@ -8143,7 +8139,7 @@
     {
       "id": "w70",
       "number": 70,
-      "date": "2027-01-10",
+      "date": "2027-01-08",
       "title": "1 Samuel: Saul’s fall — seeking the Lord too late",
       "passages": [
         "1 Samuel 28:3–20",
@@ -8181,7 +8177,7 @@
     {
       "id": "71",
       "number": 71,
-      "date": "2027-01-11",
+      "date": "2027-01-09",
       "title": "2 Samuel: David the king, and an everlasting house",
       "passages": [
         "2 Samuel 5:1–12",
@@ -8223,7 +8219,7 @@
     {
       "id": "w71",
       "number": 71,
-      "date": "2027-01-11",
+      "date": "2027-01-09",
       "title": "2 Samuel: David the king, and an everlasting house",
       "passages": [
         "2 Samuel 5:1–12",
@@ -8265,7 +8261,7 @@
     {
       "id": "72",
       "number": 72,
-      "date": "2027-01-12",
+      "date": "2027-01-10",
       "title": "2 Samuel: David and Bathsheba — a king falls",
       "passages": [
         "2 Samuel 11:1–17",
@@ -8307,7 +8303,7 @@
     {
       "id": "w72",
       "number": 72,
-      "date": "2027-01-12",
+      "date": "2027-01-10",
       "title": "2 Samuel: David and Bathsheba — a king falls",
       "passages": [
         "2 Samuel 11:1–17",
@@ -8349,7 +8345,7 @@
     {
       "id": "73",
       "number": 73,
-      "date": "2027-01-13",
+      "date": "2027-01-11",
       "title": "2 Samuel: you are the man — confession and mercy",
       "passages": [
         "2 Samuel 12:1–13",
@@ -8391,7 +8387,7 @@
     {
       "id": "w73",
       "number": 73,
-      "date": "2027-01-13",
+      "date": "2027-01-11",
       "title": "2 Samuel: you are the man — confession and mercy",
       "passages": [
         "2 Samuel 12:1–13",
@@ -8441,7 +8437,7 @@
     {
       "id": "74",
       "number": 74,
-      "date": "2027-01-14",
+      "date": "2027-01-12",
       "title": "2 Samuel: David’s song — the Lord is my rock",
       "passages": [
         "2 Samuel 22:1–7",
@@ -8483,7 +8479,7 @@
     {
       "id": "w74",
       "number": 74,
-      "date": "2027-01-14",
+      "date": "2027-01-12",
       "title": "2 Samuel: David’s song — the Lord is my rock",
       "passages": [
         "2 Samuel 22:1–7",
@@ -8525,7 +8521,7 @@
     {
       "id": "75",
       "number": 75,
-      "date": "2027-01-15",
+      "date": "2027-01-13",
       "title": "1 Kings: Solomon asks for wisdom",
       "passages": [
         "1 Kings 3:3–15",
@@ -8571,7 +8567,7 @@
     {
       "id": "w75",
       "number": 75,
-      "date": "2027-01-15",
+      "date": "2027-01-13",
       "title": "1 Kings: Solomon asks for wisdom",
       "passages": [
         "1 Kings 3:3–15",
@@ -8617,7 +8613,7 @@
     {
       "id": "76",
       "number": 76,
-      "date": "2027-01-16",
+      "date": "2027-01-14",
       "title": "1 Kings: the temple dedicated — will God really dwell on earth?",
       "passages": [
         "1 Kings 8:22–30",
@@ -8655,7 +8651,7 @@
     {
       "id": "w76",
       "number": 76,
-      "date": "2027-01-16",
+      "date": "2027-01-14",
       "title": "1 Kings: the temple dedicated — will God really dwell on earth?",
       "passages": [
         "1 Kings 8:22–30",
@@ -8693,7 +8689,7 @@
     {
       "id": "77",
       "number": 77,
-      "date": "2027-01-17",
+      "date": "2027-01-15",
       "title": "1 Kings: a divided heart, and a divided kingdom",
       "passages": [
         "1 Kings 11:1–13",
@@ -8735,7 +8731,7 @@
     {
       "id": "w77",
       "number": 77,
-      "date": "2027-01-17",
+      "date": "2027-01-15",
       "title": "1 Kings: a divided heart, and a divided kingdom",
       "passages": [
         "1 Kings 11:1–13",
@@ -8777,7 +8773,7 @@
     {
       "id": "78",
       "number": 78,
-      "date": "2027-01-18",
+      "date": "2027-01-16",
       "title": "1 Kings: Elijah on Carmel — the Lord, he is God",
       "passages": [
         "1 Kings 18:16–39"
@@ -8810,7 +8806,7 @@
     {
       "id": "w78",
       "number": 78,
-      "date": "2027-01-18",
+      "date": "2027-01-16",
       "title": "1 Kings: Elijah on Carmel — the Lord, he is God",
       "passages": [
         "1 Kings 18:16–39"
@@ -8843,7 +8839,7 @@
     {
       "id": "79",
       "number": 79,
-      "date": "2027-01-19",
+      "date": "2027-01-17",
       "title": "2 Kings: Elisha’s mantle, and Naaman washed clean",
       "passages": [
         "2 Kings 2:1–14",
@@ -8881,7 +8877,7 @@
     {
       "id": "w79",
       "number": 79,
-      "date": "2027-01-19",
+      "date": "2027-01-17",
       "title": "2 Kings: Elisha’s mantle, and Naaman washed clean",
       "passages": [
         "2 Kings 2:1–14",
@@ -8923,7 +8919,7 @@
     {
       "id": "80",
       "number": 80,
-      "date": "2027-01-20",
+      "date": "2027-01-18",
       "title": "2 Kings: Israel falls — they would not listen",
       "passages": [
         "2 Kings 17:5–23"
@@ -8952,7 +8948,7 @@
     {
       "id": "w80",
       "number": 80,
-      "date": "2027-01-20",
+      "date": "2027-01-18",
       "title": "2 Kings: Israel falls — they would not listen",
       "passages": [
         "2 Kings 17:5–23"
@@ -8981,7 +8977,7 @@
     {
       "id": "81",
       "number": 81,
-      "date": "2027-01-21",
+      "date": "2027-01-19",
       "title": "2 Kings: Hezekiah — a king who trusted the Lord",
       "passages": [
         "2 Kings 18:1–8",
@@ -9032,7 +9028,7 @@
     {
       "id": "w81",
       "number": 81,
-      "date": "2027-01-21",
+      "date": "2027-01-19",
       "title": "2 Kings: Hezekiah — a king who trusted the Lord",
       "passages": [
         "2 Kings 18:1–8",
@@ -9087,7 +9083,7 @@
     {
       "id": "82",
       "number": 82,
-      "date": "2027-01-22",
+      "date": "2027-01-20",
       "title": "2 Kings: Josiah and the rediscovered Book",
       "passages": [
         "2 Kings 22:1–13",
@@ -9134,7 +9130,7 @@
     {
       "id": "w82",
       "number": 82,
-      "date": "2027-01-22",
+      "date": "2027-01-20",
       "title": "2 Kings: Josiah and the rediscovered Book",
       "passages": [
         "2 Kings 22:1–13",
@@ -9181,7 +9177,7 @@
     {
       "id": "83",
       "number": 83,
-      "date": "2027-01-23",
+      "date": "2027-01-21",
       "title": "1 Chronicles: give thanks — David’s song of praise",
       "passages": [
         "1 Chronicles 16:7–36"
@@ -9210,7 +9206,7 @@
     {
       "id": "w83",
       "number": 83,
-      "date": "2027-01-23",
+      "date": "2027-01-21",
       "title": "1 Chronicles: give thanks — David’s song of praise",
       "passages": [
         "1 Chronicles 16:7–36"
@@ -9239,7 +9235,7 @@
     {
       "id": "84",
       "number": 84,
-      "date": "2027-01-24",
+      "date": "2027-01-22",
       "title": "1 Chronicles: who am I, Lord, that you have brought me this far?",
       "passages": [
         "1 Chronicles 17:16–27"
@@ -9272,7 +9268,7 @@
     {
       "id": "w84",
       "number": 84,
-      "date": "2027-01-24",
+      "date": "2027-01-22",
       "title": "1 Chronicles: who am I, Lord, that you have brought me this far?",
       "passages": [
         "1 Chronicles 17:16–27"
@@ -9305,7 +9301,7 @@
     {
       "id": "85",
       "number": 85,
-      "date": "2027-01-25",
+      "date": "2027-01-23",
       "title": "1 Chronicles: everything comes from you",
       "passages": [
         "1 Chronicles 29:10–20"
@@ -9338,7 +9334,7 @@
     {
       "id": "w85",
       "number": 85,
-      "date": "2027-01-25",
+      "date": "2027-01-23",
       "title": "1 Chronicles: everything comes from you",
       "passages": [
         "1 Chronicles 29:10–20"
@@ -9371,7 +9367,7 @@
     {
       "id": "86",
       "number": 86,
-      "date": "2027-01-26",
+      "date": "2027-01-24",
       "title": "2 Chronicles: if my people, who are called by my name, will humble themselves",
       "passages": [
         "2 Chronicles 7:11–22"
@@ -9404,7 +9400,7 @@
     {
       "id": "w86",
       "number": 86,
-      "date": "2027-01-26",
+      "date": "2027-01-24",
       "title": "2 Chronicles: if my people, who are called by my name, will humble themselves",
       "passages": [
         "2 Chronicles 7:11–22"
@@ -9441,7 +9437,7 @@
     {
       "id": "87",
       "number": 87,
-      "date": "2027-01-27",
+      "date": "2027-01-25",
       "title": "2 Chronicles: the battle belongs to the Lord",
       "passages": [
         "2 Chronicles 20:1–22"
@@ -9474,7 +9470,7 @@
     {
       "id": "w87",
       "number": 87,
-      "date": "2027-01-27",
+      "date": "2027-01-25",
       "title": "2 Chronicles: the battle belongs to the Lord",
       "passages": [
         "2 Chronicles 20:1–22"
@@ -9507,7 +9503,7 @@
     {
       "id": "88",
       "number": 88,
-      "date": "2027-01-28",
+      "date": "2027-01-26",
       "title": "2 Chronicles: exile, and a surprising decree of return",
       "passages": [
         "2 Chronicles 36:11–23"
@@ -9536,7 +9532,7 @@
     {
       "id": "w88",
       "number": 88,
-      "date": "2027-01-28",
+      "date": "2027-01-26",
       "title": "2 Chronicles: exile, and a surprising decree of return",
       "passages": [
         "2 Chronicles 36:11–23"
@@ -9565,7 +9561,7 @@
     {
       "id": "89",
       "number": 89,
-      "date": "2027-01-29",
+      "date": "2027-01-27",
       "title": "Ezra: going home, and rebuilding the altar",
       "passages": [
         "Ezra 1:1–11",
@@ -9603,7 +9599,7 @@
     {
       "id": "w89",
       "number": 89,
-      "date": "2027-01-29",
+      "date": "2027-01-27",
       "title": "Ezra: going home, and rebuilding the altar",
       "passages": [
         "Ezra 1:1–11",
@@ -9641,7 +9637,7 @@
     {
       "id": "90",
       "number": 90,
-      "date": "2027-01-30",
+      "date": "2027-01-28",
       "title": "Ezra: a heart set to study, and a call to repent",
       "passages": [
         "Ezra 7:8–10",
@@ -9688,7 +9684,7 @@
     {
       "id": "w90",
       "number": 90,
-      "date": "2027-01-30",
+      "date": "2027-01-28",
       "title": "Ezra: a heart set to study, and a call to repent",
       "passages": [
         "Ezra 7:8–10",
@@ -9735,7 +9731,7 @@
     {
       "id": "91",
       "number": 91,
-      "date": "2027-01-31",
+      "date": "2027-01-29",
       "title": "Nehemiah: a wall in ruins, and a leader who prays",
       "passages": [
         "Nehemiah 1:1–11",
@@ -9773,7 +9769,7 @@
     {
       "id": "w91",
       "number": 91,
-      "date": "2027-01-31",
+      "date": "2027-01-29",
       "title": "Nehemiah: a wall in ruins, and a leader who prays",
       "passages": [
         "Nehemiah 1:1–11",
@@ -9811,7 +9807,7 @@
     {
       "id": "92",
       "number": 92,
-      "date": "2027-02-01",
+      "date": "2027-01-30",
       "title": "Nehemiah: build with a sword in one hand",
       "passages": [
         "Nehemiah 4:6–23",
@@ -9849,7 +9845,7 @@
     {
       "id": "w92",
       "number": 92,
-      "date": "2027-02-01",
+      "date": "2027-01-30",
       "title": "Nehemiah: build with a sword in one hand",
       "passages": [
         "Nehemiah 4:6–23",
@@ -9887,7 +9883,7 @@
     {
       "id": "93",
       "number": 93,
-      "date": "2027-02-02",
+      "date": "2027-01-31",
       "title": "Nehemiah: the Book is opened, and the people weep and rejoice",
       "passages": [
         "Nehemiah 8:1–12",
@@ -9929,7 +9925,7 @@
     {
       "id": "w93",
       "number": 93,
-      "date": "2027-02-02",
+      "date": "2027-01-31",
       "title": "Nehemiah: the Book is opened, and the people weep and rejoice",
       "passages": [
         "Nehemiah 8:1–12",
@@ -9971,7 +9967,7 @@
     {
       "id": "94",
       "number": 94,
-      "date": "2027-02-03",
+      "date": "2027-02-01",
       "title": "Esther: for such a time as this",
       "passages": [
         "Esther 2:15–18",
@@ -10018,7 +10014,7 @@
     {
       "id": "w94",
       "number": 94,
-      "date": "2027-02-03",
+      "date": "2027-02-01",
       "title": "Esther: for such a time as this",
       "passages": [
         "Esther 2:15–18",
@@ -10069,7 +10065,7 @@
     {
       "id": "95",
       "number": 95,
-      "date": "2027-02-04",
+      "date": "2027-02-02",
       "title": "Esther: reversal — the humble are lifted up",
       "passages": [
         "Esther 6:1–13",
@@ -10116,7 +10112,7 @@
     {
       "id": "w95",
       "number": 95,
-      "date": "2027-02-04",
+      "date": "2027-02-02",
       "title": "Esther: reversal — the humble are lifted up",
       "passages": [
         "Esther 6:1–13",
@@ -10163,7 +10159,7 @@
     {
       "id": "96",
       "number": 96,
-      "date": "2027-02-05",
+      "date": "2027-02-03",
       "title": "Job: a blameless man, and a day of loss",
       "passages": [
         "Job 1:1–22"
@@ -10196,7 +10192,7 @@
     {
       "id": "w96",
       "number": 96,
-      "date": "2027-02-05",
+      "date": "2027-02-03",
       "title": "Job: a blameless man, and a day of loss",
       "passages": [
         "Job 1:1–22"
@@ -10233,7 +10229,7 @@
     {
       "id": "97",
       "number": 97,
-      "date": "2027-02-06",
+      "date": "2027-02-04",
       "title": "Job: sitting in silence, and the cry of a crushed heart",
       "passages": [
         "Job 2:11–13",
@@ -10275,7 +10271,7 @@
     {
       "id": "w97",
       "number": 97,
-      "date": "2027-02-06",
+      "date": "2027-02-04",
       "title": "Job: sitting in silence, and the cry of a crushed heart",
       "passages": [
         "Job 2:11–13",
@@ -10317,7 +10313,7 @@
     {
       "id": "98",
       "number": 98,
-      "date": "2027-02-07",
+      "date": "2027-02-05",
       "title": "Job: I know that my Redeemer lives",
       "passages": [
         "Job 19:23–27",
@@ -10359,7 +10355,7 @@
     {
       "id": "w98",
       "number": 98,
-      "date": "2027-02-07",
+      "date": "2027-02-05",
       "title": "Job: I know that my Redeemer lives",
       "passages": [
         "Job 19:23–27",
@@ -10401,7 +10397,7 @@
     {
       "id": "99",
       "number": 99,
-      "date": "2027-02-08",
+      "date": "2027-02-06",
       "title": "Job: then the Lord answered Job out of the storm",
       "passages": [
         "Job 38:1–18",
@@ -10443,7 +10439,7 @@
     {
       "id": "w99",
       "number": 99,
-      "date": "2027-02-08",
+      "date": "2027-02-06",
       "title": "Job: then the Lord answered Job out of the storm",
       "passages": [
         "Job 38:1–18",
@@ -10485,7 +10481,7 @@
     {
       "id": "100",
       "number": 100,
-      "date": "2027-02-09",
+      "date": "2027-02-07",
       "title": "Job: repentance, restoration, and praying for your friends",
       "passages": [
         "Job 42:1–17"
@@ -10522,7 +10518,7 @@
     {
       "id": "w100",
       "number": 100,
-      "date": "2027-02-09",
+      "date": "2027-02-07",
       "title": "Job: repentance, restoration, and praying for your friends",
       "passages": [
         "Job 42:1–17"
@@ -10559,7 +10555,7 @@
     {
       "id": "101",
       "number": 101,
-      "date": "2027-02-10",
+      "date": "2027-02-08",
       "title": "Psalms: two ways, and the Lord's Anointed",
       "passages": [
         "Psalm 1:1–6",
@@ -10601,7 +10597,7 @@
     {
       "id": "w101",
       "number": 101,
-      "date": "2027-02-10",
+      "date": "2027-02-08",
       "title": "Psalms: two ways, and the Lord's Anointed",
       "passages": [
         "Psalm 1:1–6",
@@ -10643,7 +10639,7 @@
     {
       "id": "102",
       "number": 102,
-      "date": "2027-02-11",
+      "date": "2027-02-09",
       "title": "Psalms: the heavens declare, and the Lord is my shepherd",
       "passages": [
         "Psalm 19:1–14",
@@ -10685,7 +10681,7 @@
     {
       "id": "w102",
       "number": 102,
-      "date": "2027-02-11",
+      "date": "2027-02-09",
       "title": "Psalms: the heavens declare, and the Lord is my shepherd",
       "passages": [
         "Psalm 19:1–14",
@@ -10727,7 +10723,7 @@
     {
       "id": "103",
       "number": 103,
-      "date": "2027-02-12",
+      "date": "2027-02-10",
       "title": "Psalms: the Lord is my light, and the joy of forgiveness",
       "passages": [
         "Psalm 27:1–14",
@@ -10765,7 +10761,7 @@
     {
       "id": "w103",
       "number": 103,
-      "date": "2027-02-12",
+      "date": "2027-02-10",
       "title": "Psalms: the Lord is my light, and the joy of forgiveness",
       "passages": [
         "Psalm 27:1–14",
@@ -10803,7 +10799,7 @@
     {
       "id": "104",
       "number": 104,
-      "date": "2027-02-13",
+      "date": "2027-02-11",
       "title": "Psalms: God is our refuge, and my soul thirsts for you",
       "passages": [
         "Psalm 46:1–11",
@@ -10841,7 +10837,7 @@
     {
       "id": "w104",
       "number": 104,
-      "date": "2027-02-13",
+      "date": "2027-02-11",
       "title": "Psalms: God is our refuge, and my soul thirsts for you",
       "passages": [
         "Psalm 46:1–11",
@@ -10879,7 +10875,7 @@
     {
       "id": "105",
       "number": 105,
-      "date": "2027-02-14",
+      "date": "2027-02-12",
       "title": "Psalms: when the wicked prosper, and teach us to number our days",
       "passages": [
         "Psalm 73:1–28",
@@ -10917,7 +10913,7 @@
     {
       "id": "w105",
       "number": 105,
-      "date": "2027-02-14",
+      "date": "2027-02-12",
       "title": "Psalms: when the wicked prosper, and teach us to number our days",
       "passages": [
         "Psalm 73:1–28",
@@ -10955,7 +10951,7 @@
     {
       "id": "106",
       "number": 106,
-      "date": "2027-02-15",
+      "date": "2027-02-13",
       "title": "Psalms: bless the Lord, O my soul; my help comes from the Lord",
       "passages": [
         "Psalm 103:1–22",
@@ -10997,7 +10993,7 @@
     {
       "id": "w106",
       "number": 106,
-      "date": "2027-02-15",
+      "date": "2027-02-13",
       "title": "Psalms: bless the Lord, O my soul; my help comes from the Lord",
       "passages": [
         "Psalm 103:1–22",
@@ -11039,7 +11035,7 @@
     {
       "id": "107",
       "number": 107,
-      "date": "2027-02-16",
+      "date": "2027-02-14",
       "title": "Psalms: searched and known, and let everything that has breath praise the Lord",
       "passages": [
         "Psalm 139:1–24",
@@ -11085,7 +11081,7 @@
     {
       "id": "w107",
       "number": 107,
-      "date": "2027-02-16",
+      "date": "2027-02-14",
       "title": "Psalms: searched and known, and let everything that has breath praise the Lord",
       "passages": [
         "Psalm 139:1–24",
@@ -11131,7 +11127,7 @@
     {
       "id": "108",
       "number": 108,
-      "date": "2027-02-17",
+      "date": "2027-02-15",
       "title": "Proverbs: the beginning of wisdom, and trust in the Lord",
       "passages": [
         "Proverbs 1:1–19",
@@ -11169,7 +11165,7 @@
     {
       "id": "w108",
       "number": 108,
-      "date": "2027-02-17",
+      "date": "2027-02-15",
       "title": "Proverbs: the beginning of wisdom, and trust in the Lord",
       "passages": [
         "Proverbs 1:1–19",
@@ -11207,7 +11203,7 @@
     {
       "id": "109",
       "number": 109,
-      "date": "2027-02-18",
+      "date": "2027-02-16",
       "title": "Proverbs: guard your heart, for everything you do flows from it",
       "passages": [
         "Proverbs 4:1–27"
@@ -11236,7 +11232,7 @@
     {
       "id": "w109",
       "number": 109,
-      "date": "2027-02-18",
+      "date": "2027-02-16",
       "title": "Proverbs: guard your heart, for everything you do flows from it",
       "passages": [
         "Proverbs 4:1–27"
@@ -11265,7 +11261,7 @@
     {
       "id": "110",
       "number": 110,
-      "date": "2027-02-19",
+      "date": "2027-02-17",
       "title": "Proverbs: diligence, and the mouth of the righteous",
       "passages": [
         "Proverbs 6:6–11",
@@ -11303,7 +11299,7 @@
     {
       "id": "w110",
       "number": 110,
-      "date": "2027-02-19",
+      "date": "2027-02-17",
       "title": "Proverbs: diligence, and the mouth of the righteous",
       "passages": [
         "Proverbs 6:6–11",
@@ -11341,7 +11337,7 @@
     {
       "id": "111",
       "number": 111,
-      "date": "2027-02-20",
+      "date": "2027-02-18",
       "title": "Proverbs: a gentle answer, and a friend who sticks closer than a brother",
       "passages": [
         "Proverbs 15:1–9",
@@ -11379,7 +11375,7 @@
     {
       "id": "w111",
       "number": 111,
-      "date": "2027-02-20",
+      "date": "2027-02-18",
       "title": "Proverbs: a gentle answer, and a friend who sticks closer than a brother",
       "passages": [
         "Proverbs 15:1–9",
@@ -11417,7 +11413,7 @@
     {
       "id": "112",
       "number": 112,
-      "date": "2027-02-21",
+      "date": "2027-02-19",
       "title": "Proverbs: speak up for the voiceless, and a life of faithful strength",
       "passages": [
         "Proverbs 31:8–31"
@@ -11450,7 +11446,7 @@
     {
       "id": "w112",
       "number": 112,
-      "date": "2027-02-21",
+      "date": "2027-02-19",
       "title": "Proverbs: speak up for the voiceless, and a life of faithful strength",
       "passages": [
         "Proverbs 31:8–31"
@@ -11483,7 +11479,7 @@
     {
       "id": "113",
       "number": 113,
-      "date": "2027-02-22",
+      "date": "2027-02-20",
       "title": "Ecclesiastes: meaningless under the sun?",
       "passages": [
         "Ecclesiastes 1:1–14",
@@ -11521,7 +11517,7 @@
     {
       "id": "w113",
       "number": 113,
-      "date": "2027-02-22",
+      "date": "2027-02-20",
       "title": "Ecclesiastes: meaningless under the sun?",
       "passages": [
         "Ecclesiastes 1:1–14",
@@ -11559,7 +11555,7 @@
     {
       "id": "114",
       "number": 114,
-      "date": "2027-02-23",
+      "date": "2027-02-21",
       "title": "Ecclesiastes: a time for everything, and eternity in our hearts",
       "passages": [
         "Ecclesiastes 3:1–15"
@@ -11588,7 +11584,7 @@
     {
       "id": "w114",
       "number": 114,
-      "date": "2027-02-23",
+      "date": "2027-02-21",
       "title": "Ecclesiastes: a time for everything, and eternity in our hearts",
       "passages": [
         "Ecclesiastes 3:1–15"
@@ -11617,7 +11613,7 @@
     {
       "id": "115",
       "number": 115,
-      "date": "2027-02-24",
+      "date": "2027-02-22",
       "title": "Ecclesiastes: remember your Creator, and fear God",
       "passages": [
         "Ecclesiastes 5:8–20",
@@ -11655,7 +11651,7 @@
     {
       "id": "w115",
       "number": 115,
-      "date": "2027-02-24",
+      "date": "2027-02-22",
       "title": "Ecclesiastes: remember your Creator, and fear God",
       "passages": [
         "Ecclesiastes 5:8–20",
@@ -11693,7 +11689,7 @@
     {
       "id": "116",
       "number": 116,
-      "date": "2027-02-25",
+      "date": "2027-02-23",
       "title": "Song of Songs: love that is strong and glad",
       "passages": [
         "Song of Songs 2:8–17",
@@ -11735,7 +11731,7 @@
     {
       "id": "w116",
       "number": 116,
-      "date": "2027-02-25",
+      "date": "2027-02-23",
       "title": "Song of Songs: love that is strong and glad",
       "passages": [
         "Song of Songs 2:8–17",
@@ -11777,7 +11773,7 @@
     {
       "id": "117",
       "number": 117,
-      "date": "2027-02-26",
+      "date": "2027-02-24",
       "title": "Song of Songs: many waters cannot quench love",
       "passages": [
         "Song of Songs 8:5–14"
@@ -11810,7 +11806,7 @@
     {
       "id": "w117",
       "number": 117,
-      "date": "2027-02-26",
+      "date": "2027-02-24",
       "title": "Song of Songs: many waters cannot quench love",
       "passages": [
         "Song of Songs 8:5–14"
@@ -11843,7 +11839,7 @@
     {
       "id": "118",
       "number": 118,
-      "date": "2027-02-27",
+      "date": "2027-02-25",
       "title": "Isaiah: come now, let us settle the matter — scarlet to white",
       "passages": [
         "Isaiah 1:1–20"
@@ -11876,7 +11872,7 @@
     {
       "id": "w118",
       "number": 118,
-      "date": "2027-02-27",
+      "date": "2027-02-25",
       "title": "Isaiah: come now, let us settle the matter — scarlet to white",
       "passages": [
         "Isaiah 1:1–20"
@@ -11909,7 +11905,7 @@
     {
       "id": "119",
       "number": 119,
-      "date": "2027-02-28",
+      "date": "2027-02-26",
       "title": "Isaiah: holy, holy, holy — a prophet undone and sent",
       "passages": [
         "Isaiah 6:1–13"
@@ -11950,7 +11946,7 @@
     {
       "id": "w119",
       "number": 119,
-      "date": "2027-02-28",
+      "date": "2027-02-26",
       "title": "Isaiah: holy, holy, holy — a prophet undone and sent",
       "passages": [
         "Isaiah 6:1–13"
@@ -11991,7 +11987,7 @@
     {
       "id": "120",
       "number": 120,
-      "date": "2027-03-01",
+      "date": "2027-02-27",
       "title": "Isaiah: a child is born, a shoot from Jesse",
       "passages": [
         "Isaiah 9:1–7",
@@ -12041,7 +12037,7 @@
     {
       "id": "w120",
       "number": 120,
-      "date": "2027-03-01",
+      "date": "2027-02-27",
       "title": "Isaiah: a child is born, a shoot from Jesse",
       "passages": [
         "Isaiah 9:1–7",
@@ -12091,7 +12087,7 @@
     {
       "id": "121",
       "number": 121,
-      "date": "2027-03-02",
+      "date": "2027-02-28",
       "title": "Isaiah: comfort my people — those who hope in the Lord renew their strength",
       "passages": [
         "Isaiah 40:1–31"
@@ -12132,7 +12128,7 @@
     {
       "id": "w121",
       "number": 121,
-      "date": "2027-03-02",
+      "date": "2027-02-28",
       "title": "Isaiah: comfort my people — those who hope in the Lord renew their strength",
       "passages": [
         "Isaiah 40:1–31"
@@ -12173,7 +12169,7 @@
     {
       "id": "122",
       "number": 122,
-      "date": "2027-03-03",
+      "date": "2027-03-01",
       "title": "Isaiah: the Suffering Servant",
       "passages": [
         "Isaiah 52:13–53:12"
@@ -12210,7 +12206,7 @@
     {
       "id": "w122",
       "number": 122,
-      "date": "2027-03-03",
+      "date": "2027-03-01",
       "title": "Isaiah: the Suffering Servant",
       "passages": [
         "Isaiah 52:13–53:12"
@@ -12247,7 +12243,7 @@
     {
       "id": "123",
       "number": 123,
-      "date": "2027-03-04",
+      "date": "2027-03-02",
       "title": "Isaiah: come, all who are thirsty",
       "passages": [
         "Isaiah 55:1–13"
@@ -12284,7 +12280,7 @@
     {
       "id": "w123",
       "number": 123,
-      "date": "2027-03-04",
+      "date": "2027-03-02",
       "title": "Isaiah: come, all who are thirsty",
       "passages": [
         "Isaiah 55:1–13"
@@ -12321,7 +12317,7 @@
     {
       "id": "124",
       "number": 124,
-      "date": "2027-03-05",
+      "date": "2027-03-03",
       "title": "Isaiah: good news for the poor, and a new heavens and a new earth",
       "passages": [
         "Isaiah 61:1–11",
@@ -12363,7 +12359,7 @@
     {
       "id": "w124",
       "number": 124,
-      "date": "2027-03-05",
+      "date": "2027-03-03",
       "title": "Isaiah: good news for the poor, and a new heavens and a new earth",
       "passages": [
         "Isaiah 61:1–11",
@@ -12405,7 +12401,7 @@
     {
       "id": "125",
       "number": 125,
-      "date": "2027-03-06",
+      "date": "2027-03-04",
       "title": "Jeremiah: before I formed you, I appointed you",
       "passages": [
         "Jeremiah 1:4–19"
@@ -12442,7 +12438,7 @@
     {
       "id": "w125",
       "number": 125,
-      "date": "2027-03-06",
+      "date": "2027-03-04",
       "title": "Jeremiah: before I formed you, I appointed you",
       "passages": [
         "Jeremiah 1:4–19"
@@ -12479,7 +12475,7 @@
     {
       "id": "126",
       "number": 126,
-      "date": "2027-03-07",
+      "date": "2027-03-05",
       "title": "Jeremiah: my people have forsaken me, the spring of living water",
       "passages": [
         "Jeremiah 2:4–13"
@@ -12508,7 +12504,7 @@
     {
       "id": "w126",
       "number": 126,
-      "date": "2027-03-07",
+      "date": "2027-03-05",
       "title": "Jeremiah: my people have forsaken me, the spring of living water",
       "passages": [
         "Jeremiah 2:4–13"
@@ -12537,7 +12533,7 @@
     {
       "id": "127",
       "number": 127,
-      "date": "2027-03-08",
+      "date": "2027-03-06",
       "title": "Jeremiah: the heart is deceitful; blessed is the one who trusts the Lord",
       "passages": [
         "Jeremiah 17:5–10",
@@ -12579,7 +12575,7 @@
     {
       "id": "w127",
       "number": 127,
-      "date": "2027-03-08",
+      "date": "2027-03-06",
       "title": "Jeremiah: the heart is deceitful; blessed is the one who trusts the Lord",
       "passages": [
         "Jeremiah 17:5–10",
@@ -12621,7 +12617,7 @@
     {
       "id": "128",
       "number": 128,
-      "date": "2027-03-09",
+      "date": "2027-03-07",
       "title": "Jeremiah: seek the peace of the city; I know the plans I have for you",
       "passages": [
         "Jeremiah 29:1–14"
@@ -12658,7 +12654,7 @@
     {
       "id": "w128",
       "number": 128,
-      "date": "2027-03-09",
+      "date": "2027-03-07",
       "title": "Jeremiah: seek the peace of the city; I know the plans I have for you",
       "passages": [
         "Jeremiah 29:1–14"
@@ -12695,7 +12691,7 @@
     {
       "id": "129",
       "number": 129,
-      "date": "2027-03-10",
+      "date": "2027-03-08",
       "title": "Jeremiah: a new covenant written on the heart",
       "passages": [
         "Jeremiah 31:31–37"
@@ -12728,7 +12724,7 @@
     {
       "id": "w129",
       "number": 129,
-      "date": "2027-03-10",
+      "date": "2027-03-08",
       "title": "Jeremiah: a new covenant written on the heart",
       "passages": [
         "Jeremiah 31:31–37"
@@ -12761,7 +12757,7 @@
     {
       "id": "130",
       "number": 130,
-      "date": "2027-03-11",
+      "date": "2027-03-09",
       "title": "Jeremiah: nothing is too hard for the Lord",
       "passages": [
         "Jeremiah 32:16–27",
@@ -12803,7 +12799,7 @@
     {
       "id": "w130",
       "number": 130,
-      "date": "2027-03-11",
+      "date": "2027-03-09",
       "title": "Jeremiah: nothing is too hard for the Lord",
       "passages": [
         "Jeremiah 32:16–27",
@@ -12845,7 +12841,7 @@
     {
       "id": "131",
       "number": 131,
-      "date": "2027-03-12",
+      "date": "2027-03-10",
       "title": "Lamentations: a city weeps — pouring out your heart",
       "passages": [
         "Lamentations 1:1–11",
@@ -12883,7 +12879,7 @@
     {
       "id": "w131",
       "number": 131,
-      "date": "2027-03-12",
+      "date": "2027-03-10",
       "title": "Lamentations: a city weeps — pouring out your heart",
       "passages": [
         "Lamentations 1:1–11",
@@ -12921,7 +12917,7 @@
     {
       "id": "132",
       "number": 132,
-      "date": "2027-03-13",
+      "date": "2027-03-11",
       "title": "Lamentations: great is your faithfulness; his mercies are new every morning",
       "passages": [
         "Lamentations 3:19–33"
@@ -12966,7 +12962,7 @@
     {
       "id": "w132",
       "number": 132,
-      "date": "2027-03-13",
+      "date": "2027-03-11",
       "title": "Lamentations: great is your faithfulness; his mercies are new every morning",
       "passages": [
         "Lamentations 3:19–33"
@@ -13011,7 +13007,7 @@
     {
       "id": "133",
       "number": 133,
-      "date": "2027-03-14",
+      "date": "2027-03-12",
       "title": "Ezekiel: visions of the glory of the Lord",
       "passages": [
         "Ezekiel 1:1–28"
@@ -13040,7 +13036,7 @@
     {
       "id": "w133",
       "number": 133,
-      "date": "2027-03-14",
+      "date": "2027-03-12",
       "title": "Ezekiel: visions of the glory of the Lord",
       "passages": [
         "Ezekiel 1:1–28"
@@ -13069,7 +13065,7 @@
     {
       "id": "134",
       "number": 134,
-      "date": "2027-03-15",
+      "date": "2027-03-13",
       "title": "Ezekiel: the soul who sins will die; turn and live",
       "passages": [
         "Ezekiel 18:1–32"
@@ -13102,7 +13098,7 @@
     {
       "id": "w134",
       "number": 134,
-      "date": "2027-03-15",
+      "date": "2027-03-13",
       "title": "Ezekiel: the soul who sins will die; turn and live",
       "passages": [
         "Ezekiel 18:1–32"
@@ -13135,7 +13131,7 @@
     {
       "id": "135",
       "number": 135,
-      "date": "2027-03-16",
+      "date": "2027-03-14",
       "title": "Ezekiel: shepherds who feed themselves, and the true Shepherd",
       "passages": [
         "Ezekiel 34:1–16"
@@ -13164,7 +13160,7 @@
     {
       "id": "w135",
       "number": 135,
-      "date": "2027-03-16",
+      "date": "2027-03-14",
       "title": "Ezekiel: shepherds who feed themselves, and the true Shepherd",
       "passages": [
         "Ezekiel 34:1–16"
@@ -13193,7 +13189,7 @@
     {
       "id": "136",
       "number": 136,
-      "date": "2027-03-17",
+      "date": "2027-03-15",
       "title": "Ezekiel: a new heart, and dry bones live",
       "passages": [
         "Ezekiel 36:22–32",
@@ -13247,7 +13243,7 @@
     {
       "id": "w136",
       "number": 136,
-      "date": "2027-03-17",
+      "date": "2027-03-15",
       "title": "Ezekiel: a new heart, and dry bones live",
       "passages": [
         "Ezekiel 36:22–32",
@@ -13301,7 +13297,7 @@
     {
       "id": "137",
       "number": 137,
-      "date": "2027-03-18",
+      "date": "2027-03-16",
       "title": "Ezekiel: a river from the temple — everything will live where the river flows",
       "passages": [
         "Ezekiel 47:1–12"
@@ -13334,7 +13330,7 @@
     {
       "id": "w137",
       "number": 137,
-      "date": "2027-03-18",
+      "date": "2027-03-16",
       "title": "Ezekiel: a river from the temple — everything will live where the river flows",
       "passages": [
         "Ezekiel 47:1–12"
@@ -13367,7 +13363,7 @@
     {
       "id": "138",
       "number": 138,
-      "date": "2027-03-19",
+      "date": "2027-03-17",
       "title": "Daniel: resolved not to defile himself",
       "passages": [
         "Daniel 1:1–21"
@@ -13404,7 +13400,7 @@
     {
       "id": "w138",
       "number": 138,
-      "date": "2027-03-19",
+      "date": "2027-03-17",
       "title": "Daniel: resolved not to defile himself",
       "passages": [
         "Daniel 1:1–21"
@@ -13441,7 +13437,7 @@
     {
       "id": "139",
       "number": 139,
-      "date": "2027-03-20",
+      "date": "2027-03-18",
       "title": "Daniel: the fiery furnace — we will not serve your gods",
       "passages": [
         "Daniel 3:13–30"
@@ -13482,7 +13478,7 @@
     {
       "id": "w139",
       "number": 139,
-      "date": "2027-03-20",
+      "date": "2027-03-18",
       "title": "Daniel: the fiery furnace — we will not serve your gods",
       "passages": [
         "Daniel 3:13–30"
@@ -13523,7 +13519,7 @@
     {
       "id": "140",
       "number": 140,
-      "date": "2027-03-21",
+      "date": "2027-03-19",
       "title": "Daniel: the lion's den — a man who still prays",
       "passages": [
         "Daniel 6:1–23"
@@ -13560,7 +13556,7 @@
     {
       "id": "w140",
       "number": 140,
-      "date": "2027-03-21",
+      "date": "2027-03-19",
       "title": "Daniel: the lion's den — a man who still prays",
       "passages": [
         "Daniel 6:1–23"
@@ -13597,7 +13593,7 @@
     {
       "id": "141",
       "number": 141,
-      "date": "2027-03-22",
+      "date": "2027-03-20",
       "title": "Daniel: one like a son of man, and a prayer of confession",
       "passages": [
         "Daniel 7:9–14",
@@ -13655,7 +13651,7 @@
     {
       "id": "w141",
       "number": 141,
-      "date": "2027-03-22",
+      "date": "2027-03-20",
       "title": "Daniel: one like a son of man, and a prayer of confession",
       "passages": [
         "Daniel 7:9–14",
@@ -13713,7 +13709,7 @@
     {
       "id": "142",
       "number": 142,
-      "date": "2027-03-23",
+      "date": "2027-03-21",
       "title": "Hosea: a faithful God and an unfaithful people",
       "passages": [
         "Hosea 1:1–11",
@@ -13755,7 +13751,7 @@
     {
       "id": "w142",
       "number": 142,
-      "date": "2027-03-23",
+      "date": "2027-03-21",
       "title": "Hosea: a faithful God and an unfaithful people",
       "passages": [
         "Hosea 1:1–11",
@@ -13797,7 +13793,7 @@
     {
       "id": "143",
       "number": 143,
-      "date": "2027-03-24",
+      "date": "2027-03-22",
       "title": "Hosea: come, let us return to the Lord",
       "passages": [
         "Hosea 6:1–6",
@@ -13844,7 +13840,7 @@
     {
       "id": "w143",
       "number": 143,
-      "date": "2027-03-24",
+      "date": "2027-03-22",
       "title": "Hosea: come, let us return to the Lord",
       "passages": [
         "Hosea 6:1–6",
@@ -13891,7 +13887,7 @@
     {
       "id": "144",
       "number": 144,
-      "date": "2027-03-25",
+      "date": "2027-03-23",
       "title": "Joel: return to me with all your heart; I will pour out my Spirit",
       "passages": [
         "Joel 2:12–32"
@@ -13924,7 +13920,7 @@
     {
       "id": "w144",
       "number": 144,
-      "date": "2027-03-25",
+      "date": "2027-03-23",
       "title": "Joel: return to me with all your heart; I will pour out my Spirit",
       "passages": [
         "Joel 2:12–32"
@@ -13957,7 +13953,7 @@
     {
       "id": "145",
       "number": 145,
-      "date": "2027-03-26",
+      "date": "2027-03-24",
       "title": "Amos: let justice roll on like a river",
       "passages": [
         "Amos 5:14–24"
@@ -13990,7 +13986,7 @@
     {
       "id": "w145",
       "number": 145,
-      "date": "2027-03-26",
+      "date": "2027-03-24",
       "title": "Amos: let justice roll on like a river",
       "passages": [
         "Amos 5:14–24"
@@ -14023,7 +14019,7 @@
     {
       "id": "146",
       "number": 146,
-      "date": "2027-03-27",
+      "date": "2027-03-25",
       "title": "Amos: the plumb line, and a promise to restore",
       "passages": [
         "Amos 7:7–9",
@@ -14061,7 +14057,7 @@
     {
       "id": "w146",
       "number": 146,
-      "date": "2027-03-27",
+      "date": "2027-03-25",
       "title": "Amos: the plumb line, and a promise to restore",
       "passages": [
         "Amos 7:7–9",
@@ -14099,7 +14095,7 @@
     {
       "id": "147",
       "number": 147,
-      "date": "2027-03-28",
+      "date": "2027-03-26",
       "title": "Obadiah: pride goes before a fall; the kingdom will be the Lord’s",
       "passages": [
         "Obadiah 1:1–21"
@@ -14132,7 +14128,7 @@
     {
       "id": "w147",
       "number": 147,
-      "date": "2027-03-28",
+      "date": "2027-03-26",
       "title": "Obadiah: pride goes before a fall; the kingdom will be the Lord’s",
       "passages": [
         "Obadiah 1:1–21"
@@ -14165,7 +14161,7 @@
     {
       "id": "148",
       "number": 148,
-      "date": "2027-03-29",
+      "date": "2027-03-27",
       "title": "Jonah: running from God, and a prayer from the deep",
       "passages": [
         "Jonah 1:1–17",
@@ -14211,7 +14207,7 @@
     {
       "id": "w148",
       "number": 148,
-      "date": "2027-03-29",
+      "date": "2027-03-27",
       "title": "Jonah: running from God, and a prayer from the deep",
       "passages": [
         "Jonah 1:1–17",
@@ -14257,7 +14253,7 @@
     {
       "id": "149",
       "number": 149,
-      "date": "2027-03-30",
+      "date": "2027-03-28",
       "title": "Jonah: a reluctant preacher, and a God who pities Nineveh",
       "passages": [
         "Jonah 3:1–10",
@@ -14303,7 +14299,7 @@
     {
       "id": "w149",
       "number": 149,
-      "date": "2027-03-30",
+      "date": "2027-03-28",
       "title": "Jonah: a reluctant preacher, and a God who pities Nineveh",
       "passages": [
         "Jonah 3:1–10",
@@ -14349,7 +14345,7 @@
     {
       "id": "150",
       "number": 150,
-      "date": "2027-03-31",
+      "date": "2027-03-29",
       "title": "Micah: from Bethlehem, a ruler over Israel",
       "passages": [
         "Micah 4:1–5",
@@ -14391,7 +14387,7 @@
     {
       "id": "w150",
       "number": 150,
-      "date": "2027-03-31",
+      "date": "2027-03-29",
       "title": "Micah: from Bethlehem, a ruler over Israel",
       "passages": [
         "Micah 4:1–5",
@@ -14433,7 +14429,7 @@
     {
       "id": "151",
       "number": 151,
-      "date": "2027-04-01",
+      "date": "2027-03-30",
       "title": "Micah: act justly, love mercy, walk humbly",
       "passages": [
         "Micah 6:6–8",
@@ -14475,7 +14471,7 @@
     {
       "id": "w151",
       "number": 151,
-      "date": "2027-04-01",
+      "date": "2027-03-30",
       "title": "Micah: act justly, love mercy, walk humbly",
       "passages": [
         "Micah 6:6–8",
@@ -14517,7 +14513,7 @@
     {
       "id": "152",
       "number": 152,
-      "date": "2027-04-02",
+      "date": "2027-03-31",
       "title": "Nahum: the Lord is slow to anger, but will not leave the guilty unpunished",
       "passages": [
         "Nahum 1:1–15"
@@ -14546,7 +14542,7 @@
     {
       "id": "w152",
       "number": 152,
-      "date": "2027-04-02",
+      "date": "2027-03-31",
       "title": "Nahum: the Lord is slow to anger, but will not leave the guilty unpunished",
       "passages": [
         "Nahum 1:1–15"
@@ -14575,7 +14571,7 @@
     {
       "id": "153",
       "number": 153,
-      "date": "2027-04-03",
+      "date": "2027-04-01",
       "title": "Habakkuk: how long, Lord? The righteous will live by faith",
       "passages": [
         "Habakkuk 1:1–11",
@@ -14621,7 +14617,7 @@
     {
       "id": "w153",
       "number": 153,
-      "date": "2027-04-03",
+      "date": "2027-04-01",
       "title": "Habakkuk: how long, Lord? The righteous will live by faith",
       "passages": [
         "Habakkuk 1:1–11",
@@ -14667,7 +14663,7 @@
     {
       "id": "154",
       "number": 154,
-      "date": "2027-04-04",
+      "date": "2027-04-02",
       "title": "Habakkuk: yet I will rejoice in the Lord",
       "passages": [
         "Habakkuk 3:1–19"
@@ -14708,7 +14704,7 @@
     {
       "id": "w154",
       "number": 154,
-      "date": "2027-04-04",
+      "date": "2027-04-02",
       "title": "Habakkuk: yet I will rejoice in the Lord",
       "passages": [
         "Habakkuk 3:1–19"
@@ -14749,7 +14745,7 @@
     {
       "id": "155",
       "number": 155,
-      "date": "2027-04-05",
+      "date": "2027-04-03",
       "title": "Zephaniah: the Lord your God is with you, a mighty warrior who saves",
       "passages": [
         "Zephaniah 3:9–20"
@@ -14786,7 +14782,7 @@
     {
       "id": "w155",
       "number": 155,
-      "date": "2027-04-05",
+      "date": "2027-04-03",
       "title": "Zephaniah: the Lord your God is with you, a mighty warrior who saves",
       "passages": [
         "Zephaniah 3:9–20"
@@ -14823,7 +14819,7 @@
     {
       "id": "156",
       "number": 156,
-      "date": "2027-04-06",
+      "date": "2027-04-04",
       "title": "Haggai: rebuild the house; the glory of this present house",
       "passages": [
         "Haggai 1:1–15",
@@ -14865,7 +14861,7 @@
     {
       "id": "w156",
       "number": 156,
-      "date": "2027-04-06",
+      "date": "2027-04-04",
       "title": "Haggai: rebuild the house; the glory of this present house",
       "passages": [
         "Haggai 1:1–15",
@@ -14907,7 +14903,7 @@
     {
       "id": "157",
       "number": 157,
-      "date": "2027-04-07",
+      "date": "2027-04-05",
       "title": "Zechariah: clean garments, and not by might nor by power",
       "passages": [
         "Zechariah 3:1–10",
@@ -14949,7 +14945,7 @@
     {
       "id": "w157",
       "number": 157,
-      "date": "2027-04-07",
+      "date": "2027-04-05",
       "title": "Zechariah: clean garments, and not by might nor by power",
       "passages": [
         "Zechariah 3:1–10",
@@ -14991,7 +14987,7 @@
     {
       "id": "158",
       "number": 158,
-      "date": "2027-04-08",
+      "date": "2027-04-06",
       "title": "Zechariah: your king comes, humble and riding on a donkey",
       "passages": [
         "Zechariah 9:9–17",
@@ -15042,7 +15038,7 @@
     {
       "id": "w158",
       "number": 158,
-      "date": "2027-04-08",
+      "date": "2027-04-06",
       "title": "Zechariah: your king comes, humble and riding on a donkey",
       "passages": [
         "Zechariah 9:9–17",
@@ -15093,7 +15089,7 @@
     {
       "id": "159",
       "number": 159,
-      "date": "2027-04-09",
+      "date": "2027-04-07",
       "title": "Malachi: where is the honor due me? Faithless hearts and covenant",
       "passages": [
         "Malachi 1:6–14",
@@ -15139,7 +15135,7 @@
     {
       "id": "w159",
       "number": 159,
-      "date": "2027-04-09",
+      "date": "2027-04-07",
       "title": "Malachi: where is the honor due me? Faithless hearts and covenant",
       "passages": [
         "Malachi 1:6–14",
@@ -15189,7 +15185,7 @@
     {
       "id": "160",
       "number": 160,
-      "date": "2027-04-10",
+      "date": "2027-04-08",
       "title": "Malachi: a refiner's fire, and the coming of Elijah",
       "passages": [
         "Malachi 3:1–12",
@@ -15239,7 +15235,7 @@
     {
       "id": "w160",
       "number": 160,
-      "date": "2027-04-10",
+      "date": "2027-04-08",
       "title": "Malachi: a refiner's fire, and the coming of Elijah",
       "passages": [
         "Malachi 3:1–12",
@@ -15289,7 +15285,7 @@
     {
       "id": "161",
       "number": 161,
-      "date": "2027-04-11",
+      "date": "2027-04-09",
       "title": "Matthew: Immanuel — God with us",
       "passages": [
         "Matthew 1:18–25",
@@ -15331,7 +15327,7 @@
     {
       "id": "w161",
       "number": 161,
-      "date": "2027-04-11",
+      "date": "2027-04-09",
       "title": "Matthew: Immanuel — God with us",
       "passages": [
         "Matthew 1:18–25",
@@ -15373,7 +15369,7 @@
     {
       "id": "162",
       "number": 162,
-      "date": "2027-04-12",
+      "date": "2027-04-10",
       "title": "Matthew: the Beatitudes — the good life of the kingdom",
       "passages": [
         "Matthew 5:1–16"
@@ -15410,7 +15406,7 @@
     {
       "id": "w162",
       "number": 162,
-      "date": "2027-04-12",
+      "date": "2027-04-10",
       "title": "Matthew: the Beatitudes — the good life of the kingdom",
       "passages": [
         "Matthew 5:1–16"
@@ -15447,7 +15443,7 @@
     {
       "id": "163",
       "number": 163,
-      "date": "2027-04-13",
+      "date": "2027-04-11",
       "title": "Matthew: fulfilling the Law — a righteousness that goes to the heart",
       "passages": [
         "Matthew 5:17–48"
@@ -15484,7 +15480,7 @@
     {
       "id": "w163",
       "number": 163,
-      "date": "2027-04-13",
+      "date": "2027-04-11",
       "title": "Matthew: fulfilling the Law — a righteousness that goes to the heart",
       "passages": [
         "Matthew 5:17–48"
@@ -15521,7 +15517,7 @@
     {
       "id": "164",
       "number": 164,
-      "date": "2027-04-14",
+      "date": "2027-04-12",
       "title": "Matthew: treasure in heaven, and do not worry",
       "passages": [
         "Matthew 6:19–34"
@@ -15562,7 +15558,7 @@
     {
       "id": "w164",
       "number": 164,
-      "date": "2027-04-14",
+      "date": "2027-04-12",
       "title": "Matthew: treasure in heaven, and do not worry",
       "passages": [
         "Matthew 6:19–34"
@@ -15603,7 +15599,7 @@
     {
       "id": "165",
       "number": 165,
-      "date": "2027-04-15",
+      "date": "2027-04-13",
       "title": "Matthew: the parable of the sower",
       "passages": [
         "Matthew 13:1–23"
@@ -15636,7 +15632,7 @@
     {
       "id": "w165",
       "number": 165,
-      "date": "2027-04-15",
+      "date": "2027-04-13",
       "title": "Matthew: the parable of the sower",
       "passages": [
         "Matthew 13:1–23"
@@ -15669,7 +15665,7 @@
     {
       "id": "166",
       "number": 166,
-      "date": "2027-04-16",
+      "date": "2027-04-14",
       "title": "Matthew: who do you say I am? Take up your cross",
       "passages": [
         "Matthew 16:13–28"
@@ -15706,7 +15702,7 @@
     {
       "id": "w166",
       "number": 166,
-      "date": "2027-04-16",
+      "date": "2027-04-14",
       "title": "Matthew: who do you say I am? Take up your cross",
       "passages": [
         "Matthew 16:13–28"
@@ -15743,7 +15739,7 @@
     {
       "id": "167",
       "number": 167,
-      "date": "2027-04-17",
+      "date": "2027-04-15",
       "title": "Matthew: the cross, the empty tomb, and the Great Commission",
       "passages": [
         "Matthew 27:45–54",
@@ -15793,7 +15789,7 @@
     {
       "id": "w167",
       "number": 167,
-      "date": "2027-04-17",
+      "date": "2027-04-15",
       "title": "Matthew: the cross, the empty tomb, and the Great Commission",
       "passages": [
         "Matthew 27:45–54",
@@ -15843,7 +15839,7 @@
     {
       "id": "168",
       "number": 168,
-      "date": "2027-04-18",
+      "date": "2027-04-16",
       "title": "Mark: the beginning of the good news — follow me",
       "passages": [
         "Mark 1:1–20"
@@ -15872,7 +15868,7 @@
     {
       "id": "w168",
       "number": 168,
-      "date": "2027-04-18",
+      "date": "2027-04-16",
       "title": "Mark: the beginning of the good news — follow me",
       "passages": [
         "Mark 1:1–20"
@@ -15901,7 +15897,7 @@
     {
       "id": "169",
       "number": 169,
-      "date": "2027-04-19",
+      "date": "2027-04-17",
       "title": "Mark: your sins are forgiven; I have come for sinners.",
       "passages": "Mark 2:1–17",
       "translation": "NIV",
@@ -15924,7 +15920,7 @@
     {
       "id": "w169",
       "number": 169,
-      "date": "2027-04-19",
+      "date": "2027-04-17",
       "title": "Mark: your sins are forgiven; I have come for sinners.",
       "passages": "Mark 2:1–17",
       "translation": "NIV",
@@ -15947,7 +15943,7 @@
     {
       "id": "170",
       "number": 170,
-      "date": "2027-04-20",
+      "date": "2027-04-18",
       "title": "Mark: who is this? Even the wind and the dead obey him.",
       "passages": "Mark 4:35–41; 5:21–43",
       "translation": "NIV",
@@ -15974,7 +15970,7 @@
     {
       "id": "w170",
       "number": 170,
-      "date": "2027-04-20",
+      "date": "2027-04-18",
       "title": "Mark: who is this? Even the wind and the dead obey him.",
       "passages": "Mark 4:35–41; 5:21–43",
       "translation": "NIV",
@@ -16001,7 +15997,7 @@
     {
       "id": "171",
       "number": 171,
-      "date": "2027-04-21",
+      "date": "2027-04-19",
       "title": "Mark: the Christ, the cross, and the transfiguration.",
       "passages": "Mark 8:27–38; 9:2–9",
       "translation": "NIV",
@@ -16036,7 +16032,7 @@
     {
       "id": "w171",
       "number": 171,
-      "date": "2027-04-21",
+      "date": "2027-04-19",
       "title": "Mark: the Christ, the cross, and the transfiguration.",
       "passages": "Mark 8:27–38; 9:2–9",
       "translation": "NIV",
@@ -16071,7 +16067,7 @@
     {
       "id": "172",
       "number": 172,
-      "date": "2027-04-22",
+      "date": "2027-04-20",
       "title": "Mark: the Son of Man came to serve, and a centurion believes.",
       "passages": "Mark 10:35–45; 15:33–39",
       "translation": "NIV",
@@ -16106,7 +16102,7 @@
     {
       "id": "w172",
       "number": 172,
-      "date": "2027-04-22",
+      "date": "2027-04-20",
       "title": "Mark: the Son of Man came to serve, and a centurion believes.",
       "passages": "Mark 10:35–45; 15:33–39",
       "translation": "NIV",
@@ -16141,7 +16137,7 @@
     {
       "id": "173",
       "number": 173,
-      "date": "2027-04-23",
+      "date": "2027-04-21",
       "title": "Luke: a virgin conceives, and shepherds hear good news.",
       "passages": "Luke 1:26–38; 2:1–20",
       "translation": "NIV",
@@ -16176,7 +16172,7 @@
     {
       "id": "w173",
       "number": 173,
-      "date": "2027-04-23",
+      "date": "2027-04-21",
       "title": "Luke: a virgin conceives, and shepherds hear good news.",
       "passages": "Luke 1:26–38; 2:1–20",
       "translation": "NIV",
@@ -16211,7 +16207,7 @@
     {
       "id": "174",
       "number": 174,
-      "date": "2027-04-24",
+      "date": "2027-04-22",
       "title": "Luke: the Spirit of the Lord is on me.",
       "passages": "Luke 4:14–30",
       "translation": "NIV",
@@ -16238,7 +16234,7 @@
     {
       "id": "w174",
       "number": 174,
-      "date": "2027-04-24",
+      "date": "2027-04-22",
       "title": "Luke: the Spirit of the Lord is on me.",
       "passages": "Luke 4:14–30",
       "translation": "NIV",
@@ -16265,7 +16261,7 @@
     {
       "id": "175",
       "number": 175,
-      "date": "2027-04-25",
+      "date": "2027-04-23",
       "title": "Luke: the good Samaritan — who is my neighbor?",
       "passages": "Luke 10:25–37",
       "translation": "NIV",
@@ -16292,7 +16288,7 @@
     {
       "id": "w175",
       "number": 175,
-      "date": "2027-04-25",
+      "date": "2027-04-23",
       "title": "Luke: the good Samaritan — who is my neighbor?",
       "passages": "Luke 10:25–37",
       "translation": "NIV",
@@ -16319,7 +16315,7 @@
     {
       "id": "176",
       "number": 176,
-      "date": "2027-04-26",
+      "date": "2027-04-24",
       "title": "Luke: lost sheep, lost coin, lost son",
       "passages": "Luke 15:1–32",
       "translation": "NIV",
@@ -16354,7 +16350,7 @@
     {
       "id": "w176",
       "number": 176,
-      "date": "2027-04-26",
+      "date": "2027-04-24",
       "title": "Luke: lost sheep, lost coin, lost son",
       "passages": "Luke 15:1–32",
       "translation": "NIV",
@@ -16389,7 +16385,7 @@
     {
       "id": "177",
       "number": 177,
-      "date": "2027-04-27",
+      "date": "2027-04-25",
       "title": "Luke: the Pharisee and the tax collector; Zacchaeus",
       "passages": "Luke 18:9–17; 19:1–10",
       "translation": "NIV",
@@ -16428,7 +16424,7 @@
     {
       "id": "w177",
       "number": 177,
-      "date": "2027-04-27",
+      "date": "2027-04-25",
       "title": "Luke: the Pharisee and the tax collector; Zacchaeus",
       "passages": "Luke 18:9–17; 19:1–10",
       "translation": "NIV",
@@ -16467,7 +16463,7 @@
     {
       "id": "178",
       "number": 178,
-      "date": "2027-04-28",
+      "date": "2027-04-26",
       "title": "Luke: the last supper, and a garden of surrender",
       "passages": "Luke 22:14–23; 22:39–46",
       "translation": "NIV",
@@ -16502,7 +16498,7 @@
     {
       "id": "w178",
       "number": 178,
-      "date": "2027-04-28",
+      "date": "2027-04-26",
       "title": "Luke: the last supper, and a garden of surrender",
       "passages": "Luke 22:14–23; 22:39–46",
       "translation": "NIV",
@@ -16537,7 +16533,7 @@
     {
       "id": "179",
       "number": 179,
-      "date": "2027-04-29",
+      "date": "2027-04-27",
       "title": "Luke: the road to Emmaus — the risen Lord opens the Scriptures",
       "passages": "Luke 24:13–35; 24:44–53",
       "translation": "NIV",
@@ -16572,7 +16568,7 @@
     {
       "id": "w179",
       "number": 179,
-      "date": "2027-04-29",
+      "date": "2027-04-27",
       "title": "Luke: the road to Emmaus — the risen Lord opens the Scriptures",
       "passages": "Luke 24:13–35; 24:44–53",
       "translation": "NIV",
@@ -16607,7 +16603,7 @@
     {
       "id": "180",
       "number": 180,
-      "date": "2027-04-30",
+      "date": "2027-04-28",
       "title": "John: the Word became flesh",
       "passages": "John 1:1–18",
       "translation": "NIV",
@@ -16634,7 +16630,7 @@
     {
       "id": "w180",
       "number": 180,
-      "date": "2027-04-30",
+      "date": "2027-04-28",
       "title": "John: the Word became flesh",
       "passages": "John 1:1–18",
       "translation": "NIV",
@@ -16661,7 +16657,7 @@
     {
       "id": "181",
       "number": 181,
-      "date": "2027-05-01",
+      "date": "2027-04-29",
       "title": "John: you must be born again",
       "passages": "John 3:1–21",
       "translation": "NIV",
@@ -16692,7 +16688,7 @@
     {
       "id": "w181",
       "number": 181,
-      "date": "2027-05-01",
+      "date": "2027-04-29",
       "title": "John: you must be born again",
       "passages": "John 3:1–21",
       "translation": "NIV",
@@ -16723,7 +16719,7 @@
     {
       "id": "182",
       "number": 182,
-      "date": "2027-05-02",
+      "date": "2027-04-30",
       "title": "John: living water, and a Samaritan town believes",
       "passages": "John 4:1–26; 4:39–42",
       "translation": "NIV",
@@ -16754,7 +16750,7 @@
     {
       "id": "w182",
       "number": 182,
-      "date": "2027-05-02",
+      "date": "2027-04-30",
       "title": "John: living water, and a Samaritan town believes",
       "passages": "John 4:1–26; 4:39–42",
       "translation": "NIV",
@@ -16789,7 +16785,7 @@
     {
       "id": "183",
       "number": 183,
-      "date": "2027-05-03",
+      "date": "2027-05-01",
       "title": "John: I am the good shepherd",
       "passages": "John 10:1–18",
       "translation": "NIV",
@@ -16820,7 +16816,7 @@
     {
       "id": "w183",
       "number": 183,
-      "date": "2027-05-03",
+      "date": "2027-05-01",
       "title": "John: I am the good shepherd",
       "passages": "John 10:1–18",
       "translation": "NIV",
@@ -16855,7 +16851,7 @@
     {
       "id": "184",
       "number": 184,
-      "date": "2027-05-04",
+      "date": "2027-05-02",
       "title": "John: I am the resurrection and the life",
       "passages": "John 11:17–44",
       "translation": "NIV",
@@ -16882,7 +16878,7 @@
     {
       "id": "w184",
       "number": 184,
-      "date": "2027-05-04",
+      "date": "2027-05-02",
       "title": "John: I am the resurrection and the life",
       "passages": "John 11:17–44",
       "translation": "NIV",
@@ -16913,7 +16909,7 @@
     {
       "id": "185",
       "number": 185,
-      "date": "2027-05-05",
+      "date": "2027-05-03",
       "title": "John: a basin and a towel; abide in me",
       "passages": "John 13:1–17; 15:1–17",
       "translation": "NIV",
@@ -16948,7 +16944,7 @@
     {
       "id": "w185",
       "number": 185,
-      "date": "2027-05-05",
+      "date": "2027-05-03",
       "title": "John: a basin and a towel; abide in me",
       "passages": "John 13:1–17; 15:1–17",
       "translation": "NIV",
@@ -16983,7 +16979,7 @@
     {
       "id": "186",
       "number": 186,
-      "date": "2027-05-06",
+      "date": "2027-05-04",
       "title": "John: it is finished; blessed are those who have not seen and yet believe",
       "passages": "John 19:16–30; 20:19–31",
       "translation": "NIV",
@@ -17022,7 +17018,7 @@
     {
       "id": "w186",
       "number": 186,
-      "date": "2027-05-06",
+      "date": "2027-05-04",
       "title": "John: it is finished; blessed are those who have not seen and yet believe",
       "passages": "John 19:16–30; 20:19–31",
       "translation": "NIV",
@@ -17061,7 +17057,7 @@
     {
       "id": "187",
       "number": 187,
-      "date": "2027-05-07",
+      "date": "2027-05-05",
       "title": "Acts: you will be my witnesses; the Spirit comes at Pentecost",
       "passages": "Acts 1:1–11; 2:1–24",
       "translation": "NIV",
@@ -17096,7 +17092,7 @@
     {
       "id": "w187",
       "number": 187,
-      "date": "2027-05-07",
+      "date": "2027-05-05",
       "title": "Acts: you will be my witnesses; the Spirit comes at Pentecost",
       "passages": "Acts 1:1–11; 2:1–24",
       "translation": "NIV",
@@ -17131,7 +17127,7 @@
     {
       "id": "188",
       "number": 188,
-      "date": "2027-05-08",
+      "date": "2027-05-06",
       "title": "Acts: in the name of Jesus, we cannot help speaking",
       "passages": "Acts 3:1–16; 4:8–20",
       "translation": "NIV",
@@ -17166,7 +17162,7 @@
     {
       "id": "w188",
       "number": 188,
-      "date": "2027-05-08",
+      "date": "2027-05-06",
       "title": "Acts: in the name of Jesus, we cannot help speaking",
       "passages": "Acts 3:1–16; 4:8–20",
       "translation": "NIV",
@@ -17201,7 +17197,7 @@
     {
       "id": "189",
       "number": 189,
-      "date": "2027-05-09",
+      "date": "2027-05-07",
       "title": "Acts: Stephen's witness, and an Ethiopian believes",
       "passages": "Acts 7:51–60; 8:26–40",
       "translation": "NIV",
@@ -17236,7 +17232,7 @@
     {
       "id": "w189",
       "number": 189,
-      "date": "2027-05-09",
+      "date": "2027-05-07",
       "title": "Acts: Stephen's witness, and an Ethiopian believes",
       "passages": "Acts 7:51–60; 8:26–40",
       "translation": "NIV",
@@ -17271,7 +17267,7 @@
     {
       "id": "190",
       "number": 190,
-      "date": "2027-05-10",
+      "date": "2027-05-08",
       "title": "Acts: Saul meets Jesus on the road",
       "passages": "Acts 9:1–22",
       "translation": "NIV",
@@ -17302,7 +17298,7 @@
     {
       "id": "w190",
       "number": 190,
-      "date": "2027-05-10",
+      "date": "2027-05-08",
       "title": "Acts: Saul meets Jesus on the road",
       "passages": "Acts 9:1–22",
       "translation": "NIV",
@@ -17333,7 +17329,7 @@
     {
       "id": "191",
       "number": 191,
-      "date": "2027-05-11",
+      "date": "2027-05-09",
       "title": "Acts: God shows no favoritism",
       "passages": "Acts 10:1–35; 10:44–48",
       "translation": "NIV",
@@ -17368,7 +17364,7 @@
     {
       "id": "w191",
       "number": 191,
-      "date": "2027-05-11",
+      "date": "2027-05-09",
       "title": "Acts: God shows no favoritism",
       "passages": "Acts 10:1–35; 10:44–48",
       "translation": "NIV",
@@ -17403,7 +17399,7 @@
     {
       "id": "192",
       "number": 192,
-      "date": "2027-05-12",
+      "date": "2027-05-10",
       "title": "Acts: the Macedonian call, and a jailer believes",
       "passages": "Acts 16:6–34",
       "translation": "NIV",
@@ -17430,7 +17426,7 @@
     {
       "id": "w192",
       "number": 192,
-      "date": "2027-05-12",
+      "date": "2027-05-10",
       "title": "Acts: the Macedonian call, and a jailer believes",
       "passages": "Acts 16:6–34",
       "translation": "NIV",
@@ -17457,7 +17453,7 @@
     {
       "id": "193",
       "number": 193,
-      "date": "2027-05-13",
+      "date": "2027-05-11",
       "title": "Acts: an unknown God, a tearful farewell, and the gospel unhindered",
       "passages": "Acts 17:22–34; 20:17–32; 28:23–31",
       "translation": "NIV",
@@ -17500,7 +17496,7 @@
     {
       "id": "w193",
       "number": 193,
-      "date": "2027-05-13",
+      "date": "2027-05-11",
       "title": "Acts: an unknown God, a tearful farewell, and the gospel unhindered",
       "passages": "Acts 17:22–34; 20:17–32; 28:23–31",
       "translation": "NIV",
@@ -17543,7 +17539,7 @@
     {
       "id": "194",
       "number": 194,
-      "date": "2027-05-14",
+      "date": "2027-05-12",
       "title": "Romans: not ashamed of the gospel",
       "passages": "Romans 1:1–17",
       "translation": "NIV",
@@ -17574,7 +17570,7 @@
     {
       "id": "w194",
       "number": 194,
-      "date": "2027-05-14",
+      "date": "2027-05-12",
       "title": "Romans: not ashamed of the gospel",
       "passages": "Romans 1:1–17",
       "translation": "NIV",
@@ -17605,7 +17601,7 @@
     {
       "id": "195",
       "number": 195,
-      "date": "2027-05-15",
+      "date": "2027-05-13",
       "title": "Romans: all have sinned, and justification by grace",
       "passages": "Romans 3:9–26",
       "translation": "NIV",
@@ -17640,7 +17636,7 @@
     {
       "id": "w195",
       "number": 195,
-      "date": "2027-05-15",
+      "date": "2027-05-13",
       "title": "Romans: all have sinned, and justification by grace",
       "passages": "Romans 3:9–26",
       "translation": "NIV",
@@ -17675,7 +17671,7 @@
     {
       "id": "196",
       "number": 196,
-      "date": "2027-05-16",
+      "date": "2027-05-14",
       "title": "Romans: peace with God, and love poured out",
       "passages": "Romans 5:1–11",
       "translation": "NIV",
@@ -17706,7 +17702,7 @@
     {
       "id": "w196",
       "number": 196,
-      "date": "2027-05-16",
+      "date": "2027-05-14",
       "title": "Romans: peace with God, and love poured out",
       "passages": "Romans 5:1–11",
       "translation": "NIV",
@@ -17737,7 +17733,7 @@
     {
       "id": "197",
       "number": 197,
-      "date": "2027-05-17",
+      "date": "2027-05-15",
       "title": "Romans: no condemnation, and the Spirit of adoption",
       "passages": "Romans 8:1–17",
       "translation": "NIV",
@@ -17772,7 +17768,7 @@
     {
       "id": "w197",
       "number": 197,
-      "date": "2027-05-17",
+      "date": "2027-05-15",
       "title": "Romans: no condemnation, and the Spirit of adoption",
       "passages": "Romans 8:1–17",
       "translation": "NIV",
@@ -17807,7 +17803,7 @@
     {
       "id": "198",
       "number": 198,
-      "date": "2027-05-18",
+      "date": "2027-05-16",
       "title": "Romans: more than conquerors; nothing can separate us",
       "passages": "Romans 8:18–39",
       "translation": "NIV",
@@ -17842,7 +17838,7 @@
     {
       "id": "w198",
       "number": 198,
-      "date": "2027-05-18",
+      "date": "2027-05-16",
       "title": "Romans: more than conquerors; nothing can separate us",
       "passages": "Romans 8:18–39",
       "translation": "NIV",
@@ -17877,7 +17873,7 @@
     {
       "id": "199",
       "number": 199,
-      "date": "2027-05-19",
+      "date": "2027-05-17",
       "title": "Romans: living sacrifices, and overcoming evil with good",
       "passages": "Romans 12:1–21",
       "translation": "NIV",
@@ -17912,7 +17908,7 @@
     {
       "id": "w199",
       "number": 199,
-      "date": "2027-05-19",
+      "date": "2027-05-17",
       "title": "Romans: living sacrifices, and overcoming evil with good",
       "passages": "Romans 12:1–21",
       "translation": "NIV",
@@ -17947,7 +17943,7 @@
     {
       "id": "200",
       "number": 200,
-      "date": "2027-05-20",
+      "date": "2027-05-18",
       "title": "Romans: love fulfills the law; accept one another",
       "passages": "Romans 13:8–14; 15:1–13",
       "translation": "NIV",
@@ -17982,7 +17978,7 @@
     {
       "id": "w200",
       "number": 200,
-      "date": "2027-05-20",
+      "date": "2027-05-18",
       "title": "Romans: love fulfills the law; accept one another",
       "passages": "Romans 13:8–14; 15:1–13",
       "translation": "NIV",
@@ -18017,7 +18013,7 @@
     {
       "id": "201",
       "number": 201,
-      "date": "2027-05-21",
+      "date": "2027-05-19",
       "title": "1 Corinthians: the foolishness of the cross",
       "passages": "1 Corinthians 1:18–31; 2:1–5",
       "translation": "NIV",
@@ -18056,7 +18052,7 @@
     {
       "id": "w201",
       "number": 201,
-      "date": "2027-05-21",
+      "date": "2027-05-19",
       "title": "1 Corinthians: the foolishness of the cross",
       "passages": "1 Corinthians 1:18–31; 2:1–5",
       "translation": "NIV",
@@ -18095,7 +18091,7 @@
     {
       "id": "202",
       "number": 202,
-      "date": "2027-05-22",
+      "date": "2027-05-20",
       "title": "1 Corinthians: your body is a temple; honor God with it",
       "passages": "1 Corinthians 6:12–20; 7:1–7",
       "translation": "NIV",
@@ -18134,7 +18130,7 @@
     {
       "id": "w202",
       "number": 202,
-      "date": "2027-05-22",
+      "date": "2027-05-20",
       "title": "1 Corinthians: your body is a temple; honor God with it",
       "passages": "1 Corinthians 6:12–20; 7:1–7",
       "translation": "NIV",
@@ -18173,7 +18169,7 @@
     {
       "id": "203",
       "number": 203,
-      "date": "2027-05-23",
+      "date": "2027-05-21",
       "title": "1 Corinthians: one body, and the greatest of these is love",
       "passages": "1 Corinthians 12:12–27; 13:1–13",
       "translation": "NIV",
@@ -18208,7 +18204,7 @@
     {
       "id": "w203",
       "number": 203,
-      "date": "2027-05-23",
+      "date": "2027-05-21",
       "title": "1 Corinthians: one body, and the greatest of these is love",
       "passages": "1 Corinthians 12:12–27; 13:1–13",
       "translation": "NIV",
@@ -18243,7 +18239,7 @@
     {
       "id": "204",
       "number": 204,
-      "date": "2027-05-24",
+      "date": "2027-05-22",
       "title": "1 Corinthians: the gospel of first importance, and the risen Christ",
       "passages": "1 Corinthians 15:1–28",
       "translation": "NIV",
@@ -18278,7 +18274,7 @@
     {
       "id": "w204",
       "number": 204,
-      "date": "2027-05-24",
+      "date": "2027-05-22",
       "title": "1 Corinthians: the gospel of first importance, and the risen Christ",
       "passages": "1 Corinthians 15:1–28",
       "translation": "NIV",
@@ -18313,7 +18309,7 @@
     {
       "id": "205",
       "number": 205,
-      "date": "2027-05-25",
+      "date": "2027-05-23",
       "title": "1 Corinthians: victory over death; stand firm in the faith",
       "passages": "1 Corinthians 15:50–58; 16:13–14",
       "translation": "NIV",
@@ -18348,7 +18344,7 @@
     {
       "id": "w205",
       "number": 205,
-      "date": "2027-05-25",
+      "date": "2027-05-23",
       "title": "1 Corinthians: victory over death; stand firm in the faith",
       "passages": "1 Corinthians 15:50–58; 16:13–14",
       "translation": "NIV",
@@ -18383,7 +18379,7 @@
     {
       "id": "206",
       "number": 206,
-      "date": "2027-05-26",
+      "date": "2027-05-24",
       "title": "2 Corinthians: the God of all comfort",
       "passages": "2 Corinthians 1:3–11",
       "translation": "NIV",
@@ -18410,7 +18406,7 @@
     {
       "id": "w206",
       "number": 206,
-      "date": "2027-05-26",
+      "date": "2027-05-24",
       "title": "2 Corinthians: the God of all comfort",
       "passages": "2 Corinthians 1:3–11",
       "translation": "NIV",
@@ -18437,7 +18433,7 @@
     {
       "id": "207",
       "number": 207,
-      "date": "2027-05-27",
+      "date": "2027-05-25",
       "title": "2 Corinthians: treasure in jars of clay",
       "passages": "2 Corinthians 4:1–18",
       "translation": "NIV",
@@ -18472,7 +18468,7 @@
     {
       "id": "w207",
       "number": 207,
-      "date": "2027-05-27",
+      "date": "2027-05-25",
       "title": "2 Corinthians: treasure in jars of clay",
       "passages": "2 Corinthians 4:1–18",
       "translation": "NIV",
@@ -18507,7 +18503,7 @@
     {
       "id": "208",
       "number": 208,
-      "date": "2027-05-28",
+      "date": "2027-05-26",
       "title": "2 Corinthians: the ministry of reconciliation",
       "passages": "2 Corinthians 5:11–21",
       "translation": "NIV",
@@ -18534,7 +18530,7 @@
     {
       "id": "w208",
       "number": 208,
-      "date": "2027-05-28",
+      "date": "2027-05-26",
       "title": "2 Corinthians: the ministry of reconciliation",
       "passages": "2 Corinthians 5:11–21",
       "translation": "NIV",
@@ -18561,7 +18557,7 @@
     {
       "id": "209",
       "number": 209,
-      "date": "2027-05-29",
+      "date": "2027-05-27",
       "title": "2 Corinthians: my grace is sufficient; power in weakness",
       "passages": "2 Corinthians 12:1–10",
       "translation": "NIV",
@@ -18588,7 +18584,7 @@
     {
       "id": "w209",
       "number": 209,
-      "date": "2027-05-29",
+      "date": "2027-05-27",
       "title": "2 Corinthians: my grace is sufficient; power in weakness",
       "passages": "2 Corinthians 12:1–10",
       "translation": "NIV",
@@ -18615,7 +18611,7 @@
     {
       "id": "210",
       "number": 210,
-      "date": "2027-05-30",
+      "date": "2027-05-28",
       "title": "Galatians: one gospel, and crucified with Christ",
       "passages": "Galatians 1:1–12; 2:15–21",
       "translation": "NIV",
@@ -18658,7 +18654,7 @@
     {
       "id": "w210",
       "number": 210,
-      "date": "2027-05-30",
+      "date": "2027-05-28",
       "title": "Galatians: one gospel, and crucified with Christ",
       "passages": "Galatians 1:1–12; 2:15–21",
       "translation": "NIV",
@@ -18701,7 +18697,7 @@
     {
       "id": "211",
       "number": 211,
-      "date": "2027-05-31",
+      "date": "2027-05-29",
       "title": "Galatians: justified by faith, and all one in Christ",
       "passages": "Galatians 3:1–14; 3:26–29",
       "translation": "NIV",
@@ -18740,7 +18736,7 @@
     {
       "id": "w211",
       "number": 211,
-      "date": "2027-05-31",
+      "date": "2027-05-29",
       "title": "Galatians: justified by faith, and all one in Christ",
       "passages": "Galatians 3:1–14; 3:26–29",
       "translation": "NIV",
@@ -18779,7 +18775,7 @@
     {
       "id": "212",
       "number": 212,
-      "date": "2027-06-01",
+      "date": "2027-05-30",
       "title": "Galatians: walk by the Spirit; do not grow weary",
       "passages": "Galatians 5:13–26; 6:1–10",
       "translation": "NIV",
@@ -18822,7 +18818,7 @@
     {
       "id": "w212",
       "number": 212,
-      "date": "2027-06-01",
+      "date": "2027-05-30",
       "title": "Galatians: walk by the Spirit; do not grow weary",
       "passages": "Galatians 5:13–26; 6:1–10",
       "translation": "NIV",
@@ -18865,7 +18861,7 @@
     {
       "id": "213",
       "number": 213,
-      "date": "2027-06-02",
+      "date": "2027-05-31",
       "title": "Ephesians: every spiritual blessing in Christ",
       "passages": "Ephesians 1:3–14",
       "translation": "NIV",
@@ -18900,7 +18896,7 @@
     {
       "id": "w213",
       "number": 213,
-      "date": "2027-06-02",
+      "date": "2027-05-31",
       "title": "Ephesians: every spiritual blessing in Christ",
       "passages": "Ephesians 1:3–14",
       "translation": "NIV",
@@ -18935,7 +18931,7 @@
     {
       "id": "214",
       "number": 214,
-      "date": "2027-06-03",
+      "date": "2027-06-01",
       "title": "Ephesians: from far away to one new humanity; rooted in love",
       "passages": "Ephesians 2:11–22; 3:14–21",
       "translation": "NIV",
@@ -18970,7 +18966,7 @@
     {
       "id": "w214",
       "number": 214,
-      "date": "2027-06-03",
+      "date": "2027-06-01",
       "title": "Ephesians: from far away to one new humanity; rooted in love",
       "passages": "Ephesians 2:11–22; 3:14–21",
       "translation": "NIV",
@@ -19005,7 +19001,7 @@
     {
       "id": "215",
       "number": 215,
-      "date": "2027-06-04",
+      "date": "2027-06-02",
       "title": "Ephesians: walk worthy — one body, a new self",
       "passages": "Ephesians 4:1–16; 4:22–32",
       "translation": "NIV",
@@ -19044,7 +19040,7 @@
     {
       "id": "w215",
       "number": 215,
-      "date": "2027-06-04",
+      "date": "2027-06-02",
       "title": "Ephesians: walk worthy — one body, a new self",
       "passages": "Ephesians 4:1–16; 4:22–32",
       "translation": "NIV",
@@ -19083,7 +19079,7 @@
     {
       "id": "216",
       "number": 216,
-      "date": "2027-06-05",
+      "date": "2027-06-03",
       "title": "Ephesians: walk in love, and put on the full armor",
       "passages": "Ephesians 5:1–21; 6:10–18",
       "translation": "NIV",
@@ -19126,7 +19122,7 @@
     {
       "id": "w216",
       "number": 216,
-      "date": "2027-06-05",
+      "date": "2027-06-03",
       "title": "Ephesians: walk in love, and put on the full armor",
       "passages": "Ephesians 5:1–21; 6:10–18",
       "translation": "NIV",
@@ -19169,7 +19165,7 @@
     {
       "id": "217",
       "number": 217,
-      "date": "2027-06-06",
+      "date": "2027-06-04",
       "title": "Philippians: to live is Christ",
       "passages": "Philippians 1:3–26",
       "translation": "NIV",
@@ -19200,7 +19196,7 @@
     {
       "id": "w217",
       "number": 217,
-      "date": "2027-06-06",
+      "date": "2027-06-04",
       "title": "Philippians: to live is Christ",
       "passages": "Philippians 1:3–26",
       "translation": "NIV",
@@ -19231,7 +19227,7 @@
     {
       "id": "218",
       "number": 218,
-      "date": "2027-06-07",
+      "date": "2027-06-05",
       "title": "Philippians: the mindset of Christ — humility and joy",
       "passages": "Philippians 2:1–18",
       "translation": "NIV",
@@ -19270,7 +19266,7 @@
     {
       "id": "w218",
       "number": 218,
-      "date": "2027-06-07",
+      "date": "2027-06-05",
       "title": "Philippians: the mindset of Christ — humility and joy",
       "passages": "Philippians 2:1–18",
       "translation": "NIV",
@@ -19309,7 +19305,7 @@
     {
       "id": "219",
       "number": 219,
-      "date": "2027-06-08",
+      "date": "2027-06-06",
       "title": "Philippians: pressing on; rejoice, and I can do all this through him",
       "passages": "Philippians 3:7–14; 4:4–13",
       "translation": "NIV",
@@ -19352,7 +19348,7 @@
     {
       "id": "w219",
       "number": 219,
-      "date": "2027-06-08",
+      "date": "2027-06-06",
       "title": "Philippians: pressing on; rejoice, and I can do all this through him",
       "passages": "Philippians 3:7–14; 4:4–13",
       "translation": "NIV",
@@ -19395,7 +19391,7 @@
     {
       "id": "220",
       "number": 220,
-      "date": "2027-06-09",
+      "date": "2027-06-07",
       "title": "Colossians: Christ supreme, and fullness in him",
       "passages": "Colossians 1:15–23; 2:6–15",
       "translation": "NIV",
@@ -19442,7 +19438,7 @@
     {
       "id": "w220",
       "number": 220,
-      "date": "2027-06-09",
+      "date": "2027-06-07",
       "title": "Colossians: Christ supreme, and fullness in him",
       "passages": "Colossians 1:15–23; 2:6–15",
       "translation": "NIV",
@@ -19489,7 +19485,7 @@
     {
       "id": "221",
       "number": 221,
-      "date": "2027-06-10",
+      "date": "2027-06-08",
       "title": "Colossians: set your minds on things above",
       "passages": "Colossians 3:1–17",
       "translation": "NIV",
@@ -19524,7 +19520,7 @@
     {
       "id": "w221",
       "number": 221,
-      "date": "2027-06-10",
+      "date": "2027-06-08",
       "title": "Colossians: set your minds on things above",
       "passages": "Colossians 3:1–17",
       "translation": "NIV",
@@ -19559,7 +19555,7 @@
     {
       "id": "222",
       "number": 222,
-      "date": "2027-06-11",
+      "date": "2027-06-09",
       "title": "Colossians: the household of God, and wisdom toward outsiders",
       "passages": "Colossians 3:18–4:6",
       "translation": "NIV",
@@ -19606,7 +19602,7 @@
     {
       "id": "w222",
       "number": 222,
-      "date": "2027-06-11",
+      "date": "2027-06-09",
       "title": "Colossians: the household of God, and wisdom toward outsiders",
       "passages": "Colossians 3:18–4:6",
       "translation": "NIV",
@@ -19653,7 +19649,7 @@
     {
       "id": "223",
       "number": 223,
-      "date": "2027-06-12",
+      "date": "2027-06-10",
       "title": "1 Thessalonians: a gospel that came with power, and a life worthy of it",
       "passages": "1 Thessalonians 1:1–10; 2:1–12",
       "translation": "NIV",
@@ -19692,7 +19688,7 @@
     {
       "id": "w223",
       "number": 223,
-      "date": "2027-06-12",
+      "date": "2027-06-10",
       "title": "1 Thessalonians: a gospel that came with power, and a life worthy of it",
       "passages": "1 Thessalonians 1:1–10; 2:1–12",
       "translation": "NIV",
@@ -19731,7 +19727,7 @@
     {
       "id": "224",
       "number": 224,
-      "date": "2027-06-13",
+      "date": "2027-06-11",
       "title": "1 Thessalonians: the Lord will come; be awake, and be sanctified through and through",
       "passages": "1 Thessalonians 4:13–18; 5:1–24",
       "translation": "NIV",
@@ -19770,7 +19766,7 @@
     {
       "id": "w224",
       "number": 224,
-      "date": "2027-06-13",
+      "date": "2027-06-11",
       "title": "1 Thessalonians: the Lord will come; be awake, and be sanctified through and through",
       "passages": "1 Thessalonians 4:13–18; 5:1–24",
       "translation": "NIV",
@@ -19809,7 +19805,7 @@
     {
       "id": "225",
       "number": 225,
-      "date": "2027-06-14",
+      "date": "2027-06-12",
       "title": "2 Thessalonians: endurance in affliction, and standing firm",
       "passages": "2 Thessalonians 1:3–12; 2:13–17",
       "translation": "NIV",
@@ -19852,7 +19848,7 @@
     {
       "id": "w225",
       "number": 225,
-      "date": "2027-06-14",
+      "date": "2027-06-12",
       "title": "2 Thessalonians: endurance in affliction, and standing firm",
       "passages": "2 Thessalonians 1:3–12; 2:13–17",
       "translation": "NIV",
@@ -19895,7 +19891,7 @@
     {
       "id": "226",
       "number": 226,
-      "date": "2027-06-15",
+      "date": "2027-06-13",
       "title": "2 Thessalonians: do not be idle; the Lord is faithful",
       "passages": "2 Thessalonians 3:1–16",
       "translation": "NIV",
@@ -19926,7 +19922,7 @@
     {
       "id": "w226",
       "number": 226,
-      "date": "2027-06-15",
+      "date": "2027-06-13",
       "title": "2 Thessalonians: do not be idle; the Lord is faithful",
       "passages": "2 Thessalonians 3:1–16",
       "translation": "NIV",
@@ -19957,7 +19953,7 @@
     {
       "id": "227",
       "number": 227,
-      "date": "2027-06-16",
+      "date": "2027-06-14",
       "title": "1 Timothy: the worst of sinners, and prayer for all people",
       "passages": "1 Timothy 1:12–17; 2:1–8",
       "translation": "NIV",
@@ -19996,7 +19992,7 @@
     {
       "id": "w227",
       "number": 227,
-      "date": "2027-06-16",
+      "date": "2027-06-14",
       "title": "1 Timothy: the worst of sinners, and prayer for all people",
       "passages": "1 Timothy 1:12–17; 2:1–8",
       "translation": "NIV",
@@ -20035,7 +20031,7 @@
     {
       "id": "228",
       "number": 228,
-      "date": "2027-06-17",
+      "date": "2027-06-15",
       "title": "1 Timothy: godly leadership, and watch your life and doctrine",
       "passages": "1 Timothy 3:1–13; 4:11–16",
       "translation": "NIV",
@@ -20078,7 +20074,7 @@
     {
       "id": "w228",
       "number": 228,
-      "date": "2027-06-17",
+      "date": "2027-06-15",
       "title": "1 Timothy: godly leadership, and watch your life and doctrine",
       "passages": "1 Timothy 3:1–13; 4:11–16",
       "translation": "NIV",
@@ -20121,7 +20117,7 @@
     {
       "id": "229",
       "number": 229,
-      "date": "2027-06-18",
+      "date": "2027-06-16",
       "title": "1 Timothy: godliness with contentment; fight the good fight",
       "passages": "1 Timothy 6:6–19",
       "translation": "NIV",
@@ -20152,7 +20148,7 @@
     {
       "id": "w229",
       "number": 229,
-      "date": "2027-06-18",
+      "date": "2027-06-16",
       "title": "1 Timothy: godliness with contentment; fight the good fight",
       "passages": "1 Timothy 6:6–19",
       "translation": "NIV",
@@ -20183,7 +20179,7 @@
     {
       "id": "230",
       "number": 230,
-      "date": "2027-06-19",
+      "date": "2027-06-17",
       "title": "2 Timothy: fan into flame the gift; endure as a good soldier",
       "passages": "2 Timothy 1:3–14; 2:1–13",
       "translation": "NIV",
@@ -20222,7 +20218,7 @@
     {
       "id": "w230",
       "number": 230,
-      "date": "2027-06-19",
+      "date": "2027-06-17",
       "title": "2 Timothy: fan into flame the gift; endure as a good soldier",
       "passages": "2 Timothy 1:3–14; 2:1–13",
       "translation": "NIV",
@@ -20261,7 +20257,7 @@
     {
       "id": "231",
       "number": 231,
-      "date": "2027-06-20",
+      "date": "2027-06-18",
       "title": "2 Timothy: all Scripture is God-breathed; finish the race",
       "passages": "2 Timothy 3:10–17; 4:1–8",
       "translation": "NIV",
@@ -20308,7 +20304,7 @@
     {
       "id": "w231",
       "number": 231,
-      "date": "2027-06-20",
+      "date": "2027-06-18",
       "title": "2 Timothy: all Scripture is God-breathed; finish the race",
       "passages": "2 Timothy 3:10–17; 4:1–8",
       "translation": "NIV",
@@ -20355,7 +20351,7 @@
     {
       "id": "232",
       "number": 232,
-      "date": "2027-06-21",
+      "date": "2027-06-19",
       "title": "Titus: sound doctrine that produces sound lives",
       "passages": "Titus 1:5–9; 2:1–10",
       "translation": "NIV",
@@ -20382,7 +20378,7 @@
     {
       "id": "w232",
       "number": 232,
-      "date": "2027-06-21",
+      "date": "2027-06-19",
       "title": "Titus: sound doctrine that produces sound lives",
       "passages": "Titus 1:5–9; 2:1–10",
       "translation": "NIV",
@@ -20409,7 +20405,7 @@
     {
       "id": "233",
       "number": 233,
-      "date": "2027-06-22",
+      "date": "2027-06-20",
       "title": "Titus: grace teaches us to say no, and yes to good works",
       "passages": "Titus 2:11–15; 3:3–8",
       "translation": "NIV",
@@ -20444,7 +20440,7 @@
     {
       "id": "w233",
       "number": 233,
-      "date": "2027-06-22",
+      "date": "2027-06-20",
       "title": "Titus: grace teaches us to say no, and yes to good works",
       "passages": "Titus 2:11–15; 3:3–8",
       "translation": "NIV",
@@ -20479,7 +20475,7 @@
     {
       "id": "234",
       "number": 234,
-      "date": "2027-06-23",
+      "date": "2027-06-21",
       "title": "Philemon: a runaway, a brother, and the power of forgiveness",
       "passages": "Philemon 1:1–25",
       "translation": "NIV",
@@ -20502,7 +20498,7 @@
     {
       "id": "w234",
       "number": 234,
-      "date": "2027-06-23",
+      "date": "2027-06-21",
       "title": "Philemon: a runaway, a brother, and the power of forgiveness",
       "passages": "Philemon 1:1–25",
       "translation": "NIV",
@@ -20525,7 +20521,7 @@
     {
       "id": "235",
       "number": 235,
-      "date": "2027-06-24",
+      "date": "2027-06-22",
       "title": "Hebrews: the Son superior to angels — pay careful attention",
       "passages": "Hebrews 1:1–14; 2:1–4",
       "translation": "NIV",
@@ -20572,7 +20568,7 @@
     {
       "id": "w235",
       "number": 235,
-      "date": "2027-06-24",
+      "date": "2027-06-22",
       "title": "Hebrews: the Son superior to angels — pay careful attention",
       "passages": "Hebrews 1:1–14; 2:1–4",
       "translation": "NIV",
@@ -20619,7 +20615,7 @@
     {
       "id": "236",
       "number": 236,
-      "date": "2027-06-25",
+      "date": "2027-06-23",
       "title": "Hebrews: a great high priest who sympathizes",
       "passages": "Hebrews 4:14–16; 5:7–10",
       "translation": "NIV",
@@ -20658,7 +20654,7 @@
     {
       "id": "w236",
       "number": 236,
-      "date": "2027-06-25",
+      "date": "2027-06-23",
       "title": "Hebrews: a great high priest who sympathizes",
       "passages": "Hebrews 4:14–16; 5:7–10",
       "translation": "NIV",
@@ -20697,7 +20693,7 @@
     {
       "id": "237",
       "number": 237,
-      "date": "2027-06-26",
+      "date": "2027-06-24",
       "title": "Hebrews: a better covenant, and blood that cleanses the conscience",
       "passages": "Hebrews 8:1–13; 9:11–15",
       "translation": "NIV",
@@ -20740,7 +20736,7 @@
     {
       "id": "w237",
       "number": 237,
-      "date": "2027-06-26",
+      "date": "2027-06-24",
       "title": "Hebrews: a better covenant, and blood that cleanses the conscience",
       "passages": "Hebrews 8:1–13; 9:11–15",
       "translation": "NIV",
@@ -20783,7 +20779,7 @@
     {
       "id": "238",
       "number": 238,
-      "date": "2027-06-27",
+      "date": "2027-06-25",
       "title": "Hebrews: draw near; faith is confidence in what we hope for",
       "passages": "Hebrews 10:19–25; 11:1–16",
       "translation": "NIV",
@@ -20838,7 +20834,7 @@
     {
       "id": "w238",
       "number": 238,
-      "date": "2027-06-27",
+      "date": "2027-06-25",
       "title": "Hebrews: draw near; faith is confidence in what we hope for",
       "passages": "Hebrews 10:19–25; 11:1–16",
       "translation": "NIV",
@@ -20893,7 +20889,7 @@
     {
       "id": "239",
       "number": 239,
-      "date": "2027-06-28",
+      "date": "2027-06-26",
       "title": "Hebrews: run with perseverance; Jesus is the same yesterday, today, and forever",
       "passages": "Hebrews 12:1–13; 13:1–8",
       "translation": "NIV",
@@ -20932,7 +20928,7 @@
     {
       "id": "w239",
       "number": 239,
-      "date": "2027-06-28",
+      "date": "2027-06-26",
       "title": "Hebrews: run with perseverance; Jesus is the same yesterday, today, and forever",
       "passages": "Hebrews 12:1–13; 13:1–8",
       "translation": "NIV",
@@ -20971,7 +20967,7 @@
     {
       "id": "240",
       "number": 240,
-      "date": "2027-06-29",
+      "date": "2027-06-27",
       "title": "James: consider it pure joy — faith, trials, and every good gift",
       "passages": "James 1:2–18",
       "translation": "NIV",
@@ -20998,7 +20994,7 @@
     {
       "id": "w240",
       "number": 240,
-      "date": "2027-06-29",
+      "date": "2027-06-27",
       "title": "James: consider it pure joy — faith, trials, and every good gift",
       "passages": "James 1:2–18",
       "translation": "NIV",
@@ -21025,7 +21021,7 @@
     {
       "id": "241",
       "number": 241,
-      "date": "2027-06-30",
+      "date": "2027-06-28",
       "title": "James: be doers of the word; faith without works is dead",
       "passages": "James 1:19–27; 2:14–26",
       "translation": "NIV",
@@ -21060,7 +21056,7 @@
     {
       "id": "w241",
       "number": 241,
-      "date": "2027-06-30",
+      "date": "2027-06-28",
       "title": "James: be doers of the word; faith without works is dead",
       "passages": "James 1:19–27; 2:14–26",
       "translation": "NIV",
@@ -21095,7 +21091,7 @@
     {
       "id": "242",
       "number": 242,
-      "date": "2027-07-01",
+      "date": "2027-06-29",
       "title": "James: tame the tongue; humble yourselves; pray for one another",
       "passages": "James 3:1–12; 4:1–10; 5:13–20",
       "translation": "NIV",
@@ -21134,7 +21130,7 @@
     {
       "id": "w242",
       "number": 242,
-      "date": "2027-07-01",
+      "date": "2027-06-29",
       "title": "James: tame the tongue; humble yourselves; pray for one another",
       "passages": "James 3:1–12; 4:1–10; 5:13–20",
       "translation": "NIV",
@@ -21173,7 +21169,7 @@
     {
       "id": "243",
       "number": 243,
-      "date": "2027-07-02",
+      "date": "2027-06-30",
       "title": "1 Peter: a living hope, and be holy",
       "passages": "1 Peter 1:3–16",
       "translation": "NIV",
@@ -21204,7 +21200,7 @@
     {
       "id": "w243",
       "number": 243,
-      "date": "2027-07-02",
+      "date": "2027-06-30",
       "title": "1 Peter: a living hope, and be holy",
       "passages": "1 Peter 1:3–16",
       "translation": "NIV",
@@ -21235,7 +21231,7 @@
     {
       "id": "244",
       "number": 244,
-      "date": "2027-07-03",
+      "date": "2027-07-01",
       "title": "1 Peter: a chosen people, and Christ suffered for you",
       "passages": "1 Peter 2:9–25",
       "translation": "NIV",
@@ -21266,7 +21262,7 @@
     {
       "id": "w244",
       "number": 244,
-      "date": "2027-07-03",
+      "date": "2027-07-01",
       "title": "1 Peter: a chosen people, and Christ suffered for you",
       "passages": "1 Peter 2:9–25",
       "translation": "NIV",
@@ -21297,7 +21293,7 @@
     {
       "id": "245",
       "number": 245,
-      "date": "2027-07-04",
+      "date": "2027-07-02",
       "title": "1 Peter: always be prepared; suffer well; cast your anxiety on him",
       "passages": "1 Peter 3:8–17; 4:12–19; 5:6–11",
       "translation": "NIV",
@@ -21340,7 +21336,7 @@
     {
       "id": "w245",
       "number": 245,
-      "date": "2027-07-04",
+      "date": "2027-07-02",
       "title": "1 Peter: always be prepared; suffer well; cast your anxiety on him",
       "passages": "1 Peter 3:8–17; 4:12–19; 5:6–11",
       "translation": "NIV",
@@ -21383,7 +21379,7 @@
     {
       "id": "246",
       "number": 246,
-      "date": "2027-07-05",
+      "date": "2027-07-03",
       "title": "2 Peter: everything we need for a godly life",
       "passages": "2 Peter 1:3–11",
       "translation": "NIV",
@@ -21414,7 +21410,7 @@
     {
       "id": "w246",
       "number": 246,
-      "date": "2027-07-05",
+      "date": "2027-07-03",
       "title": "2 Peter: everything we need for a godly life",
       "passages": "2 Peter 1:3–11",
       "translation": "NIV",
@@ -21445,7 +21441,7 @@
     {
       "id": "247",
       "number": 247,
-      "date": "2027-07-06",
+      "date": "2027-07-04",
       "title": "2 Peter: the day of the Lord; grow in grace",
       "passages": "2 Peter 3:1–18",
       "translation": "NIV",
@@ -21480,7 +21476,7 @@
     {
       "id": "w247",
       "number": 247,
-      "date": "2027-07-06",
+      "date": "2027-07-04",
       "title": "2 Peter: the day of the Lord; grow in grace",
       "passages": "2 Peter 3:1–18",
       "translation": "NIV",
@@ -21515,7 +21511,7 @@
     {
       "id": "248",
       "number": 248,
-      "date": "2027-07-07",
+      "date": "2027-07-05",
       "title": "1 John: see what great love the Father has lavished on us",
       "passages": "1 John 2:28–3:10",
       "translation": "NIV",
@@ -21550,7 +21546,7 @@
     {
       "id": "w248",
       "number": 248,
-      "date": "2027-07-07",
+      "date": "2027-07-05",
       "title": "1 John: see what great love the Father has lavished on us",
       "passages": "1 John 2:28–3:10",
       "translation": "NIV",
@@ -21585,7 +21581,7 @@
     {
       "id": "249",
       "number": 249,
-      "date": "2027-07-08",
+      "date": "2027-07-06",
       "title": "1 John: love one another, because God is love",
       "passages": "1 John 3:11–24; 4:7–21",
       "translation": "NIV",
@@ -21624,7 +21620,7 @@
     {
       "id": "w249",
       "number": 249,
-      "date": "2027-07-08",
+      "date": "2027-07-06",
       "title": "1 John: love one another, because God is love",
       "passages": "1 John 3:11–24; 4:7–21",
       "translation": "NIV",
@@ -21663,7 +21659,7 @@
     {
       "id": "250",
       "number": 250,
-      "date": "2027-07-09",
+      "date": "2027-07-07",
       "title": "1 John: this is the victory — faith, and that you may know you have eternal life",
       "passages": "1 John 5:1–15",
       "translation": "NIV",
@@ -21694,7 +21690,7 @@
     {
       "id": "w250",
       "number": 250,
-      "date": "2027-07-09",
+      "date": "2027-07-07",
       "title": "1 John: this is the victory — faith, and that you may know you have eternal life",
       "passages": "1 John 5:1–15",
       "translation": "NIV",
@@ -21725,7 +21721,7 @@
     {
       "id": "251",
       "number": 251,
-      "date": "2027-07-10",
+      "date": "2027-07-08",
       "title": "2 John: walk in truth and love; watch out for deceivers",
       "passages": "2 John 1:1–13",
       "translation": "NIV",
@@ -21752,7 +21748,7 @@
     {
       "id": "w251",
       "number": 251,
-      "date": "2027-07-10",
+      "date": "2027-07-08",
       "title": "2 John: walk in truth and love; watch out for deceivers",
       "passages": "2 John 1:1–13",
       "translation": "NIV",
@@ -21779,7 +21775,7 @@
     {
       "id": "252",
       "number": 252,
-      "date": "2027-07-11",
+      "date": "2027-07-09",
       "title": "3 John: faithful hospitality; do not imitate what is evil but what is good",
       "passages": "3 John 1:1–14",
       "translation": "NIV",
@@ -21802,7 +21798,7 @@
     {
       "id": "w252",
       "number": 252,
-      "date": "2027-07-11",
+      "date": "2027-07-09",
       "title": "3 John: faithful hospitality; do not imitate what is evil but what is good",
       "passages": "3 John 1:1–14",
       "translation": "NIV",
@@ -21825,7 +21821,7 @@
     {
       "id": "253",
       "number": 253,
-      "date": "2027-07-12",
+      "date": "2027-07-10",
       "title": "Jude: contend for the faith; to him who is able to keep you from stumbling",
       "passages": "Jude 1:1–25",
       "audience": "man",
@@ -21860,7 +21856,7 @@
     {
       "id": "w253",
       "number": 253,
-      "date": "2027-07-12",
+      "date": "2027-07-10",
       "title": "Jude: contend for the faith; to him who is able to keep you from stumbling",
       "passages": "Jude 1:1–25",
       "audience": "woman",
@@ -21895,7 +21891,7 @@
     {
       "id": "254",
       "number": 254,
-      "date": "2027-07-13",
+      "date": "2027-07-11",
       "title": "Revelation: a vision of the risen Christ among the lampstands",
       "passages": "Revelation 1:9–20",
       "audience": "man",
@@ -21918,7 +21914,7 @@
     {
       "id": "w254",
       "number": 254,
-      "date": "2027-07-13",
+      "date": "2027-07-11",
       "title": "Revelation: a vision of the risen Christ among the lampstands",
       "passages": "Revelation 1:9–20",
       "audience": "woman",
@@ -21941,7 +21937,7 @@
     {
       "id": "255",
       "number": 255,
-      "date": "2027-07-14",
+      "date": "2027-07-12",
       "title": "Revelation: letters to the churches — first love, and lukewarm no more",
       "passages": "Revelation 2:1–11; 3:14–22",
       "audience": "man",
@@ -21976,7 +21972,7 @@
     {
       "id": "w255",
       "number": 255,
-      "date": "2027-07-14",
+      "date": "2027-07-12",
       "title": "Revelation: letters to the churches — first love, and lukewarm no more",
       "passages": "Revelation 2:1–11; 3:14–22",
       "audience": "woman",
@@ -22011,7 +22007,7 @@
     {
       "id": "256",
       "number": 256,
-      "date": "2027-07-15",
+      "date": "2027-07-13",
       "title": "Revelation: the Lamb who was slain is worthy",
       "passages": "Revelation 5:1–14",
       "audience": "man",
@@ -22038,7 +22034,7 @@
     {
       "id": "w256",
       "number": 256,
-      "date": "2027-07-15",
+      "date": "2027-07-13",
       "title": "Revelation: the Lamb who was slain is worthy",
       "passages": "Revelation 5:1–14",
       "audience": "woman",
@@ -22065,7 +22061,7 @@
     {
       "id": "257",
       "number": 257,
-      "date": "2027-07-16",
+      "date": "2027-07-14",
       "title": "Revelation: a multitude no one can count, and the accuser thrown down",
       "passages": "Revelation 7:9–17; 12:7–12",
       "audience": "man",
@@ -22088,7 +22084,7 @@
     {
       "id": "w257",
       "number": 257,
-      "date": "2027-07-16",
+      "date": "2027-07-14",
       "title": "Revelation: a multitude no one can count, and the accuser thrown down",
       "passages": "Revelation 7:9–17; 12:7–12",
       "audience": "woman",
@@ -22111,7 +22107,7 @@
     {
       "id": "258",
       "number": 258,
-      "date": "2027-07-17",
+      "date": "2027-07-15",
       "title": "Revelation: the wedding of the Lamb, and the King of kings",
       "passages": "Revelation 19:1–16",
       "audience": "man",
@@ -22134,7 +22130,7 @@
     {
       "id": "w258",
       "number": 258,
-      "date": "2027-07-17",
+      "date": "2027-07-15",
       "title": "Revelation: the wedding of the Lamb, and the King of kings",
       "passages": "Revelation 19:1–16",
       "audience": "woman",
@@ -22157,7 +22153,7 @@
     {
       "id": "259",
       "number": 259,
-      "date": "2027-07-18",
+      "date": "2027-07-16",
       "title": "Revelation: the last judgment, and a new heaven and a new earth",
       "passages": "Revelation 20:11–15; 21:1–8",
       "audience": "man",
@@ -22188,7 +22184,7 @@
     {
       "id": "w259",
       "number": 259,
-      "date": "2027-07-18",
+      "date": "2027-07-16",
       "title": "Revelation: the last judgment, and a new heaven and a new earth",
       "passages": "Revelation 20:11–15; 21:1–8",
       "audience": "woman",
@@ -22219,7 +22215,7 @@
     {
       "id": "260",
       "number": 260,
-      "date": "2027-07-19",
+      "date": "2027-07-17",
       "title": "Revelation: the river of life; yes, I am coming soon",
       "passages": "Revelation 21:9–27; 22:1–21",
       "audience": "man",
@@ -22246,7 +22242,7 @@
     {
       "id": "w260",
       "number": 260,
-      "date": "2027-07-19",
+      "date": "2027-07-17",
       "title": "Revelation: the river of life; yes, I am coming soon",
       "passages": "Revelation 21:9–27; 22:1–21",
       "audience": "woman",
@@ -22273,7 +22269,7 @@
     {
       "id": "261",
       "number": 261,
-      "date": "2027-07-20",
+      "date": "2027-07-18",
       "title": "Marriage as covenant, not contract",
       "passages": "Malachi 2:13–16; Matthew 19:4–6",
       "audience": "man",
@@ -22308,7 +22304,7 @@
     {
       "id": "w261",
       "number": 261,
-      "date": "2027-07-20",
+      "date": "2027-07-18",
       "title": "Marriage as covenant, not contract",
       "passages": "Malachi 2:13–16; Matthew 19:4–6",
       "audience": "woman",
@@ -22343,7 +22339,7 @@
     {
       "id": "262",
       "number": 262,
-      "date": "2027-07-21",
+      "date": "2027-07-19",
       "title": "The design of marriage: one flesh",
       "passages": "Genesis 2:18–25",
       "audience": "man",
@@ -22366,7 +22362,7 @@
     {
       "id": "w262",
       "number": 262,
-      "date": "2027-07-21",
+      "date": "2027-07-19",
       "title": "The design of marriage: one flesh",
       "passages": "Genesis 2:18–25",
       "audience": "woman",
@@ -22389,7 +22385,7 @@
     {
       "id": "263",
       "number": 263,
-      "date": "2027-07-22",
+      "date": "2027-07-20",
       "title": "Leaving and cleaving",
       "passages": "Genesis 2:24; Matthew 19:4–6",
       "audience": "man",
@@ -22424,7 +22420,7 @@
     {
       "id": "w263",
       "number": 263,
-      "date": "2027-07-22",
+      "date": "2027-07-20",
       "title": "Leaving and cleaving",
       "passages": "Genesis 2:24; Matthew 19:4–6",
       "audience": "woman",
@@ -22459,7 +22455,7 @@
     {
       "id": "264",
       "number": 264,
-      "date": "2027-07-23",
+      "date": "2027-07-21",
       "title": "A husband's duty: love her as Christ loved the church",
       "passages": "Ephesians 5:25–33",
       "audience": "man",
@@ -22486,7 +22482,7 @@
     {
       "id": "w264",
       "number": 264,
-      "date": "2027-07-23",
+      "date": "2027-07-21",
       "title": "A husband's duty: love her as Christ loved the church",
       "passages": "Ephesians 5:25–33",
       "audience": "woman",
@@ -22513,7 +22509,7 @@
     {
       "id": "265",
       "number": 265,
-      "date": "2027-07-24",
+      "date": "2027-07-22",
       "title": "A husband's duty: live with her according to knowledge",
       "passages": "1 Peter 3:7; Colossians 3:19",
       "audience": "man",
@@ -22552,7 +22548,7 @@
     {
       "id": "w265",
       "number": 265,
-      "date": "2027-07-24",
+      "date": "2027-07-22",
       "title": "A husband's duty: live with her according to knowledge",
       "passages": "1 Peter 3:7; Colossians 3:19",
       "audience": "woman",
@@ -22591,7 +22587,7 @@
     {
       "id": "266",
       "number": 266,
-      "date": "2027-07-25",
+      "date": "2027-07-23",
       "title": "A wife's honor, help, and holy strength",
       "passages": "Proverbs 31:10–12; Ephesians 5:22–24; Genesis 2:18",
       "audience": "man",
@@ -22634,7 +22630,7 @@
     {
       "id": "w266",
       "number": 266,
-      "date": "2027-07-25",
+      "date": "2027-07-23",
       "title": "A wife's honor, help, and holy strength",
       "passages": "Proverbs 31:10–12; Ephesians 5:22–24; Genesis 2:18",
       "audience": "woman",
@@ -22677,7 +22673,7 @@
     {
       "id": "267",
       "number": 267,
-      "date": "2027-07-26",
+      "date": "2027-07-24",
       "title": "Mutual honor: submit to one another out of reverence for Christ",
       "passages": "Ephesians 5:21; Philippians 2:1–5",
       "audience": "man",
@@ -22716,7 +22712,7 @@
     {
       "id": "w267",
       "number": 267,
-      "date": "2027-07-26",
+      "date": "2027-07-24",
       "title": "Mutual honor: submit to one another out of reverence for Christ",
       "passages": "Ephesians 5:21; Philippians 2:1–5",
       "audience": "woman",
@@ -22755,7 +22751,7 @@
     {
       "id": "268",
       "number": 268,
-      "date": "2027-07-27",
+      "date": "2027-07-25",
       "title": "The marriage bed: holiness and joy",
       "passages": "Hebrews 13:4; Proverbs 5:15–23",
       "audience": "man",
@@ -22790,7 +22786,7 @@
     {
       "id": "w268",
       "number": 268,
-      "date": "2027-07-27",
+      "date": "2027-07-25",
       "title": "The marriage bed: holiness and joy",
       "passages": "Hebrews 13:4; Proverbs 5:15–23",
       "audience": "woman",
@@ -22825,7 +22821,7 @@
     {
       "id": "269",
       "number": 269,
-      "date": "2027-07-28",
+      "date": "2027-07-26",
       "title": "Intimacy: belonging to one another",
       "passages": "1 Corinthians 7:1–5; Song of Songs 4:9–16",
       "audience": "man",
@@ -22856,7 +22852,7 @@
     {
       "id": "w269",
       "number": 269,
-      "date": "2027-07-28",
+      "date": "2027-07-26",
       "title": "Intimacy: belonging to one another",
       "passages": "1 Corinthians 7:1–5; Song of Songs 4:9–16",
       "audience": "woman",
@@ -22887,7 +22883,7 @@
     {
       "id": "270",
       "number": 270,
-      "date": "2027-07-29",
+      "date": "2027-07-27",
       "title": "Desire, delight, and self-control",
       "passages": "Song of Songs 7:10–13; 1 Thessalonians 4:3–5",
       "audience": "man",
@@ -22918,7 +22914,7 @@
     {
       "id": "w270",
       "number": 270,
-      "date": "2027-07-29",
+      "date": "2027-07-27",
       "title": "Desire, delight, and self-control",
       "passages": "Song of Songs 7:10–13; 1 Thessalonians 4:3–5",
       "audience": "woman",
@@ -22949,7 +22945,7 @@
     {
       "id": "271",
       "number": 271,
-      "date": "2027-07-30",
+      "date": "2027-07-28",
       "title": "Many waters cannot quench love",
       "passages": "Song of Songs 8:6–7",
       "audience": "man",
@@ -22968,7 +22964,7 @@
     {
       "id": "w271",
       "number": 271,
-      "date": "2027-07-30",
+      "date": "2027-07-28",
       "title": "Many waters cannot quench love",
       "passages": "Song of Songs 8:6–7",
       "audience": "woman",
@@ -22987,7 +22983,7 @@
     {
       "id": "272",
       "number": 272,
-      "date": "2027-07-31",
+      "date": "2027-07-29",
       "title": "Talking honestly: listen before you speak",
       "passages": "James 1:19–20; Proverbs 18:13",
       "audience": "man",
@@ -23018,7 +23014,7 @@
     {
       "id": "w272",
       "number": 272,
-      "date": "2027-07-31",
+      "date": "2027-07-29",
       "title": "Talking honestly: listen before you speak",
       "passages": "James 1:19–20; Proverbs 18:13",
       "audience": "woman",
@@ -23049,7 +23045,7 @@
     {
       "id": "273",
       "number": 273,
-      "date": "2027-08-01",
+      "date": "2027-07-30",
       "title": "A gentle answer and careful words at home",
       "passages": "Proverbs 15:1; Ephesians 4:29",
       "audience": "man",
@@ -23080,7 +23076,7 @@
     {
       "id": "w273",
       "number": 273,
-      "date": "2027-08-01",
+      "date": "2027-07-30",
       "title": "A gentle answer and careful words at home",
       "passages": "Proverbs 15:1; Ephesians 4:29",
       "audience": "woman",
@@ -23111,7 +23107,7 @@
     {
       "id": "274",
       "number": 274,
-      "date": "2027-08-02",
+      "date": "2027-07-31",
       "title": "Conflict without tearing down",
       "passages": "Matthew 5:23–26; Ephesians 4:26–27",
       "audience": "man",
@@ -23146,7 +23142,7 @@
     {
       "id": "w274",
       "number": 274,
-      "date": "2027-08-02",
+      "date": "2027-07-31",
       "title": "Conflict without tearing down",
       "passages": "Matthew 5:23–26; Ephesians 4:26–27",
       "audience": "woman",
@@ -23181,7 +23177,7 @@
     {
       "id": "275",
       "number": 275,
-      "date": "2027-08-03",
+      "date": "2027-08-01",
       "title": "Forgiveness in the home",
       "passages": "Colossians 3:12–15; Matthew 6:14–15",
       "audience": "man",
@@ -23216,7 +23212,7 @@
     {
       "id": "w275",
       "number": 275,
-      "date": "2027-08-03",
+      "date": "2027-08-01",
       "title": "Forgiveness in the home",
       "passages": "Colossians 3:12–15; Matthew 6:14–15",
       "audience": "woman",
@@ -23251,7 +23247,7 @@
     {
       "id": "276",
       "number": 276,
-      "date": "2027-08-04",
+      "date": "2027-08-02",
       "title": "Praying together as husband and wife",
       "passages": "Matthew 18:19–20; 1 Peter 3:7",
       "audience": "man",
@@ -23286,7 +23282,7 @@
     {
       "id": "w276",
       "number": 276,
-      "date": "2027-08-04",
+      "date": "2027-08-02",
       "title": "Praying together as husband and wife",
       "passages": "Matthew 18:19–20; 1 Peter 3:7",
       "audience": "woman",
@@ -23321,7 +23317,7 @@
     {
       "id": "277",
       "number": 277,
-      "date": "2027-08-05",
+      "date": "2027-08-03",
       "title": "Serving one another in ordinary days",
       "passages": "Galatians 5:13; John 13:12–17",
       "audience": "man",
@@ -23356,7 +23352,7 @@
     {
       "id": "w277",
       "number": 277,
-      "date": "2027-08-05",
+      "date": "2027-08-03",
       "title": "Serving one another in ordinary days",
       "passages": "Galatians 5:13; John 13:12–17",
       "audience": "woman",
@@ -23391,7 +23387,7 @@
     {
       "id": "278",
       "number": 278,
-      "date": "2027-08-06",
+      "date": "2027-08-04",
       "title": "The two shall become one",
       "passages": "Mark 10:6–9",
       "audience": "man",
@@ -23414,7 +23410,7 @@
     {
       "id": "w278",
       "number": 278,
-      "date": "2027-08-06",
+      "date": "2027-08-04",
       "title": "The two shall become one",
       "passages": "Mark 10:6–9",
       "audience": "woman",
@@ -23437,7 +23433,7 @@
     {
       "id": "279",
       "number": 279,
-      "date": "2027-08-07",
+      "date": "2027-08-05",
       "title": "When marriage is hard: endurance and hope",
       "passages": "1 Corinthians 13:4–7; Romans 12:9–12",
       "audience": "man",
@@ -23472,7 +23468,7 @@
     {
       "id": "w279",
       "number": 279,
-      "date": "2027-08-07",
+      "date": "2027-08-05",
       "title": "When marriage is hard: endurance and hope",
       "passages": "1 Corinthians 13:4–7; Romans 12:9–12",
       "audience": "woman",
@@ -23507,7 +23503,7 @@
     {
       "id": "280",
       "number": 280,
-      "date": "2027-08-08",
+      "date": "2027-08-06",
       "title": "Guarding the covenant: purity and a hedge",
       "passages": "Job 31:1; Matthew 5:27–30; Proverbs 6:20–35",
       "audience": "man",
@@ -23542,7 +23538,7 @@
     {
       "id": "w280",
       "number": 280,
-      "date": "2027-08-08",
+      "date": "2027-08-06",
       "title": "Guarding the covenant: purity and a hedge",
       "passages": "Job 31:1; Matthew 5:27–30; Proverbs 6:20–35",
       "audience": "woman",
@@ -23577,7 +23573,7 @@
     {
       "id": "281",
       "number": 281,
-      "date": "2027-08-09",
+      "date": "2027-08-07",
       "title": "Repairing trust after hurt",
       "passages": "Luke 17:3–4; Psalm 51:10–13",
       "audience": "man",
@@ -23608,7 +23604,7 @@
     {
       "id": "w281",
       "number": 281,
-      "date": "2027-08-09",
+      "date": "2027-08-07",
       "title": "Repairing trust after hurt",
       "passages": "Luke 17:3–4; Psalm 51:10–13",
       "audience": "woman",
@@ -23639,7 +23635,7 @@
     {
       "id": "282",
       "number": 282,
-      "date": "2027-08-10",
+      "date": "2027-08-08",
       "title": "Shared mission: building a house on the rock",
       "passages": "Matthew 7:24–27; Psalm 127:1",
       "audience": "man",
@@ -23670,7 +23666,7 @@
     {
       "id": "w282",
       "number": 282,
-      "date": "2027-08-10",
+      "date": "2027-08-08",
       "title": "Shared mission: building a house on the rock",
       "passages": "Matthew 7:24–27; Psalm 127:1",
       "audience": "woman",
@@ -23701,7 +23697,7 @@
     {
       "id": "283",
       "number": 283,
-      "date": "2027-08-11",
+      "date": "2027-08-09",
       "title": "Honoring in-laws, and leaving well",
       "passages": "Genesis 2:24; Ruth 1:16–17; 1 Timothy 5:4",
       "audience": "man",
@@ -23744,7 +23740,7 @@
     {
       "id": "w283",
       "number": 283,
-      "date": "2027-08-11",
+      "date": "2027-08-09",
       "title": "Honoring in-laws, and leaving well",
       "passages": "Genesis 2:24; Ruth 1:16–17; 1 Timothy 5:4",
       "audience": "woman",
@@ -23787,7 +23783,7 @@
     {
       "id": "284",
       "number": 284,
-      "date": "2027-08-12",
+      "date": "2027-08-10",
       "title": "Joy, friendship, and laughing together",
       "passages": "Ecclesiastes 4:9–12; Proverbs 17:22; Song of Songs 5:16",
       "audience": "man",
@@ -23822,7 +23818,7 @@
     {
       "id": "w284",
       "number": 284,
-      "date": "2027-08-12",
+      "date": "2027-08-10",
       "title": "Joy, friendship, and laughing together",
       "passages": "Ecclesiastes 4:9–12; Proverbs 17:22; Song of Songs 5:16",
       "audience": "woman",
@@ -23857,7 +23853,7 @@
     {
       "id": "285",
       "number": 285,
-      "date": "2027-08-13",
+      "date": "2027-08-11",
       "title": "Love never fails",
       "passages": "1 Corinthians 13:1–13",
       "audience": "man",
@@ -23884,7 +23880,7 @@
     {
       "id": "w285",
       "number": 285,
-      "date": "2027-08-13",
+      "date": "2027-08-11",
       "title": "Love never fails",
       "passages": "1 Corinthians 13:1–13",
       "audience": "woman",
@@ -23911,7 +23907,7 @@
     {
       "id": "286",
       "number": 286,
-      "date": "2027-08-14",
+      "date": "2027-08-12",
       "title": "A lifetime of cherishing",
       "passages": "Proverbs 5:18–19; Ecclesiastes 9:9",
       "audience": "man",
@@ -23938,7 +23934,7 @@
     {
       "id": "w286",
       "number": 286,
-      "date": "2027-08-14",
+      "date": "2027-08-12",
       "title": "A lifetime of cherishing",
       "passages": "Proverbs 5:18–19; Ecclesiastes 9:9",
       "audience": "woman",
@@ -23965,7 +23961,7 @@
     {
       "id": "287",
       "number": 287,
-      "date": "2027-08-15",
+      "date": "2027-08-13",
       "title": "When you disagree: unity without erasing each other",
       "passages": "Romans 14:19; Philippians 2:2–4",
       "audience": "man",
@@ -23996,7 +23992,7 @@
     {
       "id": "w287",
       "number": 287,
-      "date": "2027-08-15",
+      "date": "2027-08-13",
       "title": "When you disagree: unity without erasing each other",
       "passages": "Romans 14:19; Philippians 2:2–4",
       "audience": "woman",
@@ -24027,7 +24023,7 @@
     {
       "id": "288",
       "number": 288,
-      "date": "2027-08-16",
+      "date": "2027-08-14",
       "title": "A charge to husbands and wives",
       "passages": "Ephesians 5:21–33; 1 Peter 3:1–7",
       "audience": "man",
@@ -24066,7 +24062,7 @@
     {
       "id": "w288",
       "number": 288,
-      "date": "2027-08-16",
+      "date": "2027-08-14",
       "title": "A charge to husbands and wives",
       "passages": "Ephesians 5:21–33; 1 Peter 3:1–7",
       "audience": "woman",
@@ -24105,7 +24101,7 @@
     {
       "id": "289",
       "number": 289,
-      "date": "2027-08-17",
+      "date": "2027-08-15",
       "title": "Teach your children diligently",
       "passages": "Deuteronomy 6:4–9",
       "audience": "man",
@@ -24124,7 +24120,7 @@
     {
       "id": "w289",
       "number": 289,
-      "date": "2027-08-17",
+      "date": "2027-08-15",
       "title": "Teach your children diligently",
       "passages": "Deuteronomy 6:4–9",
       "audience": "woman",
@@ -24143,7 +24139,7 @@
     {
       "id": "290",
       "number": 290,
-      "date": "2027-08-18",
+      "date": "2027-08-16",
       "title": "Fathers, do not exasperate; bring them up in the Lord",
       "passages": "Ephesians 6:4; Colossians 3:21",
       "audience": "man",
@@ -24178,7 +24174,7 @@
     {
       "id": "w290",
       "number": 290,
-      "date": "2027-08-18",
+      "date": "2027-08-16",
       "title": "Fathers, do not exasperate; bring them up in the Lord",
       "passages": "Ephesians 6:4; Colossians 3:21",
       "audience": "woman",
@@ -24213,7 +24209,7 @@
     {
       "id": "291",
       "number": 291,
-      "date": "2027-08-19",
+      "date": "2027-08-17",
       "title": "Children, honor your father and mother",
       "passages": "Exodus 20:12; Ephesians 6:1–3",
       "audience": "man",
@@ -24244,7 +24240,7 @@
     {
       "id": "w291",
       "number": 291,
-      "date": "2027-08-19",
+      "date": "2027-08-17",
       "title": "Children, honor your father and mother",
       "passages": "Exodus 20:12; Ephesians 6:1–3",
       "audience": "woman",
@@ -24275,7 +24271,7 @@
     {
       "id": "292",
       "number": 292,
-      "date": "2027-08-20",
+      "date": "2027-08-18",
       "title": "Children are a heritage from the Lord",
       "passages": "Psalm 127:3–5; Psalm 128:1–4",
       "audience": "man",
@@ -24302,7 +24298,7 @@
     {
       "id": "w292",
       "number": 292,
-      "date": "2027-08-20",
+      "date": "2027-08-18",
       "title": "Children are a heritage from the Lord",
       "passages": "Psalm 127:3–5; Psalm 128:1–4",
       "audience": "woman",
@@ -24329,7 +24325,7 @@
     {
       "id": "293",
       "number": 293,
-      "date": "2027-08-21",
+      "date": "2027-08-19",
       "title": "As for me and my house, we will serve the Lord",
       "passages": "Joshua 24:14–15",
       "audience": "man",
@@ -24348,7 +24344,7 @@
     {
       "id": "w293",
       "number": 293,
-      "date": "2027-08-21",
+      "date": "2027-08-19",
       "title": "As for me and my house, we will serve the Lord",
       "passages": "Joshua 24:14–15",
       "audience": "woman",
@@ -24367,7 +24363,7 @@
     {
       "id": "294",
       "number": 294,
-      "date": "2027-08-22",
+      "date": "2027-08-20",
       "title": "Family worship in ordinary time",
       "passages": "Deuteronomy 6:6–9; Psalm 78:1–8",
       "audience": "man",
@@ -24402,7 +24398,7 @@
     {
       "id": "w294",
       "number": 294,
-      "date": "2027-08-22",
+      "date": "2027-08-20",
       "title": "Family worship in ordinary time",
       "passages": "Deuteronomy 6:6–9; Psalm 78:1–8",
       "audience": "woman",
@@ -24437,7 +24433,7 @@
     {
       "id": "295",
       "number": 295,
-      "date": "2027-08-23",
+      "date": "2027-08-21",
       "title": "Discipline that loves, not that crushes",
       "passages": "Proverbs 13:24; Hebrews 12:5–11",
       "audience": "man",
@@ -24468,7 +24464,7 @@
     {
       "id": "w295",
       "number": 295,
-      "date": "2027-08-23",
+      "date": "2027-08-21",
       "title": "Discipline that loves, not that crushes",
       "passages": "Proverbs 13:24; Hebrews 12:5–11",
       "audience": "woman",
@@ -24499,7 +24495,7 @@
     {
       "id": "296",
       "number": 296,
-      "date": "2027-08-24",
+      "date": "2027-08-22",
       "title": "Train a child in the way they should go",
       "passages": "Proverbs 22:6; Deuteronomy 11:18–21",
       "audience": "man",
@@ -24526,7 +24522,7 @@
     {
       "id": "w296",
       "number": 296,
-      "date": "2027-08-24",
+      "date": "2027-08-22",
       "title": "Train a child in the way they should go",
       "passages": "Proverbs 22:6; Deuteronomy 11:18–21",
       "audience": "woman",
@@ -24553,7 +24549,7 @@
     {
       "id": "297",
       "number": 297,
-      "date": "2027-08-25",
+      "date": "2027-08-23",
       "title": "Tell the next generation the praiseworthy deeds of the Lord",
       "passages": "Psalm 78:4–8; Joel 1:3",
       "audience": "man",
@@ -24588,7 +24584,7 @@
     {
       "id": "w297",
       "number": 297,
-      "date": "2027-08-25",
+      "date": "2027-08-23",
       "title": "Tell the next generation the praiseworthy deeds of the Lord",
       "passages": "Psalm 78:4–8; Joel 1:3",
       "audience": "woman",
@@ -24623,7 +24619,7 @@
     {
       "id": "298",
       "number": 298,
-      "date": "2027-08-26",
+      "date": "2027-08-24",
       "title": "Your example preaches louder than your rules",
       "passages": "1 Corinthians 11:1; Philippians 4:9; Deuteronomy 4:9",
       "audience": "man",
@@ -24658,7 +24654,7 @@
     {
       "id": "w298",
       "number": 298,
-      "date": "2027-08-26",
+      "date": "2027-08-24",
       "title": "Your example preaches louder than your rules",
       "passages": "1 Corinthians 11:1; Philippians 4:9; Deuteronomy 4:9",
       "audience": "woman",
@@ -24693,7 +24689,7 @@
     {
       "id": "299",
       "number": 299,
-      "date": "2027-08-27",
+      "date": "2027-08-25",
       "title": "Patience with little hearts",
       "passages": "1 Thessalonians 2:7–12; 2 Timothy 2:24–25",
       "audience": "man",
@@ -24728,7 +24724,7 @@
     {
       "id": "w299",
       "number": 299,
-      "date": "2027-08-27",
+      "date": "2027-08-25",
       "title": "Patience with little hearts",
       "passages": "1 Thessalonians 2:7–12; 2 Timothy 2:24–25",
       "audience": "woman",
@@ -24763,7 +24759,7 @@
     {
       "id": "300",
       "number": 300,
-      "date": "2027-08-28",
+      "date": "2027-08-26",
       "title": "Let the little children come to me",
       "passages": "Mark 10:13–16",
       "audience": "man",
@@ -24786,7 +24782,7 @@
     {
       "id": "w300",
       "number": 300,
-      "date": "2027-08-28",
+      "date": "2027-08-26",
       "title": "Let the little children come to me",
       "passages": "Mark 10:13–16",
       "audience": "woman",
@@ -24809,7 +24805,7 @@
     {
       "id": "301",
       "number": 301,
-      "date": "2027-08-29",
+      "date": "2027-08-27",
       "title": "A parent's prayer",
       "passages": "1 Samuel 1:27–28; 3 John 1:4",
       "audience": "man",
@@ -24836,7 +24832,7 @@
     {
       "id": "w301",
       "number": 301,
-      "date": "2027-08-29",
+      "date": "2027-08-27",
       "title": "A parent's prayer",
       "passages": "1 Samuel 1:27–28; 3 John 1:4",
       "audience": "woman",
@@ -24863,7 +24859,7 @@
     {
       "id": "302",
       "number": 302,
-      "date": "2027-08-30",
+      "date": "2027-08-28",
       "title": "When a child wanders: the Father who runs",
       "passages": [
         "Luke 15:11–24"
@@ -24888,7 +24884,7 @@
     {
       "id": "w302",
       "number": 302,
-      "date": "2027-08-30",
+      "date": "2027-08-28",
       "title": "When a child wanders: the Father who runs",
       "passages": [
         "Luke 15:11–24"
@@ -24913,7 +24909,7 @@
     {
       "id": "303",
       "number": 303,
-      "date": "2027-08-31",
+      "date": "2027-08-29",
       "title": "Wisdom for daughters and sons",
       "passages": [
         "Proverbs 1:8–9",
@@ -24947,7 +24943,7 @@
     {
       "id": "w303",
       "number": 303,
-      "date": "2027-08-31",
+      "date": "2027-08-29",
       "title": "Wisdom for daughters and sons",
       "passages": [
         "Proverbs 1:8–9",
@@ -24981,7 +24977,7 @@
     {
       "id": "304",
       "number": 304,
-      "date": "2027-09-01",
+      "date": "2027-08-30",
       "title": "Protecting innocence, and preparing them for the world",
       "passages": [
         "Matthew 10:16",
@@ -25028,7 +25024,7 @@
     {
       "id": "w304",
       "number": 304,
-      "date": "2027-09-01",
+      "date": "2027-08-30",
       "title": "Protecting innocence, and preparing them for the world",
       "passages": [
         "Matthew 10:16",
@@ -25075,7 +25071,7 @@
     {
       "id": "305",
       "number": 305,
-      "date": "2027-09-02",
+      "date": "2027-08-31",
       "title": "Justice, kindness, and humility at home",
       "passages": [
         "Micah 6:8",
@@ -25105,7 +25101,7 @@
     {
       "id": "w305",
       "number": 305,
-      "date": "2027-09-02",
+      "date": "2027-08-31",
       "title": "Justice, kindness, and humility at home",
       "passages": [
         "Micah 6:8",
@@ -25135,7 +25131,7 @@
     {
       "id": "306",
       "number": 306,
-      "date": "2027-09-03",
+      "date": "2027-09-01",
       "title": "Honoring the unique child God gave you",
       "passages": [
         "Psalm 139:13–16",
@@ -25169,7 +25165,7 @@
     {
       "id": "w306",
       "number": 306,
-      "date": "2027-09-03",
+      "date": "2027-09-01",
       "title": "Honoring the unique child God gave you",
       "passages": [
         "Psalm 139:13–16",
@@ -25203,7 +25199,7 @@
     {
       "id": "307",
       "number": 307,
-      "date": "2027-09-04",
+      "date": "2027-09-02",
       "title": "When your children ask, tell them what the Lord has done",
       "passages": [
         "Deuteronomy 6:20–25"
@@ -25224,7 +25220,7 @@
     {
       "id": "w307",
       "number": 307,
-      "date": "2027-09-04",
+      "date": "2027-09-02",
       "title": "When your children ask, tell them what the Lord has done",
       "passages": [
         "Deuteronomy 6:20–25"
@@ -25245,7 +25241,7 @@
     {
       "id": "308",
       "number": 308,
-      "date": "2027-09-05",
+      "date": "2027-09-03",
       "title": "Shepherding a family under pressure",
       "passages": [
         "Psalm 34:11",
@@ -25279,7 +25275,7 @@
     {
       "id": "w308",
       "number": 308,
-      "date": "2027-09-05",
+      "date": "2027-09-03",
       "title": "Shepherding a family under pressure",
       "passages": [
         "Psalm 34:11",
@@ -25313,7 +25309,7 @@
     {
       "id": "309",
       "number": 309,
-      "date": "2027-09-06",
+      "date": "2027-09-04",
       "title": "Blessing your children on purpose",
       "passages": [
         "Numbers 6:22–27",
@@ -25352,7 +25348,7 @@
     {
       "id": "w309",
       "number": 309,
-      "date": "2027-09-06",
+      "date": "2027-09-04",
       "title": "Blessing your children on purpose",
       "passages": [
         "Numbers 6:22–27",
@@ -25391,7 +25387,7 @@
     {
       "id": "310",
       "number": 310,
-      "date": "2027-09-07",
+      "date": "2027-09-05",
       "title": "The earth is the Lord's: you are a steward",
       "passages": [
         "Psalm 24:1",
@@ -25421,7 +25417,7 @@
     {
       "id": "w310",
       "number": 310,
-      "date": "2027-09-07",
+      "date": "2027-09-05",
       "title": "The earth is the Lord's: you are a steward",
       "passages": [
         "Psalm 24:1",
@@ -25451,7 +25447,7 @@
     {
       "id": "311",
       "number": 311,
-      "date": "2027-09-08",
+      "date": "2027-09-06",
       "title": "The borrower is slave to the lender",
       "passages": [
         "Proverbs 22:7",
@@ -25485,7 +25481,7 @@
     {
       "id": "w311",
       "number": 311,
-      "date": "2027-09-08",
+      "date": "2027-09-06",
       "title": "The borrower is slave to the lender",
       "passages": [
         "Proverbs 22:7",
@@ -25519,7 +25515,7 @@
     {
       "id": "312",
       "number": 312,
-      "date": "2027-09-09",
+      "date": "2027-09-07",
       "title": "Becoming free from the yoke of debt",
       "passages": [
         "Proverbs 22:3",
@@ -25562,7 +25558,7 @@
     {
       "id": "w312",
       "number": 312,
-      "date": "2027-09-09",
+      "date": "2027-09-07",
       "title": "Becoming free from the yoke of debt",
       "passages": [
         "Proverbs 22:3",
@@ -25605,7 +25601,7 @@
     {
       "id": "313",
       "number": 313,
-      "date": "2027-09-10",
+      "date": "2027-09-08",
       "title": "Contentment: godliness with enough",
       "passages": [
         "1 Timothy 6:6–10",
@@ -25647,7 +25643,7 @@
     {
       "id": "w313",
       "number": 313,
-      "date": "2027-09-10",
+      "date": "2027-09-08",
       "title": "Contentment: godliness with enough",
       "passages": [
         "1 Timothy 6:6–10",
@@ -25689,7 +25685,7 @@
     {
       "id": "314",
       "number": 314,
-      "date": "2027-09-11",
+      "date": "2027-09-09",
       "title": "You cannot serve both God and money",
       "passages": [
         "Matthew 6:19–24"
@@ -25718,7 +25714,7 @@
     {
       "id": "w314",
       "number": 314,
-      "date": "2027-09-11",
+      "date": "2027-09-09",
       "title": "You cannot serve both God and money",
       "passages": [
         "Matthew 6:19–24"
@@ -25747,7 +25743,7 @@
     {
       "id": "315",
       "number": 315,
-      "date": "2027-09-12",
+      "date": "2027-09-10",
       "title": "Seek first the kingdom, and do not worry",
       "passages": [
         "Matthew 6:25–34"
@@ -25776,7 +25772,7 @@
     {
       "id": "w315",
       "number": 315,
-      "date": "2027-09-12",
+      "date": "2027-09-10",
       "title": "Seek first the kingdom, and do not worry",
       "passages": [
         "Matthew 6:25–34"
@@ -25805,7 +25801,7 @@
     {
       "id": "316",
       "number": 316,
-      "date": "2027-09-13",
+      "date": "2027-09-11",
       "title": "Diligence versus get-rich-quick",
       "passages": [
         "Proverbs 13:11",
@@ -25836,7 +25832,7 @@
     {
       "id": "w316",
       "number": 316,
-      "date": "2027-09-13",
+      "date": "2027-09-11",
       "title": "Diligence versus get-rich-quick",
       "passages": [
         "Proverbs 13:11",
@@ -25867,7 +25863,7 @@
     {
       "id": "317",
       "number": 317,
-      "date": "2027-09-14",
+      "date": "2027-09-12",
       "title": "Honest scales: integrity with money",
       "passages": [
         "Proverbs 11:1",
@@ -25910,7 +25906,7 @@
     {
       "id": "w317",
       "number": 317,
-      "date": "2027-09-14",
+      "date": "2027-09-12",
       "title": "Honest scales: integrity with money",
       "passages": [
         "Proverbs 11:1",
@@ -25953,7 +25949,7 @@
     {
       "id": "318",
       "number": 318,
-      "date": "2027-09-15",
+      "date": "2027-09-13",
       "title": "Greed, coveting, and the love of money",
       "passages": [
         "Exodus 20:17",
@@ -26000,7 +25996,7 @@
     {
       "id": "w318",
       "number": 318,
-      "date": "2027-09-15",
+      "date": "2027-09-13",
       "title": "Greed, coveting, and the love of money",
       "passages": [
         "Exodus 20:17",
@@ -26047,7 +26043,7 @@
     {
       "id": "319",
       "number": 319,
-      "date": "2027-09-16",
+      "date": "2027-09-14",
       "title": "Treasure in heaven: a rich man and a needle",
       "passages": [
         "Mark 10:17–27",
@@ -26089,7 +26085,7 @@
     {
       "id": "w319",
       "number": 319,
-      "date": "2027-09-16",
+      "date": "2027-09-14",
       "title": "Treasure in heaven: a rich man and a needle",
       "passages": [
         "Mark 10:17–27",
@@ -26131,7 +26127,7 @@
     {
       "id": "320",
       "number": 320,
-      "date": "2027-09-17",
+      "date": "2027-09-15",
       "title": "The tithe and firstfruits",
       "passages": [
         "Malachi 3:8–12",
@@ -26165,7 +26161,7 @@
     {
       "id": "w320",
       "number": 320,
-      "date": "2027-09-17",
+      "date": "2027-09-15",
       "title": "The tithe and firstfruits",
       "passages": [
         "Malachi 3:8–12",
@@ -26199,7 +26195,7 @@
     {
       "id": "321",
       "number": 321,
-      "date": "2027-09-18",
+      "date": "2027-09-16",
       "title": "Cheerful, sacrificial generosity",
       "passages": [
         "2 Corinthians 8:1–9",
@@ -26229,7 +26225,7 @@
     {
       "id": "w321",
       "number": 321,
-      "date": "2027-09-18",
+      "date": "2027-09-16",
       "title": "Cheerful, sacrificial generosity",
       "passages": [
         "2 Corinthians 8:1–9",
@@ -26259,7 +26255,7 @@
     {
       "id": "322",
       "number": 322,
-      "date": "2027-09-19",
+      "date": "2027-09-17",
       "title": "It is more blessed to give than to receive",
       "passages": [
         "Acts 20:32–35"
@@ -26280,7 +26276,7 @@
     {
       "id": "w322",
       "number": 322,
-      "date": "2027-09-19",
+      "date": "2027-09-17",
       "title": "It is more blessed to give than to receive",
       "passages": [
         "Acts 20:32–35"
@@ -26301,7 +26297,7 @@
     {
       "id": "323",
       "number": 323,
-      "date": "2027-09-20",
+      "date": "2027-09-18",
       "title": "Saving with wisdom, hoarding with fear",
       "passages": [
         "Proverbs 6:6–8",
@@ -26340,7 +26336,7 @@
     {
       "id": "w323",
       "number": 323,
-      "date": "2027-09-20",
+      "date": "2027-09-18",
       "title": "Saving with wisdom, hoarding with fear",
       "passages": [
         "Proverbs 6:6–8",
@@ -26379,7 +26375,7 @@
     {
       "id": "324",
       "number": 324,
-      "date": "2027-09-21",
+      "date": "2027-09-19",
       "title": "Providing for your household",
       "passages": [
         "1 Timothy 5:8",
@@ -26409,7 +26405,7 @@
     {
       "id": "w324",
       "number": 324,
-      "date": "2027-09-21",
+      "date": "2027-09-19",
       "title": "Providing for your household",
       "passages": [
         "1 Timothy 5:8",
@@ -26439,7 +26435,7 @@
     {
       "id": "325",
       "number": 325,
-      "date": "2027-09-22",
+      "date": "2027-09-20",
       "title": "The poor, the weak, and open hands",
       "passages": [
         "Proverbs 19:17",
@@ -26478,7 +26474,7 @@
     {
       "id": "w325",
       "number": 325,
-      "date": "2027-09-22",
+      "date": "2027-09-20",
       "title": "The poor, the weak, and open hands",
       "passages": [
         "Proverbs 19:17",
@@ -26517,7 +26513,7 @@
     {
       "id": "326",
       "number": 326,
-      "date": "2027-09-23",
+      "date": "2027-09-21",
       "title": "Taxes, Caesar, and a clean conscience",
       "passages": [
         "Matthew 22:15–22",
@@ -26551,7 +26547,7 @@
     {
       "id": "w326",
       "number": 326,
-      "date": "2027-09-23",
+      "date": "2027-09-21",
       "title": "Taxes, Caesar, and a clean conscience",
       "passages": [
         "Matthew 22:15–22",
@@ -26585,7 +26581,7 @@
     {
       "id": "327",
       "number": 327,
-      "date": "2027-09-24",
+      "date": "2027-09-22",
       "title": "Wealth that rusts, and a life that lasts",
       "passages": [
         "James 5:1–6",
@@ -26619,7 +26615,7 @@
     {
       "id": "w327",
       "number": 327,
-      "date": "2027-09-24",
+      "date": "2027-09-22",
       "title": "Wealth that rusts, and a life that lasts",
       "passages": [
         "James 5:1–6",
@@ -26653,7 +26649,7 @@
     {
       "id": "328",
       "number": 328,
-      "date": "2027-09-25",
+      "date": "2027-09-23",
       "title": "Honor the Lord with your wealth",
       "passages": [
         "Proverbs 3:9–10",
@@ -26683,7 +26679,7 @@
     {
       "id": "w328",
       "number": 328,
-      "date": "2027-09-25",
+      "date": "2027-09-23",
       "title": "Honor the Lord with your wealth",
       "passages": [
         "Proverbs 3:9–10",
@@ -26713,7 +26709,7 @@
     {
       "id": "329",
       "number": 329,
-      "date": "2027-09-26",
+      "date": "2027-09-24",
       "title": "A budget of the heart: where your treasure is",
       "passages": [
         "Matthew 6:21",
@@ -26747,7 +26743,7 @@
     {
       "id": "w329",
       "number": 329,
-      "date": "2027-09-26",
+      "date": "2027-09-24",
       "title": "A budget of the heart: where your treasure is",
       "passages": [
         "Matthew 6:21",
@@ -26781,7 +26777,7 @@
     {
       "id": "330",
       "number": 330,
-      "date": "2027-09-27",
+      "date": "2027-09-25",
       "title": "Leaving a wise inheritance",
       "passages": [
         "Proverbs 13:22",
@@ -26820,7 +26816,7 @@
     {
       "id": "w330",
       "number": 330,
-      "date": "2027-09-27",
+      "date": "2027-09-25",
       "title": "Leaving a wise inheritance",
       "passages": [
         "Proverbs 13:22",
@@ -26859,7 +26855,7 @@
     {
       "id": "331",
       "number": 331,
-      "date": "2027-09-28",
+      "date": "2027-09-26",
       "title": "Work as worship: from the beginning God worked",
       "passages": [
         "Genesis 1:26–28",
@@ -26889,7 +26885,7 @@
     {
       "id": "w331",
       "number": 331,
-      "date": "2027-09-28",
+      "date": "2027-09-26",
       "title": "Work as worship: from the beginning God worked",
       "passages": [
         "Genesis 1:26–28",
@@ -26919,7 +26915,7 @@
     {
       "id": "332",
       "number": 332,
-      "date": "2027-09-29",
+      "date": "2027-09-27",
       "title": "Six days you shall labor",
       "passages": [
         "Exodus 20:8–11",
@@ -26953,7 +26949,7 @@
     {
       "id": "w332",
       "number": 332,
-      "date": "2027-09-29",
+      "date": "2027-09-27",
       "title": "Six days you shall labor",
       "passages": [
         "Exodus 20:8–11",
@@ -26987,7 +26983,7 @@
     {
       "id": "333",
       "number": 333,
-      "date": "2027-09-30",
+      "date": "2027-09-28",
       "title": "Work with all your heart, as working for the Lord",
       "passages": [
         "Colossians 3:22–24",
@@ -27021,7 +27017,7 @@
     {
       "id": "w333",
       "number": 333,
-      "date": "2027-09-30",
+      "date": "2027-09-28",
       "title": "Work with all your heart, as working for the Lord",
       "passages": [
         "Colossians 3:22–24",
@@ -27055,7 +27051,7 @@
     {
       "id": "334",
       "number": 334,
-      "date": "2027-10-01",
+      "date": "2027-09-29",
       "title": "Integrity when no one is watching",
       "passages": [
         "Proverbs 11:3",
@@ -27089,7 +27085,7 @@
     {
       "id": "w334",
       "number": 334,
-      "date": "2027-10-01",
+      "date": "2027-09-29",
       "title": "Integrity when no one is watching",
       "passages": [
         "Proverbs 11:3",
@@ -27123,7 +27119,7 @@
     {
       "id": "335",
       "number": 335,
-      "date": "2027-10-02",
+      "date": "2027-09-30",
       "title": "Skill, excellence, and a job done well",
       "passages": [
         "Proverbs 22:29",
@@ -27153,7 +27149,7 @@
     {
       "id": "w335",
       "number": 335,
-      "date": "2027-10-02",
+      "date": "2027-09-30",
       "title": "Skill, excellence, and a job done well",
       "passages": [
         "Proverbs 22:29",
@@ -27183,7 +27179,7 @@
     {
       "id": "336",
       "number": 336,
-      "date": "2027-10-03",
+      "date": "2027-10-01",
       "title": "Whatever you do, do it all for the Lord",
       "passages": [
         "1 Corinthians 10:31",
@@ -27217,7 +27213,7 @@
     {
       "id": "w336",
       "number": 336,
-      "date": "2027-10-03",
+      "date": "2027-10-01",
       "title": "Whatever you do, do it all for the Lord",
       "passages": [
         "1 Corinthians 10:31",
@@ -27251,7 +27247,7 @@
     {
       "id": "337",
       "number": 337,
-      "date": "2027-10-04",
+      "date": "2027-10-02",
       "title": "Sloth, excuses, and the sluggard",
       "passages": [
         "Proverbs 6:6–11",
@@ -27277,7 +27273,7 @@
     {
       "id": "w337",
       "number": 337,
-      "date": "2027-10-04",
+      "date": "2027-10-02",
       "title": "Sloth, excuses, and the sluggard",
       "passages": [
         "Proverbs 6:6–11",
@@ -27303,7 +27299,7 @@
     {
       "id": "338",
       "number": 338,
-      "date": "2027-10-05",
+      "date": "2027-10-03",
       "title": "Fair bosses and faithful workers",
       "passages": [
         "James 5:1–6",
@@ -27346,7 +27342,7 @@
     {
       "id": "w338",
       "number": 338,
-      "date": "2027-10-05",
+      "date": "2027-10-03",
       "title": "Fair bosses and faithful workers",
       "passages": [
         "James 5:1–6",
@@ -27389,7 +27385,7 @@
     {
       "id": "339",
       "number": 339,
-      "date": "2027-10-06",
+      "date": "2027-10-04",
       "title": "Ambition, calling, and the gift of limits",
       "passages": [
         "Romans 12:3–8",
@@ -27423,7 +27419,7 @@
     {
       "id": "w339",
       "number": 339,
-      "date": "2027-10-06",
+      "date": "2027-10-04",
       "title": "Ambition, calling, and the gift of limits",
       "passages": [
         "Romans 12:3–8",
@@ -27457,7 +27453,7 @@
     {
       "id": "340",
       "number": 340,
-      "date": "2027-10-07",
+      "date": "2027-10-05",
       "title": "Witness at work: salt and light on the job",
       "passages": [
         "Matthew 5:13–16",
@@ -27496,7 +27492,7 @@
     {
       "id": "w340",
       "number": 340,
-      "date": "2027-10-07",
+      "date": "2027-10-05",
       "title": "Witness at work: salt and light on the job",
       "passages": [
         "Matthew 5:13–16",
@@ -27535,7 +27531,7 @@
     {
       "id": "341",
       "number": 341,
-      "date": "2027-10-08",
+      "date": "2027-10-06",
       "title": "Rest is obedience, not laziness",
       "passages": [
         "Mark 6:30–32",
@@ -27578,7 +27574,7 @@
     {
       "id": "w341",
       "number": 341,
-      "date": "2027-10-08",
+      "date": "2027-10-06",
       "title": "Rest is obedience, not laziness",
       "passages": [
         "Mark 6:30–32",
@@ -27621,7 +27617,7 @@
     {
       "id": "342",
       "number": 342,
-      "date": "2027-10-09",
+      "date": "2027-10-07",
       "title": "The Lord blesses the work of your hands",
       "passages": [
         "Deuteronomy 28:1–8",
@@ -27651,7 +27647,7 @@
     {
       "id": "w342",
       "number": 342,
-      "date": "2027-10-09",
+      "date": "2027-10-07",
       "title": "The Lord blesses the work of your hands",
       "passages": [
         "Deuteronomy 28:1–8",
@@ -27681,7 +27677,7 @@
     {
       "id": "343",
       "number": 343,
-      "date": "2027-10-10",
+      "date": "2027-10-08",
       "title": "When work is frustrating: thorns and grace",
       "passages": [
         "Genesis 3:17–19",
@@ -27711,7 +27707,7 @@
     {
       "id": "w343",
       "number": 343,
-      "date": "2027-10-10",
+      "date": "2027-10-08",
       "title": "When work is frustrating: thorns and grace",
       "passages": [
         "Genesis 3:17–19",
@@ -27741,7 +27737,7 @@
     {
       "id": "344",
       "number": 344,
-      "date": "2027-10-11",
+      "date": "2027-10-09",
       "title": "Vocational faithfulness over a lifetime",
       "passages": [
         "2 Thessalonians 3:6–13",
@@ -27775,7 +27771,7 @@
     {
       "id": "w344",
       "number": 344,
-      "date": "2027-10-11",
+      "date": "2027-10-09",
       "title": "Vocational faithfulness over a lifetime",
       "passages": [
         "2 Thessalonians 3:6–13",
@@ -27809,7 +27805,7 @@
     {
       "id": "345",
       "number": 345,
-      "date": "2027-10-12",
+      "date": "2027-10-10",
       "title": "The fruit of the Spirit",
       "passages": [
         "Galatians 5:16–25"
@@ -27838,7 +27834,7 @@
     {
       "id": "w345",
       "number": 345,
-      "date": "2027-10-12",
+      "date": "2027-10-10",
       "title": "The fruit of the Spirit",
       "passages": [
         "Galatians 5:16–25"
@@ -27867,7 +27863,7 @@
     {
       "id": "346",
       "number": 346,
-      "date": "2027-10-13",
+      "date": "2027-10-11",
       "title": "Love is the greatest",
       "passages": [
         "1 Corinthians 13:1–13"
@@ -27892,7 +27888,7 @@
     {
       "id": "w346",
       "number": 346,
-      "date": "2027-10-13",
+      "date": "2027-10-11",
       "title": "Love is the greatest",
       "passages": [
         "1 Corinthians 13:1–13"
@@ -27917,7 +27913,7 @@
     {
       "id": "347",
       "number": 347,
-      "date": "2027-10-14",
+      "date": "2027-10-12",
       "title": "Joy that remains",
       "passages": [
         "John 15:9–11",
@@ -27951,7 +27947,7 @@
     {
       "id": "w347",
       "number": 347,
-      "date": "2027-10-14",
+      "date": "2027-10-12",
       "title": "Joy that remains",
       "passages": [
         "John 15:9–11",
@@ -27985,7 +27981,7 @@
     {
       "id": "348",
       "number": 348,
-      "date": "2027-10-15",
+      "date": "2027-10-13",
       "title": "Peace that guards your heart",
       "passages": [
         "John 14:27",
@@ -28023,7 +28019,7 @@
     {
       "id": "w348",
       "number": 348,
-      "date": "2027-10-15",
+      "date": "2027-10-13",
       "title": "Peace that guards your heart",
       "passages": [
         "John 14:27",
@@ -28061,7 +28057,7 @@
     {
       "id": "349",
       "number": 349,
-      "date": "2027-10-16",
+      "date": "2027-10-14",
       "title": "A harvest of righteousness",
       "passages": [
         "James 3:13–18"
@@ -28082,7 +28078,7 @@
     {
       "id": "w349",
       "number": 349,
-      "date": "2027-10-16",
+      "date": "2027-10-14",
       "title": "A harvest of righteousness",
       "passages": [
         "James 3:13–18"
@@ -28103,7 +28099,7 @@
     {
       "id": "350",
       "number": 350,
-      "date": "2027-10-17",
+      "date": "2027-10-15",
       "title": "Patience and long-suffering",
       "passages": [
         "James 5:7–11",
@@ -28133,7 +28129,7 @@
     {
       "id": "w350",
       "number": 350,
-      "date": "2027-10-17",
+      "date": "2027-10-15",
       "title": "Patience and long-suffering",
       "passages": [
         "James 5:7–11",
@@ -28163,7 +28159,7 @@
     {
       "id": "351",
       "number": 351,
-      "date": "2027-10-18",
+      "date": "2027-10-16",
       "title": "Kindness and goodness",
       "passages": [
         "Ephesians 4:32",
@@ -28201,7 +28197,7 @@
     {
       "id": "w351",
       "number": 351,
-      "date": "2027-10-18",
+      "date": "2027-10-16",
       "title": "Kindness and goodness",
       "passages": [
         "Ephesians 4:32",
@@ -28239,7 +28235,7 @@
     {
       "id": "352",
       "number": 352,
-      "date": "2027-10-19",
+      "date": "2027-10-17",
       "title": "Faithfulness in little things",
       "passages": [
         "Luke 16:10",
@@ -28269,7 +28265,7 @@
     {
       "id": "w352",
       "number": 352,
-      "date": "2027-10-19",
+      "date": "2027-10-17",
       "title": "Faithfulness in little things",
       "passages": [
         "Luke 16:10",
@@ -28299,7 +28295,7 @@
     {
       "id": "353",
       "number": 353,
-      "date": "2027-10-20",
+      "date": "2027-10-18",
       "title": "Gentleness and self-control",
       "passages": [
         "Titus 3:1–2",
@@ -28333,7 +28329,7 @@
     {
       "id": "w353",
       "number": 353,
-      "date": "2027-10-20",
+      "date": "2027-10-18",
       "title": "Gentleness and self-control",
       "passages": [
         "Titus 3:1–2",
@@ -28367,7 +28363,7 @@
     {
       "id": "354",
       "number": 354,
-      "date": "2027-10-21",
+      "date": "2027-10-19",
       "title": "Humility: he must become greater",
       "passages": [
         "Philippians 2:1–11",
@@ -28401,7 +28397,7 @@
     {
       "id": "w354",
       "number": 354,
-      "date": "2027-10-21",
+      "date": "2027-10-19",
       "title": "Humility: he must become greater",
       "passages": [
         "Philippians 2:1–11",
@@ -28435,7 +28431,7 @@
     {
       "id": "355",
       "number": 355,
-      "date": "2027-10-22",
+      "date": "2027-10-20",
       "title": "Courage: be strong and very courageous",
       "passages": [
         "Joshua 1:6–9",
@@ -28465,7 +28461,7 @@
     {
       "id": "w355",
       "number": 355,
-      "date": "2027-10-22",
+      "date": "2027-10-20",
       "title": "Courage: be strong and very courageous",
       "passages": [
         "Joshua 1:6–9",
@@ -28495,7 +28491,7 @@
     {
       "id": "356",
       "number": 356,
-      "date": "2027-10-23",
+      "date": "2027-10-21",
       "title": "The unchanging character of God",
       "passages": [
         "Exodus 34:5–7",
@@ -28529,7 +28525,7 @@
     {
       "id": "w356",
       "number": 356,
-      "date": "2027-10-23",
+      "date": "2027-10-21",
       "title": "The unchanging character of God",
       "passages": [
         "Exodus 34:5–7",
@@ -28563,7 +28559,7 @@
     {
       "id": "357",
       "number": 357,
-      "date": "2027-10-24",
+      "date": "2027-10-22",
       "title": "Integrity: a life that matches its confession",
       "passages": [
         "Psalm 15:1–5",
@@ -28593,7 +28589,7 @@
     {
       "id": "w357",
       "number": 357,
-      "date": "2027-10-24",
+      "date": "2027-10-22",
       "title": "Integrity: a life that matches its confession",
       "passages": [
         "Psalm 15:1–5",
@@ -28623,7 +28619,7 @@
     {
       "id": "358",
       "number": 358,
-      "date": "2027-10-25",
+      "date": "2027-10-23",
       "title": "The tongue: life and death in the power of words",
       "passages": [
         "Proverbs 18:21",
@@ -28662,7 +28658,7 @@
     {
       "id": "w358",
       "number": 358,
-      "date": "2027-10-25",
+      "date": "2027-10-23",
       "title": "The tongue: life and death in the power of words",
       "passages": [
         "Proverbs 18:21",
@@ -28701,7 +28697,7 @@
     {
       "id": "359",
       "number": 359,
-      "date": "2027-10-26",
+      "date": "2027-10-24",
       "title": "Anger: slow to speak, slow to become angry",
       "passages": [
         "James 1:19–20",
@@ -28744,7 +28740,7 @@
     {
       "id": "w359",
       "number": 359,
-      "date": "2027-10-26",
+      "date": "2027-10-24",
       "title": "Anger: slow to speak, slow to become angry",
       "passages": [
         "James 1:19–20",
@@ -28787,7 +28783,7 @@
     {
       "id": "360",
       "number": 360,
-      "date": "2027-10-27",
+      "date": "2027-10-25",
       "title": "Truth-telling and a clean conscience",
       "passages": [
         "Ephesians 4:25",
@@ -28826,7 +28822,7 @@
     {
       "id": "w360",
       "number": 360,
-      "date": "2027-10-27",
+      "date": "2027-10-25",
       "title": "Truth-telling and a clean conscience",
       "passages": [
         "Ephesians 4:25",
@@ -28865,7 +28861,7 @@
     {
       "id": "361",
       "number": 361,
-      "date": "2027-10-28",
+      "date": "2027-10-26",
       "title": "Compassion for the hurting",
       "passages": [
         "Luke 10:25–37",
@@ -28899,7 +28895,7 @@
     {
       "id": "w361",
       "number": 361,
-      "date": "2027-10-28",
+      "date": "2027-10-26",
       "title": "Compassion for the hurting",
       "passages": [
         "Luke 10:25–37",
@@ -28933,7 +28929,7 @@
     {
       "id": "362",
       "number": 362,
-      "date": "2027-10-29",
+      "date": "2027-10-27",
       "title": "Finish the race",
       "passages": [
         "2 Timothy 4:6–8",
@@ -28967,7 +28963,7 @@
     {
       "id": "w362",
       "number": 362,
-      "date": "2027-10-29",
+      "date": "2027-10-27",
       "title": "Finish the race",
       "passages": [
         "2 Timothy 4:6–8",
@@ -29001,7 +28997,7 @@
     {
       "id": "363",
       "number": 363,
-      "date": "2027-10-30",
+      "date": "2027-10-28",
       "title": "Perseverance when you want to quit",
       "passages": [
         "Romans 5:1–5",
@@ -29035,7 +29031,7 @@
     {
       "id": "w363",
       "number": 363,
-      "date": "2027-10-30",
+      "date": "2027-10-28",
       "title": "Perseverance when you want to quit",
       "passages": [
         "Romans 5:1–5",
@@ -29069,7 +29065,7 @@
     {
       "id": "364",
       "number": 364,
-      "date": "2027-10-31",
+      "date": "2027-10-29",
       "title": "Abiding in Christ: the only way to bear fruit",
       "passages": [
         "John 15:1–11"
@@ -29094,7 +29090,7 @@
     {
       "id": "w364",
       "number": 364,
-      "date": "2027-10-31",
+      "date": "2027-10-29",
       "title": "Abiding in Christ: the only way to bear fruit",
       "passages": [
         "John 15:1–11"
@@ -29119,7 +29115,7 @@
     {
       "id": "365",
       "number": 365,
-      "date": "2027-11-01",
+      "date": "2027-10-30",
       "title": "A year of grace: walk on, hold fast, hope to the end",
       "passages": [
         "Philippians 1:3–6",
@@ -29162,7 +29158,7 @@
     {
       "id": "w365",
       "number": 365,
-      "date": "2027-11-01",
+      "date": "2027-10-30",
       "title": "A year of grace: walk on, hold fast, hope to the end",
       "passages": [
         "Philippians 1:3–6",
