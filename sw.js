@@ -1,7 +1,7 @@
 /* Family Bible Study service worker.
    Network-first for the shell and lesson file so a new pack is not stuck behind an old cache.
    Cache-first only for icons. Old caches are deleted when the version changes. */
-const VERSION = "2026.11.21.95";
+const VERSION = "2026.11.21.96";
 const CACHE = `family-bible-${VERSION}`;
 // Bible chapters and the search text live in their own cache that survives app updates.
 // Bump DATA_VERSION only if the Bible search text (grownups/data/bible-search/*.txt) changes.
@@ -199,5 +199,122 @@ self.addEventListener("fetch", (event) => {
         return response;
       });
     }),
+  );
+});
+
+const ALLOWED_PUSH_HASH_RE = /^#(today|grownups\/(sermons|lessons|sermon\/\d{4}-\d\d-\d\d))$/;
+const ALLOWED_PUSH_TAG_RE = /^bible-(sermon|weekly)-\d{4}-\d\d-\d\d$/;
+
+function safeHash(raw) {
+  if (typeof raw !== "string" || !raw) return "#today";
+  if (raw.startsWith("#")) {
+    return ALLOWED_PUSH_HASH_RE.test(raw) ? raw : "#today";
+  }
+  try {
+    const parsed = new URL(raw, self.location.href);
+    if (parsed.origin !== self.location.origin) return "#today";
+    if (parsed.pathname !== SCOPE_PATH) return "#today";
+    if (!ALLOWED_PUSH_HASH_RE.test(parsed.hash)) return "#today";
+    return parsed.hash;
+  } catch {
+    return "#today";
+  }
+}
+
+function safeTag(raw) {
+  if (typeof raw === "string" && ALLOWED_PUSH_TAG_RE.test(raw)) return raw;
+  return "bible-update";
+}
+
+async function refreshPushDataCaches() {
+  const urls = [
+    new URL("./grownups/data/sermons.json", self.location.href).href,
+    new URL("./grownups/data/lessons.json", self.location.href).href,
+    new URL("./curriculum.json", self.location.href).href,
+  ];
+  try {
+    const cache = await caches.open(CACHE);
+    await Promise.all(
+      urls.map(async (href) => {
+        try {
+          const res = await fetch(href, { cache: "no-store" });
+          if (res && res.ok) await cache.put(href, res.clone());
+        } catch {
+          /* ignore offline refresh errors */
+        }
+      }),
+    );
+  } catch {
+    /* ignore cache errors */
+  }
+}
+
+self.addEventListener("push", (event) => {
+  let payload = null;
+  try {
+    if (event.data) {
+      const parsed = event.data.json();
+      payload = parsed && typeof parsed.data === "object" && parsed.data !== null ? parsed.data : parsed;
+    }
+  } catch {
+    payload = null;
+  }
+
+  const title =
+    payload && typeof payload.title === "string" && payload.title.trim()
+      ? payload.title.trim().slice(0, 120)
+      : "Family Bible Study";
+  const body =
+    payload && typeof payload.body === "string" && payload.body.trim()
+      ? payload.body.trim().slice(0, 240)
+      : "New study content is ready to read.";
+  const tag = safeTag(payload && payload.tag);
+  const hash = safeHash(payload && (payload.url || payload.hash));
+  const icon = new URL("./icon-192.png", self.location.href).href;
+
+  event.waitUntil(
+    self.registration
+      .showNotification(title, {
+        body,
+        tag,
+        icon,
+        badge: icon,
+        data: { hash },
+      })
+      .then(() => refreshPushDataCaches()),
+  );
+});
+
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const rawTarget =
+    (event.notification && event.notification.data && (event.notification.data.hash || event.notification.data.url)) ||
+    "";
+  const hash = safeHash(rawTarget);
+
+  event.waitUntil(
+    self.clients
+      .matchAll({ type: "window", includeUncontrolled: true })
+      .then(async (list) => {
+        const indexPath = SCOPE_PATH + "index.html";
+        const appClient = list.find((client) => {
+          try {
+            const u = new URL(client.url);
+            return u.origin === self.location.origin && (u.pathname === SCOPE_PATH || u.pathname === indexPath);
+          } catch {
+            return false;
+          }
+        });
+        if (appClient) {
+          if (typeof appClient.focus === "function") await appClient.focus();
+          if (typeof appClient.postMessage === "function") {
+            appClient.postMessage({ type: "bible-open", hash });
+          }
+          return;
+        }
+        if (typeof self.clients.openWindow === "function") {
+          await self.clients.openWindow(SCOPE_PATH + hash);
+        }
+      }),
   );
 });
